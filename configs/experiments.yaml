@@ -1,0 +1,57 @@
+seed: 42
+
+data:
+  train: data/train.json
+  validation: data/dev.json
+  test: data/test.json
+  expected_test_examples: 1147
+
+models:
+  llama-3-8b-instruct:
+    pretrained: meta-llama/Meta-Llama-3-8B-Instruct
+    revision: 8afb486c1db24fe5011ec46dfbe5b5dccdb575c2
+    dtype: bfloat16
+  mistral-7b-instruct-v0.2:
+    pretrained: mistralai/Mistral-7B-Instruct-v0.2
+    revision: f34bdf28eac2f42ef39caa783a0790ca99ba9bc8
+    dtype: bfloat16
+
+training:
+  max_length: 3072
+  num_train_epochs: 3
+  per_device_train_batch_size: 1
+  per_device_eval_batch_size: 1
+  gradient_accumulation_steps: 16
+  gradient_checkpointing: true
+  learning_rate: 0.0002
+  weight_decay: 0.01
+  warmup_ratio: 0.05
+  lr_scheduler_type: cosine
+  max_grad_norm: 1.0
+  logging_steps: 25
+  save_total_limit: 2
+
+lora:
+  r: 8
+  lora_alpha: 16
+  lora_dropout: 0.05
+  target_modules: [q_proj, k_proj, v_proj, o_proj]
+
+qlora:
+  quant_type: nf4
+  double_quant: true
+
+generation:
+  max_context_tokens: 8192
+  max_new_tokens: 192
+  do_sample: false
+
+icl:
+  shots: [0, 3, 5]
+  selection: diverse
+  example_tokens: 512
+  feedback_shots: 5
+  max_retries: 2
+
+tools:
+  max_turns: 8

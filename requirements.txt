@@ -1,0 +1,12 @@
+# Enough for download, plan, evaluate and the tests
+pyyaml>=6.0
+
+# Training and inference on an NVIDIA GPU
+torch>=2.6
+transformers>=4.46,<5
+peft>=0.13
+accelerate>=1.0
+bitsandbytes>=0.44
+safetensors>=0.4
+filelock>=3.12
+tqdm>=4.66
