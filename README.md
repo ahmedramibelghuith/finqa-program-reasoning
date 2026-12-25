@@ -2,7 +2,7 @@
 
 [![Tests](https://github.com/ahmedramibelghuith/finqa-program-reasoning/actions/workflows/tests.yml/badge.svg)](https://github.com/ahmedramibelghuith/finqa-program-reasoning/actions/workflows/tests.yml)
 
-Author: **Ahmed Rami Belghuith**
+Author: **Ahmed Rami Belghuith** · **[Live demo](https://ahmedramibelghuith.github.io/finqa-program-reasoning/)**
 
 Answering a question about a financial report usually takes a calculation: a margin, a growth rate, an average over a table row. This project has a language model write that calculation as a short program, runs the program, and scores the result on the [FinQA](https://github.com/czyssrs/FinQA) question-answering dataset.
 
@@ -21,7 +21,9 @@ It compares in-context learning, retry feedback, LoRA, QLoRA and tool calling, u
 
 ## Demo
 
-The web demo lets you browse all 1,147 test questions with the report, each LoRA model's program, every calculation step and the correct answer. It uses the saved predictions, so it needs no GPU or model download:
+**[Open the live demo](https://ahmedramibelghuith.github.io/finqa-program-reasoning/)** to browse all 1,147 test questions with the report, each LoRA model's program, every calculation step and the correct answer. It shows saved predictions, so no model runs live.
+
+To run it on your own computer, with no GPU or model download:
 
 ```bash
 python -m http.server 8000 --bind 127.0.0.1 -d docs
