@@ -1,10 +1,12 @@
 """Score saved FinQA predictions against the labelled split by example ID."""
 
 from collections.abc import Sequence
+from dataclasses import dataclass
 from pathlib import Path
 
 from .data import Example, index_rows, load_examples, read_json
-from .executor import ProgramError, Value, execute, parse_number, parse_program, program_key
+from .equivalence import equivalent
+from .executor import ProgramError, Step, Value, execute, parse_number, parse_program, program_key
 
 
 def answer_key(answer: object) -> Value:
@@ -34,13 +36,44 @@ def _restore_character_spacing(program):
     return "".join(characters)
 
 
-def evaluate(
+@dataclass(frozen=True)
+class Outcome:
+    """One gold example with its parsed prediction. steps or value is None when parsing or execution failed."""
+
+    example: Example
+    row: dict
+    answer: Value
+    gold_steps: tuple[Step, ...]
+    steps: tuple[Step, ...] | None
+    value: Value | None
+    restored: bool
+
+    @property
+    def correct(self) -> bool:
+        return self.value is not None and answer_key(self.value) == self.answer
+
+
+def _parse_prediction(source, legacy_character_spacing: bool) -> tuple[tuple[Step, ...] | None, bool]:
+    try:
+        return parse_program(source), False
+    except ProgramError:
+        repaired = _restore_character_spacing(source) if legacy_character_spacing else source
+        if repaired == source:
+            return None, False
+    try:
+        return parse_program(repaired), True
+    except ProgramError:
+        return None, False
+
+
+def outcomes(
     predictions: list[dict],
     gold: Sequence[Example],
     *,
     require_full: bool = True,
     legacy_character_spacing: bool = False,
-) -> dict:
+) -> list[Outcome]:
+    """Match predictions to gold examples by ID, then parse and execute each one."""
     indexed = index_rows(predictions, "predictions")
     references = {example.id: example for example in gold}
     if not gold or len(references) != len(gold):
@@ -52,47 +85,46 @@ def evaluate(
     if missing and require_full:
         raise ValueError(f"Missing predictions for {len(missing)} of {len(gold)} examples, including {min(missing)!r}")
 
-    executable = execution_correct = exact = restored = 0
+    results = []
     for example in gold:
         try:
-            expected_answer = answer_key(example.answer)
-            expected_program = program_key(parse_program(example.program))
+            answer = answer_key(example.answer)
+            gold_steps = parse_program(example.program)
         except ProgramError as error:
             raise ValueError(f"Invalid gold label for {example.id}: {error}") from error
-
         row = indexed.get(example.id, {})
         source = row.get("predicted_program", row.get("predicted", ""))
-        try:
-            steps = parse_program(source)
-        except ProgramError:
-            repaired = _restore_character_spacing(source) if legacy_character_spacing else source
-            if repaired == source:
-                continue
+        steps, restored = _parse_prediction(source, legacy_character_spacing)
+        value = None
+        if steps is not None:
             try:
-                steps = parse_program(repaired)
+                value = execute(steps, example.table)
             except ProgramError:
-                continue
-            restored += 1
-        try:
-            value = execute(steps, example.table)
-        except ProgramError:
-            continue
-        executable += 1
-        execution_correct += answer_key(value) == expected_answer
-        exact += program_key(steps) == expected_program
+                pass
+        results.append(Outcome(example, row, answer, gold_steps, steps, value, restored))
+    return results
 
-    total = len(gold)
+
+def evaluate(predictions: list[dict], gold: Sequence[Example], **options) -> dict:
+    results = outcomes(predictions, gold, **options)
+    executable = [result for result in results if result.value is not None]
+    correct = sum(result.correct for result in executable)
+    exact = sum(program_key(result.steps) == program_key(result.gold_steps) for result in executable)
+    same_formula = sum(equivalent(result.steps, result.gold_steps) for result in executable)
+    total = len(results)
     return {
         "examples": total,
-        "predictions": len(indexed),
-        "missing_predictions": len(missing),
-        "executable_programs": executable,
-        "execution_correct": execution_correct,
+        "predictions": len(predictions),
+        "missing_predictions": total - len(predictions),
+        "executable_programs": len(executable),
+        "execution_correct": correct,
+        "program_equivalent_matches": same_formula,
         "program_exact_matches": exact,
-        "execution_accuracy": execution_correct / total,
+        "execution_accuracy": correct / total,
+        "program_equivalence": same_formula / total,
         "program_exact_match": exact / total,
-        "executable_rate": executable / total,
-        "legacy_programs_restored": restored,
+        "executable_rate": len(executable) / total,
+        "legacy_programs_restored": sum(result.restored for result in results),
     }
 
 

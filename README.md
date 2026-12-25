@@ -28,6 +28,31 @@ I re-scored them with this repository's evaluator, taking the first program in e
 
 The 0-, 3- and 5-shot rows share one prompt setup, the stronger of the two tried with Mistral. Many few-shot outputs were not valid programs, especially from Llama, where only 8% ran in the 5-shot test. Part of the gap therefore comes from output format, not only from reasoning.
 
+### Running the program beats the model's own arithmetic
+
+Each LoRA output contains a program and an answer the model worked out itself. Over all 1,147 test questions:
+
+| Correct within 0.5% | Llama 3 8B Instruct | Mistral 7B Instruct v0.2 |
+|---|---|---|
+| Answer written by the model | 31.7% | 29.4% |
+| **Result of running its program** | **46.1%** | **45.9%** |
+
+Running the program corrected 167 Llama answers and 194 Mistral answers, and made 2 and 4 worse. The benefit depends on getting valid programs. With 5-shot prompting, Mistral gained less (12.2% to 15.8%), and Llama did better with its written answers (11.4%) than with its programs (3.2%).
+
+### Where the LoRA models go wrong
+
+| Outcome | Llama 3 8B Instruct | Mistral 7B Instruct v0.2 |
+|---|---|---|
+| Correct | 520 | 520 |
+| Right operations, wrong numbers or table rows | 329 | 317 |
+| Wrong operations and wrong inputs | 262 | 257 |
+| Result off by a factor of 100 | 15 | 14 |
+| Right inputs, wrong operations | 8 | 15 |
+| Right operations and inputs, wrong order | 6 | 10 |
+| Program could not be read or run | 7 | 14 |
+
+Most mistakes involve the wrong inputs. Finding the right figures in the report looks like a better target for improvement than program syntax.
+
 ## Setup
 
 Requires Python 3.10 or later. Downloading data, checking the experiment plan and scoring predictions all run on CPU:
@@ -62,6 +87,9 @@ python -m finqa predict --model mistral-7b-instruct-v0.2 --variant lora
 
 # Score a saved prediction file
 python -m finqa evaluate predictions.json
+
+# Compare written answers with executed programs and count error types
+python -m finqa analyze predictions.json
 ```
 
 Results go to `runs/`. An interrupted run continues where it stopped, and a run directory cannot be reused after its code, data or settings change.
@@ -69,8 +97,10 @@ Results go to `runs/`. An interrupted run continues where it stopped, and a run 
 A prediction file is a JSON list with one entry per test question:
 
 ```json
-[{"id": "INTC/2015/page_41.pdf-4", "predicted_program": "divide(8.1, 56.0)"}]
+[{"id": "INTC/2015/page_41.pdf-4", "predicted_program": "divide(8.1, 56.0)", "predicted_answer": "0.145"}]
 ```
+
+`predicted_answer` is optional and only used by `analyze`.
 
 ## Experiments
 
@@ -87,9 +117,10 @@ Models, training settings and variants are set in [`configs/experiments.yaml`](c
 ## Scoring
 
 - **Execution accuracy:** the program's result matches the gold answer to 5 decimal places.
+- **Program equivalence:** the program computes the same formula as the gold program, so `add(a, b)` matches `add(b, a)`. The LoRA models score 42.3% (Llama) and 42.7% (Mistral).
 - **Program exact match:** the program has the same operations and operands in the same order as the gold program.
 
-The evaluator runs each program against the official table and ignores any answer the model wrote itself. Missing or broken programs count as wrong. Programs can only use a fixed set of arithmetic and table operations, and model output is never passed to `eval`.
+`evaluate` runs each program against the official table and ignores any answer the model wrote itself. Missing or broken programs count as wrong. Programs can only use a fixed set of arithmetic and table operations, and model output is never passed to `eval`.
 
 ## Tests
 

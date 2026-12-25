@@ -162,13 +162,17 @@ def format_program(steps: Sequence[Step]) -> str:
     return ", ".join(map(str, steps))
 
 
-def _unquote(text: str) -> str:
+def is_reference(argument: str) -> bool:
+    return _REFERENCE.fullmatch(argument) is not None
+
+
+def unquote(text: str) -> str:
     return text[1:-1] if text.startswith('"') and text.endswith('"') else text
 
 
 def _resolve(argument: str, values: Sequence[Value]) -> float:
     if not _REFERENCE.fullmatch(argument):
-        return parse_number(_unquote(argument))
+        return parse_number(unquote(argument))
     index = int(argument[1:])
     if index >= len(values):
         raise ProgramError(f"{argument} must refer to an earlier step")
@@ -189,7 +193,7 @@ def apply_step(step: Step, values: Sequence[Value], table: Table) -> Value:
     try:
         if operation in AGGREGATES:
             rows = {str(row[0]).strip(): row[1:] for row in table if row}
-            label = _unquote(arguments[0])
+            label = unquote(arguments[0])
             if not rows.get(label):
                 raise ProgramError(f"No values for table row {label!r}")
             result = AGGREGATES[operation]([_cell(cell) for cell in rows[label]])
@@ -228,10 +232,10 @@ def execute(steps: Sequence[Step], table: Table = ()) -> Value:
 def program_key(steps: Sequence[Step]) -> tuple:
     """Canonical form for exact match, preserving operation and operand order."""
     return tuple(
-        (step.operation, _unquote(step.arguments[0]))
+        (step.operation, unquote(step.arguments[0]))
         if step.operation in AGGREGATES else
         (step.operation, tuple(
-            ("ref", int(arg[1:])) if _REFERENCE.fullmatch(arg) else ("number", parse_number(_unquote(arg)))
+            ("ref", int(arg[1:])) if _REFERENCE.fullmatch(arg) else ("number", parse_number(unquote(arg)))
             for arg in step.arguments
         ))
         for step in steps

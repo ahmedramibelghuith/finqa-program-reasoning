@@ -1,9 +1,10 @@
-"""Command line for data download, planning, training, inference, and evaluation."""
+"""Command line for data download, planning, training, inference, evaluation, and error analysis."""
 
 import argparse
 import json
 from pathlib import Path
 
+from .analysis import analyze_files
 from .config import DEFAULT_CONFIG, TRAIN_METHODS, load_config, variants
 from .data import ROOT, write_json
 from .download import download
@@ -22,12 +23,17 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="FinQA program generation experiments")
     commands = parser.add_subparsers(dest="command", required=True)
     commands.add_parser("download", help="Fetch and verify the official FinQA splits into data/")
-    evaluate = commands.add_parser("evaluate", help="Score a saved prediction file on CPU")
-    evaluate.add_argument("predictions", type=Path)
-    evaluate.add_argument("--gold", type=Path, default=ROOT / "data" / "test.json")
-    evaluate.add_argument("--output", type=Path, help="Save the scores as JSON")
-    evaluate.add_argument("--allow-partial", action="store_true", help="Count missing predictions as incorrect")
-    evaluate.add_argument("--legacy-character-spacing", action="store_true", help="Decode legacy character-spaced programs")
+    for name, help_text in (
+        ("evaluate", "Score a saved prediction file on CPU"),
+        ("analyze", "Compare stated answers with executed programs and count error types on CPU"),
+    ):
+        sub = commands.add_parser(name, help=help_text)
+        sub.add_argument("predictions", type=Path)
+        sub.add_argument("--gold", type=Path, default=ROOT / "data" / "test.json")
+        sub.add_argument("--output", type=Path, help="Save the result as JSON")
+        sub.add_argument("--allow-partial", action="store_true", help="Count missing predictions as incorrect")
+        sub.add_argument("--legacy-character-spacing", action="store_true",
+                         help="Decode legacy character-spaced programs")
 
     check = commands.add_parser("plan", help="Validate the dataset and list the planned runs on CPU")
     check.add_argument("--config", type=Path, default=DEFAULT_CONFIG)
@@ -52,9 +58,10 @@ def main(argv: list[str] | None = None) -> int:
             fetched = download(ROOT / "data")
             print(f"Downloaded {', '.join(fetched)}" if fetched else "All FinQA splits are already present and verified")
             return 0
-        if args.command == "evaluate":
-            scores = evaluate_files(args.predictions, args.gold, require_full=not args.allow_partial,
-                                    legacy_character_spacing=args.legacy_character_spacing)
+        if args.command in ("evaluate", "analyze"):
+            score = evaluate_files if args.command == "evaluate" else analyze_files
+            scores = score(args.predictions, args.gold, require_full=not args.allow_partial,
+                           legacy_character_spacing=args.legacy_character_spacing)
             if args.output:
                 if args.output.resolve() in (args.predictions.resolve(), args.gold.resolve()):
                     raise ValueError("The score output must be separate from the predictions and gold files")

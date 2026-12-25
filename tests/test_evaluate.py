@@ -23,6 +23,9 @@ class EvaluatorTest(unittest.TestCase):
         self.assertEqual(result["execution_correct"], 2)
         self.assertEqual(result["program_exact_matches"], 1)
         self.assertEqual(result["executable_programs"], 2)
+        reordered = evaluate([{"id": "a", "predicted_program": "add(3, 1)"}],
+                             [Example("a", "Sum?", (), (), (), "add(1, 3)", 4)])
+        self.assertEqual((reordered["program_exact_matches"], reordered["program_equivalent_matches"]), (0, 1))
         self.assertAlmostEqual(result["execution_accuracy"], 2 / 3)
 
     def test_missing_duplicate_and_unknown_ids(self):
