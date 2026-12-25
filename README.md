@@ -43,7 +43,7 @@ Fine-tuning made the biggest difference. On the same 500 test questions, LoRA re
 | **LoRA** | **43.4%** | **44.2%** |
 | **LoRA, all 1,147 test questions** | **45.3%** | **45.3%** |
 
-I re-scored them with this repository's evaluator, taking the first program in each output. The training and inference code here has not been benchmarked yet.
+The model outputs come from earlier experiments that used different training code. I re-scored them with this repository's evaluator, taking the first program in each output. The training and inference code here has not been benchmarked yet.
 
 The 0-, 3- and 5-shot rows share one prompt setup, the stronger of the two tried with Mistral. Many few-shot outputs were not valid programs, especially from Llama, where only 8% ran in the 5-shot test. Part of the gap therefore comes from output format, not only from reasoning.
 
