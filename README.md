@@ -12,7 +12,21 @@ Answer:   0.14464
 
 It compares in-context learning, retry feedback, LoRA, QLoRA and tool calling, using the same data, evaluator and base models throughout.
 
-**Status:** data preparation and scoring are tested. The GPU training and inference stages have not been benchmarked yet, so there are no published results.
+## Results
+
+Fine-tuning made the biggest difference. On the same 500 test questions, LoRA reached 43–44% execution accuracy, while the best few-shot prompt reached 15%.
+
+| Method | Llama 3 8B Instruct | Mistral 7B Instruct v0.2 |
+|---|---|---|
+| 0-shot | 0.4% | 0.8% |
+| 3-shot | 2.0% | 12.4% |
+| 5-shot | 3.2% | 15.0% |
+| **LoRA** | **43.4%** | **44.2%** |
+| **LoRA, all 1,147 test questions** | **45.3%** | **45.3%** |
+
+I re-scored them with this repository's evaluator, taking the first program in each output. The training and inference code here has not been benchmarked yet.
+
+The few-shot rows use the better of two prompt setups. Many few-shot outputs were not valid programs, especially from Llama, where only 8% ran in the 5-shot test. Part of the gap therefore comes from output format, not only from reasoning.
 
 ## Setup
 
