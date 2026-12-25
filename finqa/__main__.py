@@ -9,6 +9,7 @@ from .config import DEFAULT_CONFIG, TRAIN_METHODS, load_config, variants
 from .data import ROOT, write_json
 from .download import download
 from .evaluate import evaluate_files
+from .site import build_site
 from .workflow import plan, run
 
 
@@ -22,6 +23,7 @@ def positive_int(value: str) -> int:
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="FinQA program generation experiments")
     commands = parser.add_subparsers(dest="command", required=True)
+    commands.add_parser("site", help="Rebuild the README chart and the web demo data in docs/")
     commands.add_parser("download", help="Fetch and verify the official FinQA splits into data/")
     for name, help_text in (
         ("evaluate", "Score a saved prediction file on CPU"),
@@ -59,6 +61,9 @@ def main(argv: list[str] | None = None) -> int:
         if args.command == "download":
             fetched = download(ROOT / "data")
             print(f"Downloaded {', '.join(fetched)}" if fetched else "All FinQA splits are already present and verified")
+            return 0
+        if args.command == "site":
+            print(f"Wrote {len(build_site(ROOT / 'docs'))} files to {ROOT / 'docs'}")
             return 0
         if args.command in ("evaluate", "analyze"):
             score = evaluate_files if args.command == "evaluate" else analyze_files

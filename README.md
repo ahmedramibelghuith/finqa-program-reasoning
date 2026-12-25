@@ -12,7 +12,22 @@ Program:  divide(8.1, 56.0)
 Answer:   0.14464
 ```
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/results-dark.svg">
+  <img src="docs/results-light.svg" alt="Execution accuracy on 500 questions. 0-shot: Llama 0.4%, Mistral 0.8%. 3-shot: 2.0%, 12.4%. 5-shot: 3.2%, 15.0%. LoRA: 43.4%, 44.2%.">
+</picture>
+
 It compares in-context learning, retry feedback, LoRA, QLoRA and tool calling, using the same data, evaluator and base models throughout.
+
+## Demo
+
+The web demo lets you browse all 1,147 test questions with the report, each LoRA model's program, every calculation step and the correct answer. It uses the saved predictions, so it needs no GPU or model download:
+
+```bash
+python -m http.server 8000 --bind 127.0.0.1 -d docs
+```
+
+Then open http://localhost:8000.
 
 ## Results
 
@@ -99,6 +114,9 @@ python -m finqa predict --model mistral-7b-instruct-v0.2 --variant lora
 # Score a saved prediction file
 python -m finqa evaluate predictions.json
 
+# Rebuild the chart and demo data after changing results/
+python -m finqa site
+
 # Compare written answers with executed programs and count error types
 python -m finqa analyze predictions.json
 ```
@@ -141,6 +159,6 @@ python -m unittest discover -s tests
 
 ## Dataset and licence
 
-The data comes from *FinQA: A Dataset of Numerical Reasoning over Financial Data* (Chen et al., EMNLP 2021): [paper](https://arxiv.org/abs/2109.00122), [repository](https://github.com/czyssrs/FinQA). It is not included here.
+The data comes from *FinQA: A Dataset of Numerical Reasoning over Financial Data* (Chen et al., EMNLP 2021): [paper](https://arxiv.org/abs/2109.00122), [repository](https://github.com/czyssrs/FinQA). The full dataset is not included here, but `docs/data/` contains the test questions and report text shown in the demo.
 
 The code is released under the [MIT License](LICENSE). The base models have their own licences.

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FinQA Program Reasoning demo</title>
+<meta name="description" content="Browse 1,147 financial questions with the report, the program each model wrote, and the result of running it.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div>
+    <h1>FinQA Program Reasoning</h1>
+    <p>Two fine-tuned language models answer questions about financial reports by writing short programs. Pick a question to see the program, its result and the report it came from.</p>
+  </div>
+  <p class="byline">Ahmed Rami Belghuith<br><a href="https://github.com/ahmedramibelghuith/finqa-program-reasoning">Code and results on GitHub</a></p>
+</header>
+<div class="layout">
+  <nav aria-label="Questions">
+    <div class="controls">
+      <label for="search">Search questions</label>
+      <input id="search" type="search" placeholder="e.g. net income" autocomplete="off">
+      <label for="filter">Show</label>
+      <select id="filter">
+        <option value="all">All questions</option>
+        <option value="both">Both models correct</option>
+        <option value="0">Only Llama 3 8B correct</option>
+        <option value="1">Only Mistral 7B correct</option>
+        <option value="none">Both models wrong</option>
+      </select>
+      <div class="row"><span id="count" role="status"></span><button id="random" type="button">Random question</button></div>
+    </div>
+    <ul id="list"></ul>
+  </nav>
+  <main id="detail" tabindex="-1"><p class="empty">Loading questions…</p></main>
+</div>
+<footer>Predictions are saved outputs from LoRA models, scored against the FinQA test set. Nothing is generated live. Report text and questions come from <a href="https://github.com/czyssrs/FinQA">FinQA</a>, MIT License, Copyright (c) 2021 Zhiyu Chen.</footer>
+<script src="app.js"></script>
+</body>
+</html>

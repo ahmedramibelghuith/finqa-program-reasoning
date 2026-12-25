@@ -1,8 +1,11 @@
+import tempfile
 import unittest
+from pathlib import Path
 
 from finqa.analysis import analyze_files
 from finqa.data import ROOT
 from finqa.evaluate import evaluate_files
+from finqa.site import build_site
 
 GOLD = ROOT / "data" / "test.json"
 LLAMA, MISTRAL = "llama-3-8b-instruct", "mistral-7b-instruct-v0.2"
@@ -21,6 +24,13 @@ class PublishedResultsTest(unittest.TestCase):
                     result = evaluate_files(ROOT / "results" / model / f"{variant}.json", GOLD, predicted_only=True)
                     self.assertEqual(result["examples"], 1147 if variant == "lora" else 500)
                     self.assertEqual(round(100 * result["execution_accuracy"], 1), expected)
+
+    def test_committed_chart_and_demo_data_are_up_to_date(self):
+        with tempfile.TemporaryDirectory() as directory:
+            for built in build_site(Path(directory)):
+                name = built.relative_to(directory)
+                with self.subTest(file=str(name)):
+                    self.assertEqual(built.read_bytes(), (ROOT / "docs" / name).read_bytes())
 
     def test_lora_analysis_matches_the_readme(self):
         published = {
