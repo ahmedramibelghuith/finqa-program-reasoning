@@ -1,0 +1,2502 @@
+[
+  {
+    "id": "ETR/2016/page_23.pdf-2",
+    "predicted_program": "subtract(5829, 5735)",
+    "predicted_answer": "94"
+  },
+  {
+    "id": "INTC/2015/page_41.pdf-4",
+    "predicted_program": "multiply(subtract(divide(8.1, 56.0), divide(2.1, 32.8)), 100) ### Final Answer: 11.4754",
+    "predicted_answer": "11.4754"
+  },
+  {
+    "id": "ADI/2011/page_61.pdf-2",
+    "predicted_program": "Please enter your code here.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "FIS/2010/page_70.pdf-2",
+    "predicted_program": "divide(121.4, 4187.8)",
+    "predicted_answer": ""
+  },
+  {
+    "id": "MAS/2017/page_27.pdf-2",
+    "predicted_program": "Please provide your code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "SYY/2006/page_71.pdf-1",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AES/2010/page_227.pdf-3",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "GS/2015/page_188.pdf-2",
+    "predicted_program": "? (Your code here)",
+    "predicted_answer": ""
+  },
+  {
+    "id": "MO/2016/page_19.pdf-1",
+    "predicted_program": "greater(altria group inc., s&p 500)",
+    "predicted_answer": "Yes"
+  },
+  {
+    "id": "CMCSA/2015/page_112.pdf-2",
+    "predicted_program": "(subtract(1136, 1171))",
+    "predicted_answer": "-35"
+  },
+  {
+    "id": "STT/2007/page_111.pdf-3",
+    "predicted_program": "Please write your code here.",
+    "predicted_answer": "0.0114"
+  },
+  {
+    "id": "UAA/2016/page_42.pdf-2",
+    "predicted_program": "divide(subtract(total debt including current maturities, 0), total assets) = 0.2244",
+    "predicted_answer": ""
+  },
+  {
+    "id": "GIS/2018/page_110.pdf-2",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "JKHY/2019/page_18.pdf-3",
+    "predicted_program": "greater(jkhy, 2019 peer group)",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AWK/2014/page_121.pdf-2",
+    "predicted_program": "Please provide your code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "MRO/2011/page_108.pdf-1",
+    "predicted_program": "Please provide the program and final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "RCL/2012/page_75.pdf-1",
+    "predicted_program": "Please provide the number of destinations per continent.",
+    "predicted_answer": "65"
+  },
+  {
+    "id": "ETR/2017/page_372.pdf-1",
+    "predicted_program": "[Your code here]",
+    "predicted_answer": ""
+  },
+  {
+    "id": "ADBE/2008/page_89.pdf-3",
+    "predicted_program": "? (Please fill in the correct calculation)",
+    "predicted_answer": ""
+  },
+  {
+    "id": "JPM/2010/page_273.pdf-2",
+    "predicted_program": "Please provide the total fair value in billions of assets segregated for the benefit of securities and futures brokerage customers.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "PNC/2012/page_68.pdf-2",
+    "predicted_program": "Please provide your answer here.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "FIS/2016/page_31.pdf-2",
+    "predicted_program": "Please provide your solution.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AMT/2016/page_49.pdf-1",
+    "predicted_program": "Please provide your solution.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "MAR/2018/page_43.pdf-2",
+    "predicted_program": "divide(capital lease obligations, total contractual obligations), multiply(165, 100)",
+    "predicted_answer": "0.01743"
+  },
+  {
+    "id": "AAL/2016/page_8.pdf-4",
+    "predicted_program": "divide(26900, 16900)",
+    "predicted_answer": ""
+  },
+  {
+    "id": "ETFC/2007/page_18.pdf-1",
+    "predicted_program": "Please provide your solution.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "GPN/2010/page_87.pdf-3",
+    "predicted_program": "add(subtract(divide(18.1, 14.6), 1), divide(-6.3, 18.1))",
+    "predicted_answer": "0.0349"
+  },
+  {
+    "id": "ADBE/2008/page_89.pdf-2",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "DG/2005/page_44.pdf-2",
+    "predicted_program": "Please provide the total impairment costs recorded from 2003 to 2005 in millions.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "ALXN/2016/page_153.pdf-2",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "UNP/2015/page_56.pdf-1",
+    "predicted_program": "divide(subtract(add(multiply(3581, 100), 1416), add(multiply(2154, 100), 1416)), add(multiply(3543, 100), 1416))",
+    "predicted_answer": "0.1642"
+  },
+  {
+    "id": "C/2009/page_45.pdf-1",
+    "predicted_program": "Please provide your answer in the format 'Program: [code] ### Final Answer: [result]' and calculate the percentage of net interest revenue where total operating expenses in 2009.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AAPL/2006/page_100.pdf-3",
+    "predicted_program": "Please provide your solution.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "JPM/2018/page_90.pdf-1",
+    "predicted_program": "divide(subtract(multiply(3087, 100), 55687), 3087) ### Final Answer: 0.0554",
+    "predicted_answer": "0.0554"
+  },
+  {
+    "id": "PNC/2012/page_65.pdf-4",
+    "predicted_program": "Please provide your solution in the format specified above.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "ABMD/2008/page_86.pdf-1",
+    "predicted_program": "Please provide your answer here.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "ETFC/2012/page_24.pdf-1",
+    "predicted_program": "subtract(subtract(add(multiply(254000, 1), subtract(254000, 230000)), 24000), 0)",
+    "predicted_answer": "0.08"
+  },
+  {
+    "id": "ETFC/2007/page_18.pdf-2",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "GS/2017/page_179.pdf-4",
+    "predicted_program": "Please provide the total amount of stock options cancelled in millions during 2017, 2016 and 2015.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "MKTX/2004/page_99.pdf-3",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": "5"
+  },
+  {
+    "id": "ETR/2013/page_21.pdf-3",
+    "predicted_program": "subtract(subtract(2045, 194), 33), subtract(2045, 1854)",
+    "predicted_answer": "-145"
+  },
+  {
+    "id": "GS/2013/page_220.pdf-2",
+    "predicted_program": "Please provide your solution.",
+    "predicted_answer": "0.78518"
+  },
+  {
+    "id": "FBHS/2017/page_83.pdf-1",
+    "predicted_program": "Please write your program and calculate the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "ZBH/2008/page_57.pdf-2",
+    "predicted_program": "Please provide your answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "K/2006/page_52.pdf-2",
+    "predicted_program": "Please provide your calculation.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "GPN/2014/page_92.pdf-1",
+    "predicted_program": "Please provide the total value of securities issued and approved by security holders.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "FIS/2017/page_64.pdf-3",
+    "predicted_program": "Please provide your code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "BLL/2010/page_37.pdf-2",
+    "predicted_program": "Please provide your calculation.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "PNC/2012/page_65.pdf-1",
+    "predicted_program": "Please provide your answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "SNA/2018/page_31.pdf-1",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "FIS/2016/page_45.pdf-4",
+    "predicted_program": "Please provide the necessary information to calculate the percentage change in cash flows from operations from 2014 to 2015.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "ETFC/2011/page_144.pdf-2",
+    "predicted_program": "Please provide your answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "STT/2009/page_127.pdf-4",
+    "predicted_program": "Please provide the total value of the shares purchasable under the warrant.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "ILMN/2008/page_82.pdf-1",
+    "predicted_program": "(Note: Please provide the correct answer)",
+    "predicted_answer": ""
+  },
+  {
+    "id": "ETR/2004/page_239.pdf-3",
+    "predicted_program": "Please provide the growth rate in net revenue for Entergy Mississippi, Inc. in 2003.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "HOLX/2007/page_126.pdf-2",
+    "predicted_program": "divide(12300, 73200)",
+    "predicted_answer": "0.16833"
+  },
+  {
+    "id": "FBHS/2017/page_83.pdf-2",
+    "predicted_program": "Please write your program here.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "UA/2007/page_70.pdf-2",
+    "predicted_program": "Please write your program here.",
+    "predicted_answer": "0.2625"
+  },
+  {
+    "id": "FIS/2012/page_48.pdf-1",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AON/2015/page_96.pdf-1",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "CME/2010/page_91.pdf-1",
+    "predicted_program": "?",
+    "predicted_answer": ""
+  },
+  {
+    "id": "HIG/2004/page_140.pdf-1",
+    "predicted_program": "divide(294, 23) = 12.82609",
+    "predicted_answer": "12.82609"
+  },
+  {
+    "id": "CME/2010/page_123.pdf-2",
+    "predicted_program": "Please provide your answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AON/2007/page_175.pdf-2",
+    "predicted_program": "Please provide your answer here.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "ETR/2013/page_21.pdf-2",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "ABMD/2005/page_29.pdf-2",
+    "predicted_program": "(Note: You can use any combination of the available operations to generate your program.)",
+    "predicted_answer": ""
+  },
+  {
+    "id": "NWS/2017/page_119.pdf-2",
+    "predicted_program": "Please provide the table values and I'll generate the program and calculate the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "PNC/2012/page_65.pdf-3",
+    "predicted_program": "Please provide your code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AES/2010/page_227.pdf-4",
+    "predicted_program": "Please provide your solution.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "PNC/2012/page_68.pdf-4",
+    "predicted_program": "Please provide the calculation.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "GIS/2017/page_31.pdf-1",
+    "predicted_program": "divide(subtract(divide(3583.7, 13440.0), 2014), 2018)",
+    "predicted_answer": "0.0134"
+  },
+  {
+    "id": "PM/2017/page_32.pdf-1",
+    "predicted_program": "Please provide your answer in the format 'Program: [code] ### Final Answer: [result]'.",
+    "predicted_answer": "0.0349"
+  },
+  {
+    "id": "CME/2010/page_123.pdf-4",
+    "predicted_program": "divide(subtract(1211123, 5978), 1211123)",
+    "predicted_answer": "0.99554"
+  },
+  {
+    "id": "HUM/2014/page_44.pdf-1",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "VNO/2014/page_57.pdf-1",
+    "predicted_program": "Please provide your solution. I'll wait for your response before giving feedback.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "MSI/2014/page_76.pdf-3",
+    "predicted_program": "Please provide the program and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "MRO/2008/page_45.pdf-1",
+    "predicted_program": "Please provide the total miles of private crude oil pipelines and private refined products pipelines.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "CB/2010/page_83.pdf-1",
+    "predicted_program": "(Note: Please provide your answer in the format specified above.)",
+    "predicted_answer": ""
+  },
+  {
+    "id": "GS/2017/page_86.pdf-2",
+    "predicted_program": "Please provide your solution.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "BLL/2012/page_31.pdf-3",
+    "predicted_program": "Please provide your solution.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "BLL/2012/page_31.pdf-4",
+    "predicted_program": "Please provide your answer in the format specified above.",
+    "predicted_answer": "5"
+  },
+  {
+    "id": "MRO/2007/page_136.pdf-2",
+    "predicted_program": "Please provide your solution.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AMT/2012/page_50.pdf-3",
+    "predicted_program": "Please provide your code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AWK/2012/page_117.pdf-4",
+    "predicted_program": "Please write your code here.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "SNA/2007/page_49.pdf-4",
+    "predicted_program": "Please provide your solution.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "GS/2015/page_188.pdf-1",
+    "predicted_program": "?",
+    "predicted_answer": ""
+  },
+  {
+    "id": "UPS/2012/page_32.pdf-4",
+    "predicted_program": "????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AON/2015/page_96.pdf-3",
+    "predicted_program": "Please provide the required information.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "STT/2009/page_127.pdf-2",
+    "predicted_program": "Please provide the calculation.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "RSG/2018/page_94.pdf-1",
+    "predicted_program": "Please write your program and calculate the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "MRO/2004/page_46.pdf-1",
+    "predicted_program": "Please provide the percentage of total number of shares purchased that were repurchased in open-market transactions.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "IP/2006/page_30.pdf-1",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "APD/2016/page_40.pdf-2",
+    "predicted_program": "Please provide your answer here.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "CDNS/2018/page_66.pdf-4",
+    "predicted_program": "Please provide your solution here.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "CDNS/2015/page_30.pdf-2",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AAPL/2006/page_131.pdf-2",
+    "predicted_program": "Please provide your answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "L/2009/page_84.pdf-4",
+    "predicted_program": "Please provide your code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "ECL/2016/page_52.pdf-4",
+    "predicted_program": "? (Your code here)",
+    "predicted_answer": ""
+  },
+  {
+    "id": "ETR/2011/page_301.pdf-1",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AWK/2013/page_122.pdf-3",
+    "predicted_program": "Please enter your code here.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "DISCA/2014/page_64.pdf-1",
+    "predicted_program": "[Insert your code here]",
+    "predicted_answer": ""
+  },
+  {
+    "id": "C/2009/page_45.pdf-2",
+    "predicted_program": "Please provide the calculation for the percentage of net interest revenue where total operating expenses in 2008.",
+    "predicted_answer": "0.2965"
+  },
+  {
+    "id": "GPN/2013/page_92.pdf-1",
+    "predicted_program": "? (Please fill in the correct program and final answer)",
+    "predicted_answer": ""
+  },
+  {
+    "id": "GPN/2010/page_89.pdf-4",
+    "predicted_program": "Please provide the program and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AON/2010/page_86.pdf-1",
+    "predicted_program": "Please provide your code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "EOG/2018/page_75.pdf-1",
+    "predicted_program": "add(subtract(add(multiply(383221, 1.0), 67333), 13687), 37221), subtract(add(multiply(383221, 1.0), 23062), 26219), subtract(add(multiply(383221, 1.0), 29554), 147460))",
+    "predicted_answer": "166942"
+  },
+  {
+    "id": "CME/2010/page_69.pdf-2",
+    "predicted_program": "Please provide your code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "GS/2014/page_51.pdf-2",
+    "predicted_program": "subtract(divide(subtract(divide(230667, 255534), 1), 1), 1)",
+    "predicted_answer": ""
+  },
+  {
+    "id": "UNP/2007/page_25.pdf-1",
+    "predicted_program": "Please provide your answer in the format specified above.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AES/2002/page_128.pdf-2",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": "30"
+  },
+  {
+    "id": "AMT/2016/page_49.pdf-3",
+    "predicted_program": "Please provide your solution in the format specified above. I'll wait for your response.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "ADBE/1999/page_64.pdf-3",
+    "predicted_program": "Please provide your code and the final answer.",
+    "predicted_answer": "123.456"
+  },
+  {
+    "id": "GPN/2008/page_78.pdf-2",
+    "predicted_program": "divide(13536, 16594) * 100",
+    "predicted_answer": "82.02%"
+  },
+  {
+    "id": "PNC/2012/page_68.pdf-1",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "MRO/2013/page_19.pdf-3",
+    "predicted_program": "add(multiply(586, 3), subtract(3057, 236))",
+    "predicted_answer": "1843"
+  },
+  {
+    "id": "C/2008/page_22.pdf-2",
+    "predicted_program": "Please provide your answer in the format: 'Program: [code] ### Final Answer: [result]'",
+    "predicted_answer": "30"
+  },
+  {
+    "id": "UPS/2007/page_49.pdf-1",
+    "predicted_program": "Please write your program here.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "NCLH/2018/page_64.pdf-1",
+    "predicted_program": "Please provide your answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "MKTX/2012/page_42.pdf-1",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "PNC/2014/page_111.pdf-2",
+    "predicted_program": "Please provide your answer.",
+    "predicted_answer": "-32"
+  },
+  {
+    "id": "AWK/2014/page_121.pdf-1",
+    "predicted_program": "Please provide your answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AAL/2013/page_172.pdf-4",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "ECL/2016/page_52.pdf-1",
+    "predicted_program": "Please provide the percentage of cash and cash equivalents on hand held in U.S. as of December 31, 2016.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "JPM/2010/page_281.pdf-3",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "CME/2017/page_40.pdf-2",
+    "predicted_program": "Please provide your solution.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AMT/2012/page_50.pdf-1",
+    "predicted_program": "Please provide your solution.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "SNA/2012/page_110.pdf-2",
+    "predicted_program": "Please write your code here.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "GPN/2010/page_89.pdf-3",
+    "predicted_program": "Please provide the total compensation expense for restricted stock recognized from 2008 to 2010.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "C/2018/page_175.pdf-3",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AMT/2012/page_118.pdf-2",
+    "predicted_program": "Please provide the approximate price for each site the company purchased in thousands.",
+    "predicted_answer": "78.13"
+  },
+  {
+    "id": "DISCA/2011/page_49.pdf-1",
+    "predicted_program": "? (Your code here)",
+    "predicted_answer": ""
+  },
+  {
+    "id": "ZBH/2007/page_67.pdf-2",
+    "predicted_program": "Please provide your solution.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "RSG/2016/page_145.pdf-1",
+    "predicted_program": "Please provide your answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "ZBH/2009/page_58.pdf-2",
+    "predicted_program": "divide(interest payments, total contractual obligations)",
+    "predicted_answer": ""
+  },
+  {
+    "id": "DRE/2008/page_46.pdf-2",
+    "predicted_program": "Please provide the net income per common share in 2007.",
+    "predicted_answer": "1.47"
+  },
+  {
+    "id": "IP/2006/page_75.pdf-2",
+    "predicted_program": "Please provide your answer in the format specified above.",
+    "predicted_answer": "230"
+  },
+  {
+    "id": "DRE/2002/page_15.pdf-2",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "MRO/2003/page_84.pdf-3",
+    "predicted_program": "Please provide the percentage change in protect carrying values of excess inventories from 2002 to 2003.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AON/2007/page_171.pdf-1",
+    "predicted_program": "Please provide your solution in the format specified above.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "K/2013/page_23.pdf-1",
+    "predicted_program": "Please note that I'll need more information about the underlying operating profit in 2013 to calculate the answer. Could you please provide me with the exact figure? Once I have that, I can generate the program and provide the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AMT/2003/page_102.pdf-2",
+    "predicted_program": "Please provide your answer in the format specified above.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "JPM/2018/page_90.pdf-5",
+    "predicted_program": "Please provide your solution here.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AMT/2014/page_160.pdf-4",
+    "predicted_program": "greater(subtract(add(655000000, 495200000), 419000000), 574438)",
+    "predicted_answer": "No"
+  },
+  {
+    "id": "PNC/2007/page_92.pdf-2",
+    "predicted_program": "Please provide the program and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "ETR/2016/page_23.pdf-3",
+    "predicted_program": "Please provide your code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "IP/2006/page_31.pdf-2",
+    "predicted_program": "Please enter your code here.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "HST/2018/page_135.pdf-1",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "PNC/2012/page_174.pdf-5",
+    "predicted_program": "Please provide the calculation.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "CME/2017/page_40.pdf-5",
+    "predicted_program": "greater(cme group inc., s&p 500)? Yes : No",
+    "predicted_answer": ""
+  },
+  {
+    "id": "CMCSA/2015/page_67.pdf-2",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "ANET/2015/page_156.pdf-2",
+    "predicted_program": "Please provide your code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AMAT/2013/page_37.pdf-2",
+    "predicted_program": "Please provide your solution.",
+    "predicted_answer": "5"
+  },
+  {
+    "id": "PNC/2012/page_247.pdf-3",
+    "predicted_program": "subtract(47, 43), divide(#0, 47)",
+    "predicted_answer": "0.08333"
+  },
+  {
+    "id": "HOLX/2006/page_100.pdf-1",
+    "predicted_program": "divide(6900, 31300) * 100",
+    "predicted_answer": "22.1343%"
+  },
+  {
+    "id": "UPS/2007/page_98.pdf-1",
+    "predicted_program": "Please provide your solution.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "CB/2010/page_83.pdf-2",
+    "predicted_program": "Please provide your code and final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "GPN/2018/page_94.pdf-1",
+    "predicted_program": "Please write your code here.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "BLK/2014/page_120.pdf-2",
+    "predicted_program": "Please provide the program code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AWK/2014/page_121.pdf-4",
+    "predicted_program": "Please provide your answer in the format specified.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "DG/2010/page_136.pdf-1",
+    "predicted_program": "Please provide the maximum depreciation rate for furniture, fixtures, and equipment.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "MKTX/2004/page_99.pdf-1",
+    "predicted_program": "? (Please provide your answer)",
+    "predicted_answer": ""
+  },
+  {
+    "id": "DG/2007/page_67.pdf-1",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "EOG/2018/page_75.pdf-2",
+    "predicted_program": "Please provide the program and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AES/2001/page_33.pdf-2",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "CMCSA/2015/page_67.pdf-1",
+    "predicted_program": "Please provide your solution.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "SLG/2001/page_48.pdf-3",
+    "predicted_program": "Please provide the average total revenue for 1999, 2000, and 2001.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "JKHY/2017/page_26.pdf-1",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "CE/2016/page_19.pdf-3",
+    "predicted_program": "Please write your code here.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "GS/2012/page_189.pdf-2",
+    "predicted_program": "add(multiply(tier2capital, 100000000), 39)",
+    "predicted_answer": "3900000000"
+  },
+  {
+    "id": "FIS/2016/page_45.pdf-2",
+    "predicted_program": "divide(1068, 14429)",
+    "predicted_answer": ""
+  },
+  {
+    "id": "SNA/2007/page_69.pdf-3",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "IPG/2017/page_92.pdf-2",
+    "predicted_program": "subtract(53.9, 79.0) * 100",
+    "predicted_answer": "-31.44"
+  },
+  {
+    "id": "GS/2017/page_132.pdf-2",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "ETR/2008/page_298.pdf-3",
+    "predicted_program": "Please provide your solution.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "MRO/2013/page_19.pdf-1",
+    "predicted_program": "multiply(189, 1000000) ### Final Answer: 1890000",
+    "predicted_answer": "1890000"
+  },
+  {
+    "id": "LMT/2012/page_73.pdf-3",
+    "predicted_program": "Please provide your code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "ZBH/2015/page_57.pdf-2",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "ADBE/2008/page_89.pdf-4",
+    "predicted_program": "Please provide your solution in the format specified above.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "MRO/2003/page_45.pdf-2",
+    "predicted_program": "[Insert your code here]",
+    "predicted_answer": ""
+  },
+  {
+    "id": "ABMD/2012/page_41.pdf-2",
+    "predicted_program": "greater(162.45, 127.66)",
+    "predicted_answer": "Yes"
+  },
+  {
+    "id": "BLL/2012/page_31.pdf-2",
+    "predicted_program": "Please provide the code and the final ROI calculation.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AON/2007/page_188.pdf-4",
+    "predicted_program": "subtract(additions for tax positions of prior years, 24), subtract(settlements, 5)",
+    "predicted_answer": "10"
+  },
+  {
+    "id": "MRO/2004/page_46.pdf-3",
+    "predicted_program": "multiply(45686, 37.73)",
+    "predicted_answer": "1709113.98"
+  },
+  {
+    "id": "L/2009/page_84.pdf-3",
+    "predicted_program": "Please provide your solution.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "IP/2006/page_38.pdf-1",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AWK/2012/page_117.pdf-2",
+    "predicted_program": "Please enter your code here.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "V/2014/page_126.pdf-2",
+    "predicted_program": "subtract(fair_value_per_option_granted_2014, fair_value_per_option_granted_2013), divide(#0, fair_value_per_option_granted_2013), multiply(100, #0)",
+    "predicted_answer": "13.33%"
+  },
+  {
+    "id": "UA/2007/page_70.pdf-1",
+    "predicted_program": "Please enter your code here.",
+    "predicted_answer": "0.034"
+  },
+  {
+    "id": "SLG/2011/page_91.pdf-1",
+    "predicted_program": "Please provide your answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "LMT/2016/page_49.pdf-4",
+    "predicted_program": "add(subtract(multiply(1344, 0.154), multiply(1282, 0.189)), multiply(1018, 0.154))",
+    "predicted_answer": "1044.12"
+  },
+  {
+    "id": "JPM/2008/page_87.pdf-2",
+    "predicted_program": "? (Your code here)",
+    "predicted_answer": ""
+  },
+  {
+    "id": "HWM/2018/page_96.pdf-2",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": "10"
+  },
+  {
+    "id": "PKG/2013/page_88.pdf-2",
+    "predicted_program": "Please provide your answer in the format specified above.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AES/2001/page_33.pdf-1",
+    "predicted_program": "Please provide your answer in the format specified above.",
+    "predicted_answer": "0.0062"
+  },
+  {
+    "id": "GS/2018/page_78.pdf-4",
+    "predicted_program": "Please write your code here.",
+    "predicted_answer": "0.33333"
+  },
+  {
+    "id": "STT/2006/page_95.pdf-3",
+    "predicted_program": "Please provide your solution.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "ECL/2016/page_52.pdf-2",
+    "predicted_program": "Please provide your solution.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "HOLX/2009/page_151.pdf-1",
+    "predicted_program": "$ 59,512",
+    "predicted_answer": ""
+  },
+  {
+    "id": "RSG/2018/page_94.pdf-2",
+    "predicted_program": "Please write your code here.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "MMM/2007/page_23.pdf-1",
+    "predicted_program": "Please provide your answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "LMT/2014/page_91.pdf-2",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "FBHS/2017/page_22.pdf-1",
+    "predicted_program": "Please provide your answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AAPL/2003/page_48.pdf-2",
+    "predicted_program": "subtract(7.2, 5.5) ### Final Answer: 1.7",
+    "predicted_answer": "1.7"
+  },
+  {
+    "id": "AMT/2007/page_29.pdf-4",
+    "predicted_program": "Please provide the specific operation(s) needed to calculate the desired answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "IPG/2006/page_77.pdf-4",
+    "predicted_program": "Please provide your solution.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "CDNS/2018/page_66.pdf-1",
+    "predicted_program": "Please provide your calculation.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AAL/2016/page_8.pdf-3",
+    "predicted_program": "divide(subtract(multiply(15900, 100), multiply(23000, 100)), multiply(122300, 100))",
+    "predicted_answer": "0.1304"
+  },
+  {
+    "id": "CDW/2017/page_38.pdf-1",
+    "predicted_program": "Please write your program and calculate the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AMT/2006/page_113.pdf-4",
+    "predicted_program": "Please provide your answer.",
+    "predicted_answer": "3"
+  },
+  {
+    "id": "C/2008/page_44.pdf-2",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "CME/2010/page_91.pdf-2",
+    "predicted_program": "Please provide the program and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "ADI/2019/page_29.pdf-2",
+    "predicted_program": "? (Please fill in the correct calculation)",
+    "predicted_answer": ""
+  },
+  {
+    "id": "ABMD/2007/page_78.pdf-2",
+    "predicted_program": "Please provide your solution.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AMT/2007/page_29.pdf-3",
+    "predicted_program": "Please provide the range of height of monopole towers in feet.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "DVN/2012/page_77.pdf-2",
+    "predicted_program": "Please provide your answer in the format: 'Program: [code] ### Final Answer: [result]'.",
+    "predicted_answer": "0.57754"
+  },
+  {
+    "id": "ETR/2016/page_374.pdf-2",
+    "predicted_program": "Please provide your answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "IPG/2017/page_92.pdf-1",
+    "predicted_program": "$268.4",
+    "predicted_answer": "5"
+  },
+  {
+    "id": "DRE/2002/page_15.pdf-3",
+    "predicted_program": "multiply(gain on land sales, 100), divide(#0, total)",
+    "predicted_answer": "0.0841"
+  },
+  {
+    "id": "GPN/2010/page_87.pdf-1",
+    "predicted_program": "? (add(multiply(subtract(18.1, 6.3), 14.6), 13.8))",
+    "predicted_answer": "30.6"
+  },
+  {
+    "id": "MSI/2012/page_87.pdf-4",
+    "predicted_program": "Please provide your answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "GS/2013/page_63.pdf-1",
+    "predicted_program": "????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????",
+    "predicted_answer": ""
+  },
+  {
+    "id": "ADI/2010/page_80.pdf-2",
+    "predicted_program": "Please provide the growth rate in the balance of mutual funds in 2010.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "MMM/2013/page_75.pdf-2",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "UPS/2007/page_98.pdf-2",
+    "predicted_program": "Please provide your solution.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "GPN/2008/page_78.pdf-4",
+    "predicted_program": "divide(13536, 16594) * 100",
+    "predicted_answer": "82.02%"
+  },
+  {
+    "id": "MRO/2006/page_93.pdf-4",
+    "predicted_program": "? (Please enter your code here)? (Please enter your code here)",
+    "predicted_answer": ""
+  },
+  {
+    "id": "CMCSA/2008/page_36.pdf-2",
+    "predicted_program": "Please enter your code here.",
+    "predicted_answer": "17.44"
+  },
+  {
+    "id": "GS/2018/page_78.pdf-3",
+    "predicted_program": "Please provide the pre-tax earnings in 2016, in billions.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "ABC/2005/page_49.pdf-4",
+    "predicted_program": "divide(subtract(630, 700), 700) * 100",
+    "predicted_answer": "10.7143"
+  },
+  {
+    "id": "TFX/2017/page_78.pdf-1",
+    "predicted_program": "add(multiply(add(1708928, 3629455), 113.49), 1)",
+    "predicted_answer": "5333383.49"
+  },
+  {
+    "id": "UNP/2018/page_74.pdf-1",
+    "predicted_program": "Please enter your code here.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "STT/2009/page_25.pdf-2",
+    "predicted_program": "Please provide your answer in the format specified.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "CDW/2015/page_93.pdf-4",
+    "predicted_program": "171.8 + 0.4 =?",
+    "predicted_answer": "172.2"
+  },
+  {
+    "id": "IP/2006/page_31.pdf-1",
+    "predicted_program": "Please write your code here.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "SNA/2012/page_110.pdf-3",
+    "predicted_program": "? (Please fill in the correct calculation)",
+    "predicted_answer": ""
+  },
+  {
+    "id": "CDW/2015/page_93.pdf-1",
+    "predicted_program": "Please provide the average amount expensed by the company for the company contributions to the profit sharing and other savings plans from 2013 to 2015 in millions.",
+    "predicted_answer": "3"
+  },
+  {
+    "id": "JPM/2010/page_120.pdf-1",
+    "predicted_program": "Please provide your solution.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "IP/2006/page_35.pdf-2",
+    "predicted_program": "### Program: subtract(subtract(multiply(116, 100), 198), 100), divide(#0, 100)",
+    "predicted_answer": "0.41594"
+  },
+  {
+    "id": "LMT/2016/page_49.pdf-2",
+    "predicted_program": "Please provide the total operating expenses for 2016.",
+    "predicted_answer": "5590"
+  },
+  {
+    "id": "PKG/2005/page_74.pdf-2",
+    "predicted_program": "Please provide your solution in the format specified above. I'll wait for your response.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "ETR/2017/page_143.pdf-1",
+    "predicted_program": "add(add(add(subtract(760000, 857679), subtract(898500, 857679)), subtract(960764, 898500)), 1304431)",
+    "predicted_answer": "1313517"
+  },
+  {
+    "id": "ETR/2016/page_23.pdf-1",
+    "predicted_program": "subtract(subtract(add(multiply(187, 0.02), multiply(95, 0.01)), add(divide(-32, 100), divide(-35, 100))), add(divide(-107, 100), divide(-14, 100))), 5735)",
+    "predicted_answer": "0.0949"
+  },
+  {
+    "id": "STT/2006/page_95.pdf-4",
+    "predicted_program": "Please provide your answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "MSI/2007/page_70.pdf-1",
+    "predicted_program": "Please provide your solution.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AMAT/2018/page_33.pdf-1",
+    "predicted_program": "Please provide your code and final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "GS/2012/page_189.pdf-3",
+    "predicted_program": "subtract(subtract(risk-weighted assets(2012), risk-weighted assets(2011)), 0)",
+    "predicted_answer": "2875"
+  },
+  {
+    "id": "IP/2006/page_75.pdf-1",
+    "predicted_program": "Please provide your code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "RCL/2016/page_6.pdf-1",
+    "predicted_program": "? (Please fill in the correct program and answer)",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AAL/2016/page_8.pdf-2",
+    "predicted_program": "divide(26900, 122300)",
+    "predicted_answer": "0.2197"
+  },
+  {
+    "id": "ZBH/2009/page_58.pdf-4",
+    "predicted_program": "divide(1127.6, 2719.3), multiply(#0, 100)",
+    "predicted_answer": "41.3333%"
+  },
+  {
+    "id": "PPG/2006/page_42.pdf-1",
+    "predicted_program": "Please provide the required information.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "PKG/2013/page_88.pdf-1",
+    "predicted_program": "Please provide your response in the format specified above.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AMT/2003/page_102.pdf-3",
+    "predicted_program": "Please provide the program and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "ETR/2015/page_17.pdf-2",
+    "predicted_program": "Please provide your solution.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "ILMN/2008/page_86.pdf-3",
+    "predicted_program": "Please provide the percentage change in the uncertain tax positions from 2007 to 2008.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "INTC/2015/page_41.pdf-2",
+    "predicted_program": "multiply(subtract(multiply(divide(30.7, 47.9), 100), multiply(divide(17.2, 47.9), 100)), -1)",
+    "predicted_answer": "0.65571"
+  },
+  {
+    "id": "AMT/2014/page_160.pdf-3",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "JPM/2014/page_70.pdf-2",
+    "predicted_program": "Please provide your answer in the format specified above.",
+    "predicted_answer": "11.43%"
+  },
+  {
+    "id": "PPG/2012/page_29.pdf-2",
+    "predicted_program": "Please provide the average cost per share for the share repurchases in 2012.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AAPL/2004/page_68.pdf-1",
+    "predicted_program": "Please provide the net change in asset retirement liability between 2002 and September 25, 2004, in millions.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "STT/2009/page_127.pdf-3",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "DISCA/2011/page_49.pdf-3",
+    "predicted_program": "Please provide your solution.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "ETR/2016/page_150.pdf-1",
+    "predicted_program": "Please provide your code and final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "WRK/2018/page_107.pdf-4",
+    "predicted_program": "? (Please provide your calculation)",
+    "predicted_answer": ""
+  },
+  {
+    "id": "GS/2018/page_69.pdf-4",
+    "predicted_program": "674",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AMT/2007/page_29.pdf-2",
+    "predicted_program": "Please provide the percentage of the Woburn property owned by American Tower Corporation that is subleased.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "SLG/2001/page_48.pdf-2",
+    "predicted_program": "Please provide the table values for 1999, 2000, and 2001.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AAL/2010/page_72.pdf-3",
+    "predicted_program": "add(pension, retiree medical and other)",
+    "predicted_answer": "5948"
+  },
+  {
+    "id": "MRO/2017/page_96.pdf-1",
+    "predicted_program": "greater(4.70%, 4.50%)",
+    "predicted_answer": "Yes"
+  },
+  {
+    "id": "IPG/2008/page_72.pdf-1",
+    "predicted_program": "divide(131.8, 148.8) * 100",
+    "predicted_answer": "88.75"
+  },
+  {
+    "id": "ETR/2015/page_17.pdf-4",
+    "predicted_program": "Please provide your solution.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "STT/2007/page_111.pdf-2",
+    "predicted_program": "Please write your program here.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "UNP/2007/page_25.pdf-2",
+    "predicted_program": "Please provide your solution.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "BLL/2012/page_31.pdf-1",
+    "predicted_program": "Please provide your solution in the format specified above.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "C/2015/page_96.pdf-1",
+    "predicted_program": "subtract(subtract(divide((398.9-42.0), 398.9), divide((412.6-44.0), 412.6)), 0) * 100",
+    "predicted_answer": "0.0294"
+  },
+  {
+    "id": "AMT/2008/page_107.pdf-1",
+    "predicted_program": "Please provide the table values for 2007 and 2008.",
+    "predicted_answer": "0.7"
+  },
+  {
+    "id": "PPG/2008/page_52.pdf-1",
+    "predicted_program": "Please write your code here.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "BLK/2015/page_124.pdf-1",
+    "predicted_program": "Please provide your solution.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "FIS/2006/page_31.pdf-1",
+    "predicted_program": "divide(19, 121) ### Final Answer: 0.15748",
+    "predicted_answer": "0.15748"
+  },
+  {
+    "id": "ZBH/2008/page_57.pdf-4",
+    "predicted_program": "divide(add(multiply(149.3, 100), 38.2), add(multiply(1020.1, 100), 85.9))",
+    "predicted_answer": "14.53"
+  },
+  {
+    "id": "GS/2017/page_179.pdf-3",
+    "predicted_program": "greater(subtract(8.1M, 4.6M), 29.0)",
+    "predicted_answer": "Yes"
+  },
+  {
+    "id": "JPM/2009/page_175.pdf-5",
+    "predicted_program": "Please provide the program and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "RCL/2012/page_75.pdf-2",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "KHC/2018/page_132.pdf-3",
+    "predicted_program": "Please provide your solution in the format specified above.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "IP/2006/page_35.pdf-1",
+    "predicted_program": "Please provide your answer in the format specified above.",
+    "predicted_answer": "1.2959"
+  },
+  {
+    "id": "AMT/2014/page_160.pdf-1",
+    "predicted_program": "Please provide your code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "C/2009/page_243.pdf-2",
+    "predicted_program": "Please provide the ratio of the aggregate cost to the fair value of the loans held-for-sale that are carried at Locomotive Corporation's December 31, 2009.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "MKTX/2004/page_99.pdf-4",
+    "predicted_program": "Please provide the required information.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "BLK/2012/page_33.pdf-1",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AMT/2014/page_160.pdf-2",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AWK/2017/page_148.pdf-1",
+    "predicted_program": "Please provide your solution. I'll wait for your response before giving you the next question.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "GRMN/2008/page_73.pdf-1",
+    "predicted_program": "Please provide your code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "GS/2013/page_72.pdf-2",
+    "predicted_program": "Please provide your solution.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "ZBH/2008/page_57.pdf-1",
+    "predicted_program": "Please provide your answer.",
+    "predicted_answer": "45.12"
+  },
+  {
+    "id": "LMT/2014/page_50.pdf-1",
+    "predicted_program": "Please provide your answer in the format specified above.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "PNC/2012/page_247.pdf-1",
+    "predicted_program": "Please enter your code here.",
+    "predicted_answer": "-0.04"
+  },
+  {
+    "id": "GS/2014/page_165.pdf-2",
+    "predicted_program": "Please provide the specific operation(s) needed to calculate the answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AMT/2005/page_102.pdf-3",
+    "predicted_program": "Please provide your solution.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AON/2015/page_96.pdf-2",
+    "predicted_program": "Please provide your solution in the format specified above.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "ADI/2010/page_60.pdf-1",
+    "predicted_program": "Please provide the program and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "C/2008/page_44.pdf-1",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "ADBE/1999/page_64.pdf-1",
+    "predicted_program": "? (your code here)",
+    "predicted_answer": "30"
+  },
+  {
+    "id": "SLG/2011/page_91.pdf-4",
+    "predicted_program": "Please provide your solution.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "GS/2013/page_126.pdf-1",
+    "predicted_program": "Please provide your answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "ETR/2004/page_281.pdf-1",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AES/2001/page_85.pdf-1",
+    "predicted_program": "Please write your program and final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "ABC/2005/page_49.pdf-1",
+    "predicted_program": "Please provide your answer here.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "UNP/2018/page_74.pdf-2",
+    "predicted_program": "Please generate the code and calculate the projected growth rate for capital lease payments from 2019 to 2020.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "MSI/2014/page_76.pdf-1",
+    "predicted_program": "subtract(divide(subtract(24.0%, 22.1%), 100), divide(subtract(22.1%, 21.7%), 100))",
+    "predicted_answer": "0.0349"
+  },
+  {
+    "id": "ETFC/2012/page_24.pdf-2",
+    "predicted_program": "Please provide your answer in the format specified.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "UA/2011/page_69.pdf-1",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "RL/2008/page_23.pdf-1",
+    "predicted_program": "divide(22, 158) * 100",
+    "predicted_answer": "13.9337"
+  },
+  {
+    "id": "PNC/2012/page_100.pdf-1",
+    "predicted_program": "subtract($110, $74)",
+    "predicted_answer": "-36"
+  },
+  {
+    "id": "HWM/2015/page_173.pdf-1",
+    "predicted_program": "Please provide your solution.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "ECL/2017/page_94.pdf-1",
+    "predicted_program": "subtract(35.0%, 13.7%)",
+    "predicted_answer": ""
+  },
+  {
+    "id": "NKE/2009/page_43.pdf-1",
+    "predicted_program": "Final Answer: 421.4",
+    "predicted_answer": "421.4"
+  },
+  {
+    "id": "CME/2017/page_40.pdf-1",
+    "predicted_program": "Please provide your answer in the format specified above.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "MMM/2015/page_93.pdf-2",
+    "predicted_program": "Please provide the ratio of the company contribution to the US qualified and non-qualified pension benefits for 2015 compared to 2014.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "GS/2013/page_126.pdf-2",
+    "predicted_program": "Please provide your answer here.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AON/2007/page_188.pdf-2",
+    "predicted_program": "? (Please provide the correct operation)",
+    "predicted_answer": ""
+  },
+  {
+    "id": "GS/2017/page_132.pdf-3",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "UNP/2010/page_21.pdf-1",
+    "predicted_program": "(Note: This problem requires calculating the percentage of the total number of shares purchased in November out of the total number of shares purchased in the quarter ended December 31, 2010.)",
+    "predicted_answer": ""
+  },
+  {
+    "id": "ADBE/2008/page_74.pdf-2",
+    "predicted_program": "greater(purchased technology, localization)",
+    "predicted_answer": ""
+  },
+  {
+    "id": "MRK/2013/page_125.pdf-4",
+    "predicted_program": "Please provide your solution.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "SYY/2006/page_71.pdf-2",
+    "predicted_program": "Please provide your code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "JPM/2009/page_175.pdf-1",
+    "predicted_program": "? (Please provide your code here)",
+    "predicted_answer": ""
+  },
+  {
+    "id": "MMM/2007/page_84.pdf-1",
+    "predicted_program": "?",
+    "predicted_answer": ""
+  },
+  {
+    "id": "MAS/2017/page_27.pdf-4",
+    "predicted_program": "? (your code here)",
+    "predicted_answer": ""
+  },
+  {
+    "id": "IPG/2006/page_77.pdf-2",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "JPM/2008/page_87.pdf-1",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AMT/2008/page_107.pdf-4",
+    "predicted_program": "subtract(7327, 1546) = 5781",
+    "predicted_answer": "5781"
+  },
+  {
+    "id": "RSG/2009/page_140.pdf-1",
+    "predicted_program": "Please provide your answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "SLB/2012/page_56.pdf-1",
+    "predicted_program": "Please provide your solution.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "TMUS/2017/page_29.pdf-2",
+    "predicted_program": "Please provide the average size of call centers in 2017.",
+    "predicted_answer": "82352.94117647059"
+  },
+  {
+    "id": "UPS/2016/page_114.pdf-2",
+    "predicted_program": "(subtract(207, 190))",
+    "predicted_answer": "17"
+  },
+  {
+    "id": "MRO/2017/page_96.pdf-3",
+    "predicted_program": "add(divide(subtract(8.00%, 8.25%), 8.00%), divide(subtract(8.00%, 8.25%), 8.25%)), divide(subtract(8.00%, 8.25%), 4.50%)",
+    "predicted_answer": "0.0125"
+  },
+  {
+    "id": "GS/2013/page_220.pdf-1",
+    "predicted_program": "[Insert your code here]",
+    "predicted_answer": ""
+  },
+  {
+    "id": "LKQ/2016/page_87.pdf-1",
+    "predicted_program": "? (Please provide your answer)",
+    "predicted_answer": ""
+  },
+  {
+    "id": "SNA/2013/page_84.pdf-1",
+    "predicted_program": "divide(-14.9, 531.6), multiply(#0, 100)",
+    "predicted_answer": "2.8144%"
+  },
+  {
+    "id": "DVN/2015/page_79.pdf-3",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "FIS/2017/page_64.pdf-4",
+    "predicted_program": "Please provide your code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "LMT/2014/page_77.pdf-3",
+    "predicted_program": "????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????",
+    "predicted_answer": ""
+  },
+  {
+    "id": "ETFC/2012/page_43.pdf-1",
+    "predicted_program": "Please provide your answer in the format specified above.",
+    "predicted_answer": "2.0"
+  },
+  {
+    "id": "HWM/2017/page_42.pdf-2",
+    "predicted_program": "Please provide your solution.",
+    "predicted_answer": "30"
+  },
+  {
+    "id": "GRMN/2006/page_68.pdf-2",
+    "predicted_program": "divide(subtract($268766, $6271), $265409)",
+    "predicted_answer": "0.9959"
+  },
+  {
+    "id": "JPM/2003/page_106.pdf-1",
+    "predicted_program": "Please generate the program and calculate the ratio of the firm commitments to provide liquidity on an asset-specific basis in 2003 compared to 2002.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "PNC/2012/page_247.pdf-2",
+    "predicted_program": "add(multiply(subtract(47, 8), 1), 4)",
+    "predicted_answer": "44"
+  },
+  {
+    "id": "SLG/2011/page_91.pdf-3",
+    "predicted_program": "? (Your code here)",
+    "predicted_answer": ""
+  },
+  {
+    "id": "PNC/2012/page_65.pdf-5",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "MS/2013/page_132.pdf-1",
+    "predicted_program": "add(multiply(subtract(divide(add(12240, 10410), 93033), 0.0159), 0.0002), 0.0003)",
+    "predicted_answer": "0.1065"
+  },
+  {
+    "id": "GPN/2010/page_89.pdf-2",
+    "predicted_program": "? (your code here)",
+    "predicted_answer": ""
+  },
+  {
+    "id": "TFX/2015/page_89.pdf-1",
+    "predicted_program": "? (Your code here)",
+    "predicted_answer": ""
+  },
+  {
+    "id": "ETR/2011/page_17.pdf-3",
+    "predicted_program": "subtract(4904, 5051), divide(#1, 5051)",
+    "predicted_answer": "-0.0474"
+  },
+  {
+    "id": "CDW/2015/page_93.pdf-3",
+    "predicted_program": "Please provide the table values and I'll generate the program.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "FIS/2016/page_31.pdf-1",
+    "predicted_program": "? (Your code here)",
+    "predicted_answer": ""
+  },
+  {
+    "id": "IP/2009/page_84.pdf-1",
+    "predicted_program": "Please provide your solution.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "CDW/2017/page_38.pdf-2",
+    "predicted_program": "Please enter your code here.",
+    "predicted_answer": "16.08%"
+  },
+  {
+    "id": "SYY/2005/page_70.pdf-2",
+    "predicted_program": "? (Your code here)",
+    "predicted_answer": ""
+  },
+  {
+    "id": "CB/2008/page_229.pdf-4",
+    "predicted_program": "Please provide your solution.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "GS/2013/page_72.pdf-1",
+    "predicted_program": "(Note: This problem requires a more complex calculation involving multiple operations. Please provide your solution in the format specified.)",
+    "predicted_answer": ""
+  },
+  {
+    "id": "GIS/2019/page_68.pdf-1",
+    "predicted_program": "Please provide your answer in the format specified above.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "CME/2017/page_89.pdf-3",
+    "predicted_program": "Please provide your solution.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AWK/2013/page_122.pdf-2",
+    "predicted_program": "Please enter your code here.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "V/2008/page_180.pdf-2",
+    "predicted_program": "Please enter your code here.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AAL/2010/page_72.pdf-1",
+    "predicted_program": "Please provide the ratio of the pension to the retiree medical and other service costs for the period 2016-2020.",
+    "predicted_answer": "5.0215"
+  },
+  {
+    "id": "ETR/2004/page_212.pdf-1",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "MRO/2004/page_46.pdf-4",
+    "predicted_program": "(subtract(45686, 6015), divide(#0, 6015)), (subtract(5145, 6015), divide(#0, 6015))",
+    "predicted_answer": "0.21667"
+  },
+  {
+    "id": "AES/2001/page_33.pdf-4",
+    "predicted_program": "add(divide(subtract(high(2000, first quarter), low(2000, first quarter)), 2), 1)",
+    "predicted_answer": "5.21575"
+  },
+  {
+    "id": "LMT/2014/page_50.pdf-2",
+    "predicted_program": "### Final Answer: 1600",
+    "predicted_answer": "1600"
+  },
+  {
+    "id": "AMAT/2013/page_37.pdf-1",
+    "predicted_program": "Please provide your solution. I'll wait for your response.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "C/2009/page_63.pdf-3",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "ADBE/2008/page_74.pdf-1",
+    "predicted_program": "Please provide the yearly amortization rate for the purchased technology.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "HIG/2011/page_53.pdf-3",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "BLL/2010/page_37.pdf-3",
+    "predicted_program": "Please provide your solution.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "JPM/2005/page_80.pdf-1",
+    "predicted_program": "? (Your code here)",
+    "predicted_answer": ""
+  },
+  {
+    "id": "CDNS/2015/page_30.pdf-3",
+    "predicted_program": "Please provide your solution.",
+    "predicted_answer": "Yes"
+  },
+  {
+    "id": "RSG/2013/page_123.pdf-1",
+    "predicted_program": "Please provide your answer in the format specified above.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "ECL/2017/page_69.pdf-1",
+    "predicted_program": "Please provide your solution.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "GS/2013/page_85.pdf-1",
+    "predicted_program": "Please provide the required information.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "GS/2018/page_69.pdf-3",
+    "predicted_program": "Please provide the total net revenues in the consolidated statements of earnings in 2016.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "JPM/2010/page_281.pdf-2",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AMT/2006/page_113.pdf-1",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "ETR/2004/page_212.pdf-4",
+    "predicted_program": "subtract(973.7, 931.3), divide(#0, 973.7), multiply(1, 0.043)",
+    "predicted_answer": "0.0417"
+  },
+  {
+    "id": "ECL/2017/page_79.pdf-1",
+    "predicted_program": "Please provide your answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "CME/2010/page_69.pdf-1",
+    "predicted_program": "Please provide your solution.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "JPM/2015/page_137.pdf-1",
+    "predicted_program": "Please write your program here.",
+    "predicted_answer": "16274"
+  },
+  {
+    "id": "AWK/2018/page_146.pdf-4",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "GIS/2018/page_110.pdf-3",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "GPN/2013/page_87.pdf-1",
+    "predicted_program": "? (Please provide your answer here)????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????",
+    "predicted_answer": ""
+  },
+  {
+    "id": "GPN/2013/page_92.pdf-2",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "ETR/2017/page_143.pdf-2",
+    "predicted_program": "subtract(divide(subtract(857679, 760000), 760000), 1)",
+    "predicted_answer": "0.1244"
+  },
+  {
+    "id": "DISH/2011/page_122.pdf-3",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "HWM/2018/page_96.pdf-1",
+    "predicted_program": "Please provide the program and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "CE/2009/page_65.pdf-2",
+    "predicted_program": "Please provide your code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "FIS/2012/page_48.pdf-3",
+    "predicted_program": "Please provide your code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "GS/2013/page_149.pdf-4",
+    "predicted_program": "Please provide your answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "BLL/2006/page_67.pdf-2",
+    "predicted_program": "Please provide your solution.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "FIS/2016/page_9.pdf-4",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "GS/2018/page_69.pdf-2",
+    "predicted_program": "? (Please provide the correct program and final answer)",
+    "predicted_answer": ""
+  },
+  {
+    "id": "DVN/2012/page_77.pdf-1",
+    "predicted_program": "Please provide your solution in the format specified above.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "ECL/2017/page_94.pdf-2",
+    "predicted_program": "subtract(35.0%, 24.4%)",
+    "predicted_answer": ""
+  },
+  {
+    "id": "SNA/2013/page_83.pdf-1",
+    "predicted_program": "Please provide the difference between income taxes paid and income tax expense for 2013.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "FIS/2006/page_31.pdf-2",
+    "predicted_program": "add(add(add(add(add(add(57+26+22+19+9+8+7),63),57),26),22),19),9)",
+    "predicted_answer": "251"
+  },
+  {
+    "id": "AMT/2012/page_144.pdf-2",
+    "predicted_program": "Please provide your solution in the format specified above.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "GPN/2013/page_92.pdf-3",
+    "predicted_program": "[Insert your code here]",
+    "predicted_answer": ""
+  },
+  {
+    "id": "V/2014/page_126.pdf-1",
+    "predicted_program": "add(add(add($172,000,000), $179,000,000), $147,000,000)",
+    "predicted_answer": "$498,000,000"
+  },
+  {
+    "id": "SLG/2011/page_91.pdf-2",
+    "predicted_program": "Please provide your solution.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "ILMN/2008/page_86.pdf-4",
+    "predicted_program": "Please provide the change in millions of company contributions to the employee benefit plans retirement plan between 2007 and 2008.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "MAS/2012/page_26.pdf-1",
+    "predicted_program": "(Note: This problem requires calculating the ratio of the percent of outstanding shares of the authorized repurchase of the company's common stock as of December 2012.)",
+    "predicted_answer": ""
+  },
+  {
+    "id": "UPS/2010/page_52.pdf-4",
+    "predicted_program": "Please write your program and calculate the percentage of contractual obligations and commitments in total that are debt principal and debt interest.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AMT/2012/page_118.pdf-1",
+    "predicted_program": "add(add(subtract(38519, 5536), 9922), add(71529, 83539)), add(368000, 96395)",
+    "predicted_answer": "488935"
+  },
+  {
+    "id": "AON/2007/page_188.pdf-1",
+    "predicted_program": "subtract(70, 53), divide(#1, 52)",
+    "predicted_answer": "0.32903"
+  },
+  {
+    "id": "CDW/2015/page_70.pdf-2",
+    "predicted_program": "$-6.3",
+    "predicted_answer": "0.033"
+  },
+  {
+    "id": "LMT/2014/page_77.pdf-2",
+    "predicted_program": "Please provide your solution.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "GPN/2008/page_78.pdf-1",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AON/2007/page_171.pdf-2",
+    "predicted_program": "Please provide your answer in the format specified above.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "HOLX/2009/page_127.pdf-2",
+    "predicted_program": "divide($2094800, $6156900)",
+    "predicted_answer": ""
+  },
+  {
+    "id": "PNC/2015/page_93.pdf-2",
+    "predicted_program": "divide(subtract(add(3321, 648), 927), add(7975, 369)), multiply(100, exp(0.01, 2))",
+    "predicted_answer": "0.4349"
+  },
+  {
+    "id": "C/2008/page_65.pdf-1",
+    "predicted_program": "Please provide your solution.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AMT/2006/page_113.pdf-2",
+    "predicted_program": "Please generate the program and calculate the net change in the balance of employee separations liability during 2004.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "DVN/2018/page_35.pdf-2",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AWK/2018/page_146.pdf-3",
+    "predicted_program": "[Insert your code here]",
+    "predicted_answer": ""
+  },
+  {
+    "id": "HIG/2011/page_53.pdf-1",
+    "predicted_program": "divide(57, 367)",
+    "predicted_answer": ""
+  },
+  {
+    "id": "NWS/2017/page_119.pdf-1",
+    "predicted_program": "Please provide the required information.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "MRO/2008/page_45.pdf-4",
+    "predicted_program": "? (Your code here)",
+    "predicted_answer": ""
+  },
+  {
+    "id": "JPM/2014/page_122.pdf-1",
+    "predicted_program": "Please provide your code here.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "MO/2016/page_19.pdf-2",
+    "predicted_program": "greater(altria group inc., altria group inc. peer group)",
+    "predicted_answer": "Yes"
+  },
+  {
+    "id": "TFX/2015/page_89.pdf-2",
+    "predicted_program": "Please provide your solution.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AMT/2008/page_94.pdf-2",
+    "predicted_program": "Please provide your answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AMT/2006/page_104.pdf-3",
+    "predicted_program": "Please provide your code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "RSG/2015/page_98.pdf-1",
+    "predicted_program": "Please generate the program and calculate the percentage change in the account balance in 2015.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "MO/2014/page_62.pdf-2",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "NCLH/2018/page_64.pdf-2",
+    "predicted_program": "Please provide your solution.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "STT/2006/page_95.pdf-1",
+    "predicted_program": "Please provide your answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "PNC/2012/page_174.pdf-3",
+    "predicted_program": "Please provide the change in nonperforming loans in millions.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "MAS/2017/page_27.pdf-3",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "HOLX/2009/page_127.pdf-1",
+    "predicted_program": "Please enter your code here.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AOS/2010/page_18.pdf-1",
+    "predicted_program": "Please provide your code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "GPN/2013/page_87.pdf-2",
+    "predicted_program": "Please provide your solution.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "STT/2011/page_69.pdf-2",
+    "predicted_program": "Please provide your answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "HUM/2009/page_105.pdf-1",
+    "predicted_program": "Please write your code here.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "HIG/2004/page_140.pdf-3",
+    "predicted_program": "????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????",
+    "predicted_answer": ""
+  },
+  {
+    "id": "GS/2018/page_69.pdf-1",
+    "predicted_program": "Please provide the total market making revenues in the consolidated statements of earnings of 2017, in billions.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "EL/2008/page_59.pdf-1",
+    "predicted_program": "(Note: Please enter your code here)",
+    "predicted_answer": "999800"
+  },
+  {
+    "id": "PNC/2012/page_100.pdf-2",
+    "predicted_program": "Please enter your code here.",
+    "predicted_answer": "112"
+  },
+  {
+    "id": "UAA/2016/page_42.pdf-3",
+    "predicted_program": "Please provide the necessary information to calculate the percentage change in inventories from 2015 to 2016.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "HII/2015/page_88.pdf-1",
+    "predicted_program": "Please provide the minimum yearly depreciation rate that can be used for land improvements.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "MRO/2004/page_125.pdf-2",
+    "predicted_program": "Please provide the program and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "GPN/2013/page_87.pdf-3",
+    "predicted_program": "Please provide your answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AWK/2013/page_122.pdf-1",
+    "predicted_program": "add(158578, 40620), subtract(158578, 18205), add(180993, 27229), subtract(180993, 30275), add(177947, 242), add(177947, 260)",
+    "predicted_answer": "181542"
+  },
+  {
+    "id": "MRO/2017/page_96.pdf-2",
+    "predicted_program": "????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AAL/2013/page_172.pdf-1",
+    "predicted_program": "divide(849, 5424)",
+    "predicted_answer": "0.15635"
+  },
+  {
+    "id": "HII/2015/page_121.pdf-2",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": "12.34"
+  },
+  {
+    "id": "DG/2010/page_136.pdf-2",
+    "predicted_program": "Please provide the minimum depreciation rate that can be used for furniture fixtures and equipment.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "MRO/2007/page_136.pdf-1",
+    "predicted_program": "Please provide your solution.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "DXC/2018/page_56.pdf-3",
+    "predicted_program": "Please provide your answer in the format specified above.",
+    "predicted_answer": "12.34"
+  },
+  {
+    "id": "GS/2015/page_188.pdf-4",
+    "predicted_program": "Please provide your answer in the format specified above.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AAL/2016/page_8.pdf-1",
+    "predicted_program": "divide(16800, 122300)",
+    "predicted_answer": "0.13743"
+  },
+  {
+    "id": "ETR/2013/page_21.pdf-4",
+    "predicted_program": "subtract(2045, 1854), divide(#1, 2045), multiply(#0, 100)",
+    "predicted_answer": "4.533333333333333%"
+  },
+  {
+    "id": "JPM/2018/page_90.pdf-6",
+    "predicted_program": "divide(subtract(cib markets net interest income, net interest income), cib markets net interest income)",
+    "predicted_answer": ""
+  },
+  {
+    "id": "UNP/2011/page_33.pdf-1",
+    "predicted_program": "Please provide your solution.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AMT/2012/page_118.pdf-4",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "JPM/2008/page_117.pdf-1",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "C/2008/page_65.pdf-2",
+    "predicted_program": "Please provide your solution.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "DG/2009/page_77.pdf-1",
+    "predicted_program": "Please provide the yearly depreciation rate for land improvements.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "DRE/2002/page_15.pdf-1",
+    "predicted_program": "Please provide the calculation.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "SNA/2007/page_69.pdf-1",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "HOLX/2006/page_71.pdf-1",
+    "predicted_program": "multiply(multiply(add(3650734, 567331), 1000000), 16.85), subtract(multiply(multiply(add(3650734, 567331), 1000000), 16.85), 32014)",
+    "predicted_answer": ""
+  },
+  {
+    "id": "ETR/2011/page_17.pdf-2",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "CDNS/2015/page_30.pdf-4",
+    "predicted_program": "????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????",
+    "predicted_answer": ""
+  },
+  {
+    "id": "GS/2017/page_132.pdf-1",
+    "predicted_program": "3810",
+    "predicted_answer": ""
+  },
+  {
+    "id": "MO/2014/page_39.pdf-1",
+    "predicted_program": "Please provide the program and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "UNP/2009/page_35.pdf-2",
+    "predicted_program": "(Note: You can use any combination of the given operations to generate your answer. Make sure to include all necessary calculations.) 1. What will 2010 operating ratio be if the average 2009 and 2008 increases occur in 2009?",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AWK/2018/page_146.pdf-1",
+    "predicted_program": "Please provide your answer in the format specified above.",
+    "predicted_answer": "5"
+  },
+  {
+    "id": "HII/2015/page_121.pdf-1",
+    "predicted_program": "Please provide your solution in the format: 'Program: [code] ### Final Answer: [result]'.",
+    "predicted_answer": "25"
+  },
+  {
+    "id": "GS/2018/page_78.pdf-2",
+    "predicted_program": "Please provide your solution.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "IP/2009/page_45.pdf-1",
+    "predicted_program": "Please write your program here.",
+    "predicted_answer": "0.33333"
+  },
+  {
+    "id": "PNC/2012/page_247.pdf-4",
+    "predicted_program": "add(subtract(47, 8), 1)",
+    "predicted_answer": "40"
+  },
+  {
+    "id": "AMT/2016/page_49.pdf-2",
+    "predicted_program": "Please provide your answer in the format 'Program: [code] ### Final Answer: [result]'.",
+    "predicted_answer": "46231101137.37"
+  },
+  {
+    "id": "RCL/2012/page_75.pdf-3",
+    "predicted_program": "Please provide the table values and I'll generate the program.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "GS/2017/page_132.pdf-4",
+    "predicted_program": "subtract(23280, 19201) = 40079",
+    "predicted_answer": "40079"
+  },
+  {
+    "id": "ZBH/2009/page_58.pdf-1",
+    "predicted_program": "divide(subtract(add(long-term debt, interest payments), add(purchase obligations, long-term income taxes payable)), add(total contractual obligations, other long-term liabilities))",
+    "predicted_answer": "0.0414"
+  },
+  {
+    "id": "AMAT/2018/page_33.pdf-2",
+    "predicted_program": "Please provide your solution. I'll wait for your response before proceeding further.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "BLK/2012/page_145.pdf-2",
+    "predicted_program": "(Note: Please provide your answer in the format specified above.)",
+    "predicted_answer": ""
+  },
+  {
+    "id": "SNA/2007/page_29.pdf-1",
+    "predicted_program": "Please provide your solution in the format specified above.",
+    "predicted_answer": "1.2959"
+  },
+  {
+    "id": "MSI/2008/page_69.pdf-2",
+    "predicted_program": "Please enter your code here.",
+    "predicted_answer": "-0.1155"
+  },
+  {
+    "id": "STT/2006/page_95.pdf-2",
+    "predicted_program": "Please provide your code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AMT/2007/page_29.pdf-1",
+    "predicted_program": "Please provide the square footage of properties in Massachusetts.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "BLL/2011/page_32.pdf-3",
+    "predicted_program": "? (Your answer here)",
+    "predicted_answer": ""
+  },
+  {
+    "id": "MRO/2008/page_45.pdf-3",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "MRK/2013/page_3.pdf-1",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "CE/2013/page_16.pdf-1",
+    "predicted_program": "Please write your program and calculate the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "ETR/2008/page_442.pdf-2",
+    "predicted_program": "Please provide the required information.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "CB/2008/page_229.pdf-2",
+    "predicted_program": "add(subtract(divide(add(multiply(64, 3), 64), 64), 64), 64)",
+    "predicted_answer": "192.0"
+  },
+  {
+    "id": "AMT/2010/page_99.pdf-2",
+    "predicted_program": "Please provide the program and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "GS/2014/page_74.pdf-2",
+    "predicted_program": "divide(45410, 179633) * 100",
+    "predicted_answer": "25.24"
+  },
+  {
+    "id": "AON/2018/page_87.pdf-4",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "GPN/2008/page_78.pdf-3",
+    "predicted_program": "divide(13536, 16594) ### Final Answer: 0.8195",
+    "predicted_answer": "0.8195"
+  },
+  {
+    "id": "GS/2012/page_142.pdf-4",
+    "predicted_program": "Please provide the maximum net derivative liabilities under bilateral agreements in millions for 2012 and 2011.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "GS/2013/page_149.pdf-3",
+    "predicted_program": "Please provide the code and the final answer.",
+    "predicted_answer": ""
+  }
+]

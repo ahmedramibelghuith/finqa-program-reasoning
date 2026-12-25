@@ -1,0 +1,2502 @@
+[
+  {
+    "id": "ETR/2016/page_23.pdf-2",
+    "predicted_program": "add(5829, 5735), subtract(#0, 944)",
+    "predicted_answer": "984"
+  },
+  {
+    "id": "INTC/2015/page_41.pdf-4",
+    "predicted_program": "divide(sum(30.7, 17.2, 2.1, 6.0), sum(30.7, 17.2, 32.8, 23.2))",
+    "predicted_answer": "0.14515151515151515"
+  },
+  {
+    "id": "ADI/2011/page_61.pdf-2",
+    "predicted_program": "subtract(20692, 4614), divide(#0, 100)",
+    "predicted_answer": "0.4437"
+  },
+  {
+    "id": "FIS/2010/page_70.pdf-2",
+    "predicted_program": "divide(121.4, 4187.8), multiply(#0, 100)",
+    "predicted_answer": "0.0289825625"
+  },
+  {
+    "id": "MAS/2017/page_27.pdf-2",
+    "predicted_program": "subtract(318.46, 206.49)",
+    "predicted_answer": "111.97"
+  },
+  {
+    "id": "SYY/2006/page_71.pdf-1",
+    "predicted_program": "subtract(39904000, 86842000), divide(#0, 39904000)",
+    "predicted_answer": "-0.5878264727265625"
+  },
+  {
+    "id": "AES/2010/page_227.pdf-3",
+    "predicted_program": "divide(subtract(sum([463, 2014, 2014, 497, 500, 3152]), 4612), sum([463, 2014, 2014, 497, 500]))",
+    "predicted_answer": "0.05176"
+  },
+  {
+    "id": "GS/2015/page_188.pdf-2",
+    "predicted_program": "divide(sum(317, 313, 301, 258, 226, 1160), 2575), multiply(#0, 100)",
+    "predicted_answer": "0.84488"
+  },
+  {
+    "id": "MO/2016/page_19.pdf-1",
+    "predicted_program": "greater(286.61, 198.09)",
+    "predicted_answer": "Yes"
+  },
+  {
+    "id": "CMCSA/2015/page_112.pdf-2",
+    "predicted_program": "subtract(1171, 1136)",
+    "predicted_answer": "-35"
+  },
+  {
+    "id": "STT/2007/page_111.pdf-3",
+    "predicted_program": "divide(subtract(4926, 4711), 1)*100",
+    "predicted_answer": "0.0422"
+  },
+  {
+    "id": "UAA/2016/page_42.pdf-2",
+    "predicted_program": "divide(subtract(total_debt_including_current_maturities, total_stockholders_equity), total_assets)",
+    "predicted_answer": "0.22235999999999997"
+  },
+  {
+    "id": "GIS/2018/page_110.pdf-2",
+    "predicted_program": "divide(137.4, 559.3), multiply(#0, 0.243)",
+    "predicted_answer": "0.044525200000000004"
+  },
+  {
+    "id": "JKHY/2019/page_18.pdf-3",
+    "predicted_program": "greater(281.09, 286.22)",
+    "predicted_answer": "No"
+  },
+  {
+    "id": "AWK/2014/page_121.pdf-2",
+    "predicted_program": "subtract(195237, 177947), divide(#0, 100)",
+    "predicted_answer": "0.1129"
+  },
+  {
+    "id": "MRO/2011/page_108.pdf-1",
+    "predicted_program": "divide(subtract(13928, 9280), 3)",
+    "predicted_answer": "2556.666666667"
+  },
+  {
+    "id": "RCL/2012/page_75.pdf-1",
+    "predicted_program": "# of continents = 7",
+    "predicted_answer": "65.05714285714286"
+  },
+  {
+    "id": "ETR/2017/page_372.pdf-1",
+    "predicted_program": "add(divide(705.4, 2), divide(703.1, 2))",
+    "predicted_answer": "704.255"
+  },
+  {
+    "id": "ADBE/2008/page_89.pdf-3",
+    "predicted_program": "divide(add(139549, 15300000), 139549)",
+    "predicted_answer": "10.5685"
+  },
+  {
+    "id": "JPM/2010/page_273.pdf-2",
+    "predicted_program": "add(divide(8291, 1000), divide(6263, 1000)) ###",
+    "predicted_answer": "9.1594"
+  },
+  {
+    "id": "PNC/2012/page_68.pdf-2",
+    "predicted_program": "subtract(843, 772), divide(#0, 100)",
+    "predicted_answer": "0.09825612820507971"
+  },
+  {
+    "id": "FIS/2016/page_31.pdf-2",
+    "predicted_program": "subtract(311.81, 100.00), divide(#0, 100)",
+    "predicted_answer": "0.05345"
+  },
+  {
+    "id": "AMT/2016/page_49.pdf-1",
+    "predicted_program": "subtract(101.88, 83.07), divide(#0, 100)",
+    "predicted_answer": "0.1845"
+  },
+  {
+    "id": "MAR/2018/page_43.pdf-2",
+    "predicted_program": "divide(subtract(sum([230, 2073, 286, 136]), 10483), sum([230, 2073, 286, 136]))",
+    "predicted_answer": "0.017571428571428572"
+  },
+  {
+    "id": "AAL/2016/page_8.pdf-4",
+    "predicted_program": "divide(26900, 16900)",
+    "predicted_answer": "1.5874"
+  },
+  {
+    "id": "ETFC/2007/page_18.pdf-1",
+    "predicted_program": "divide(219000, 83000)",
+    "predicted_answer": "2.6585"
+  },
+  {
+    "id": "GPN/2010/page_87.pdf-3",
+    "predicted_program": "divide(abs(18.1), abs(14.6)), multiply(#0, 100), divide(#0, 100)",
+    "predicted_answer": "1.25"
+  },
+  {
+    "id": "ADBE/2008/page_89.pdf-2",
+    "predicted_program": "subtract(139549, 201808), divide(#0, 100)",
+    "predicted_answer": "-0.4236"
+  },
+  {
+    "id": "DG/2005/page_44.pdf-2",
+    "predicted_program": "add(add(0.6, 0.2), add(0.5, 0.5)), divide(#0, 1000000)",
+    "predicted_answer": "1.76"
+  },
+  {
+    "id": "ALXN/2016/page_153.pdf-2",
+    "predicted_program": "divide(175, sum(2014, 2756))",
+    "predicted_answer": "0.06371544871795316"
+  },
+  {
+    "id": "UNP/2015/page_56.pdf-1",
+    "predicted_program": "divide(3581, 21813), multiply(#0, 100)",
+    "predicted_answer": "0.16562151515151516"
+  },
+  {
+    "id": "C/2009/page_45.pdf-1",
+    "predicted_program": "divide(subtract(3173, 896), 3173), multiply(#0, 100)",
+    "predicted_answer": "0.96582"
+  },
+  {
+    "id": "AAPL/2006/page_100.pdf-3",
+    "predicted_program": "greater(829, 55) + 5",
+    "predicted_answer": "884"
+  },
+  {
+    "id": "JPM/2018/page_90.pdf-1",
+    "predicted_program": "divide(subtract(52600, 3087), subtract(1619553, 609635)), multiply(#0, 100)",
+    "predicted_answer": "1.6124211657646956"
+  },
+  {
+    "id": "PNC/2012/page_65.pdf-4",
+    "predicted_program": "subtract(51052, 367), divide(#0, 1000000000)",
+    "predicted_answer": "0.013713"
+  },
+  {
+    "id": "ABMD/2008/page_86.pdf-1",
+    "predicted_program": "add(168, 56)",
+    "predicted_answer": "224"
+  },
+  {
+    "id": "ETFC/2012/page_24.pdf-1",
+    "predicted_program": "divide(254000, 254000 + 107000 + 102000 + 91000 + 66000 + 39000 + 25000), multiply(#0, 100)",
+    "predicted_answer": "0.4817640425531914"
+  },
+  {
+    "id": "ETFC/2007/page_18.pdf-2",
+    "predicted_program": "divide(166000, 219000)",
+    "predicted_answer": "0.07585957446808501"
+  },
+  {
+    "id": "GS/2017/page_179.pdf-4",
+    "predicted_program": "add(5.7, 6.1), add(this, 8.1), multiply(#0, 1000000)",
+    "predicted_answer": "20200000"
+  },
+  {
+    "id": "MKTX/2004/page_99.pdf-3",
+    "predicted_program": "subtract(110000000, 100000000) for 2004",
+    "predicted_answer": "10000000"
+  },
+  {
+    "id": "ETR/2013/page_21.pdf-3",
+    "predicted_program": "subtract(2045, 1854)",
+    "predicted_answer": "-191"
+  },
+  {
+    "id": "GS/2013/page_220.pdf-2",
+    "predicted_program": "subtract(248.36, 236.20)",
+    "predicted_answer": "12.16"
+  },
+  {
+    "id": "FBHS/2017/page_83.pdf-1",
+    "predicted_program": "add(subtract(421600, 160196), subtract(428328, 58285))",
+    "predicted_answer": "452249"
+  },
+  {
+    "id": "ZBH/2008/page_57.pdf-2",
+    "predicted_program": "divide(subtract(sum([460.1, 116.9, 237.0]), sum([149.3, 56.8])), sum([460.1]))",
+    "predicted_answer": "0.8571428571428571"
+  },
+  {
+    "id": "K/2006/page_52.pdf-2",
+    "predicted_program": "add(divide(1143.3, 3), divide(1229.0, 3))",
+    "predicted_answer": "1182.3333333333333"
+  },
+  {
+    "id": "GPN/2014/page_92.pdf-1",
+    "predicted_program": "multiply(766801, 40.85), add(#0, 8945694)",
+    "predicted_answer": "8976295.45"
+  },
+  {
+    "id": "FIS/2017/page_64.pdf-3",
+    "predicted_program": "divide(subtract(35, 32), 1)*100, add(divide(subtract(47, 34), 1)*100, divide(subtract(42, 34), 1)*100), divide(add(subtract(130, 106), 129), 1)*100",
+    "predicted_answer": "3.92602"
+  },
+  {
+    "id": "BLL/2010/page_37.pdf-2",
+    "predicted_program": "subtract(559.7, 515.2)",
+    "predicted_answer": "0.044653"
+  },
+  {
+    "id": "PNC/2012/page_65.pdf-1",
+    "predicted_program": "divide(12450, 61018), multiply(#0, 100)",
+    "predicted_answer": "0.20263"
+  },
+  {
+    "id": "SNA/2018/page_31.pdf-1",
+    "predicted_program": "divide(215.7, 630000), multiply(#0, 100)",
+    "predicted_answer": "0.03416"
+  },
+  {
+    "id": "FIS/2016/page_45.pdf-4",
+    "predicted_program": "subtract(divide(3264, 14429), subtract(divide(2712, 14429), divide(1068, 14429)))",
+    "predicted_answer": "0.0133122360679775"
+  },
+  {
+    "id": "ETFC/2011/page_144.pdf-2",
+    "predicted_program": "divide(sum(add(multiply(face_value, greater(maturity_date, december_31_2010))), sum(multiply(annual_interest_rate, face_value, greater(maturity_date, december_31_2010)))), add(sum(multiply(face_value, greater(maturity_date, december_31_2010))), sum(multiply(annual_interest_rate, face_value, greater(maturity_date, december_31_2010)))), divide(sum(add(multiply(face_value, less_than_or_equal(maturity_date, december_31_2010))), sum(multiply(annual_interest_rate, face_value, less_than_or_equal(maturity_date, december_31_2010)))), sum(add(multiply(face_value, less_than_or_equal(maturity_date, december_31_2010)), multiply(0.002, sum(add(multiply(",
+    "predicted_answer": ""
+  },
+  {
+    "id": "STT/2009/page_127.pdf-4",
+    "predicted_program": "add(multiply(-1636,-1000000), multiply(-5205,-1000000))",
+    "predicted_answer": "-11236000000"
+  },
+  {
+    "id": "ILMN/2008/page_82.pdf-1",
+    "predicted_program": "divide(3000000, 401362)",
+    "predicted_answer": "7.4683"
+  },
+  {
+    "id": "ETR/2004/page_239.pdf-3",
+    "predicted_program": "divide(subtract(426.6, 380.2), 380.2)",
+    "predicted_answer": "0.1174"
+  },
+  {
+    "id": "HOLX/2007/page_126.pdf-2",
+    "predicted_program": "subtract(73200, add(2800, 12300, 17000, 2800, 9500)) / 73200",
+    "predicted_answer": "0.5834"
+  },
+  {
+    "id": "FBHS/2017/page_83.pdf-2",
+    "predicted_program": "divide(subtract(58.02, 45.13), 52.35)",
+    "predicted_answer": "0.91486"
+  },
+  {
+    "id": "UA/2007/page_70.pdf-2",
+    "predicted_program": "divide(10.8, 112.7), multiply(#0, 100)",
+    "predicted_answer": "9.53574%"
+  },
+  {
+    "id": "FIS/2012/page_48.pdf-1",
+    "predicted_program": "divide(subtract(26.4, 18.6), 26.4), multiply(#0, 100)",
+    "predicted_answer": "18.6521"
+  },
+  {
+    "id": "AON/2015/page_96.pdf-1",
+    "predicted_program": "add(divide(subtract(411636, 556000), 2), divide(300000, 2))",
+    "predicted_answer": "266666.66666666665"
+  },
+  {
+    "id": "CME/2010/page_91.pdf-1",
+    "predicted_program": "subtract(8.8, 11.2), divide(#0, 8.8)",
+    "predicted_answer": "0.27343282212258064"
+  },
+  {
+    "id": "HIG/2004/page_140.pdf-1",
+    "predicted_program": "divide(294, 30), multiply(#0, 100)",
+    "predicted_answer": "9.800000000000001"
+  },
+  {
+    "id": "CME/2010/page_123.pdf-2",
+    "predicted_program": "multiply(1211143, 308.10), add(#0, multiply(5156223, 1))",
+    "predicted_answer": "3731211233.3"
+  },
+  {
+    "id": "AON/2007/page_175.pdf-2",
+    "predicted_program": "subtract(116, 1014), add(#0, 155), subtract(#0, 141), add(#0, 4)",
+    "predicted_answer": ""
+  },
+  {
+    "id": "ETR/2013/page_21.pdf-2",
+    "predicted_program": "subtract(1951, 1854), divide(#0, 9), subtract(#0, divide(-194, 9))",
+    "predicted_answer": "0.03236"
+  },
+  {
+    "id": "ABMD/2005/page_29.pdf-2",
+    "predicted_program": "greater(28000, 19000)",
+    "predicted_answer": ""
+  },
+  {
+    "id": "NWS/2017/page_119.pdf-2",
+    "predicted_program": "divide(116, 216), multiply(#0, 100)",
+    "predicted_answer": "0.5375"
+  },
+  {
+    "id": "PNC/2012/page_65.pdf-3",
+    "predicted_program": "divide(sum(49447, 51052), sum(59801))",
+    "predicted_answer": "0.21258"
+  },
+  {
+    "id": "AES/2010/page_227.pdf-4",
+    "predicted_program": "subtract(divide(497, 12), divide(101.458, 100))",
+    "predicted_answer": "0.03376357142857143"
+  },
+  {
+    "id": "PNC/2012/page_68.pdf-4",
+    "predicted_program": "divide(772, 1392), multiply(#0, 100)",
+    "predicted_answer": "0.5578"
+  },
+  {
+    "id": "GIS/2017/page_31.pdf-1",
+    "predicted_program": "divide(subtract(sum([3112.0, 3437.5, 1934.1, 3583.7]), sum([604.2, 2304.8, 264.3, 264.3, 15.1])), sum([8290.6, 83.8, 500.7, 1.2]))",
+    "predicted_answer": "0.21158"
+  },
+  {
+    "id": "PM/2017/page_32.pdf-1",
+    "predicted_program": "subtract(3.79%, 1.51%), multiply(#0, 100)",
+    "predicted_answer": "125.64"
+  },
+  {
+    "id": "CME/2010/page_123.pdf-4",
+    "predicted_program": "divide(1211143, 1217121), multiply(#0, 100)",
+    "predicted_answer": "0.9964350425751306"
+  },
+  {
+    "id": "HUM/2014/page_44.pdf-1",
+    "predicted_program": "subtract(201, 125), divide(#0, 125)",
+    "predicted_answer": "0.6154"
+  },
+  {
+    "id": "VNO/2014/page_57.pdf-1",
+    "predicted_program": "subtract(201, 100), subtract(171, 100), subtract(166, 100), add(add(add(subtract(128, 100), subtract(118, 100)), subtract(115, 100)), subtract(123, 100))",
+    "predicted_answer": "112.0"
+  },
+  {
+    "id": "MSI/2014/page_76.pdf-3",
+    "predicted_program": "multiply(divide(subtract(22.1, 21.7), 100), multiply(exp(divide(add(log(divide(5.9, 5.2)), divide(0.016, 2))), 5.2), subtract(1, divide(divide(5.9, 5.2)))))",
+    "predicted_answer": "0.93157"
+  },
+  {
+    "id": "MRO/2008/page_45.pdf-1",
+    "predicted_program": "add(2365, 850), add(#0, 176), add(#0, 780), add(#0, 3000), add(#0, 985), add(#0, 160)",
+    "predicted_answer": "6766"
+  },
+  {
+    "id": "CB/2010/page_83.pdf-1",
+    "predicted_program": "subtract(98000000, 64000000)",
+    "predicted_answer": "34000000"
+  },
+  {
+    "id": "GS/2017/page_86.pdf-2",
+    "predicted_program": "divide(subtract(78227, 4572), divide(add(937424, 408164), 2))",
+    "predicted_answer": "0.06323"
+  },
+  {
+    "id": "BLL/2012/page_31.pdf-3",
+    "predicted_program": "subtract(207.62, 97.13)",
+    "predicted_answer": "110.49"
+  },
+  {
+    "id": "BLL/2012/page_31.pdf-4",
+    "predicted_program": "subtract(207.62, 107.76)",
+    "predicted_answer": "99.86"
+  },
+  {
+    "id": "MRO/2007/page_136.pdf-2",
+    "predicted_program": "divide(37000000, 1.4)*1000000",
+    "predicted_answer": "26428571.43"
+  },
+  {
+    "id": "AMT/2012/page_50.pdf-3",
+    "predicted_program": "divide(102400, 15790)",
+    "predicted_answer": "1.9732"
+  },
+  {
+    "id": "AWK/2012/page_117.pdf-4",
+    "predicted_program": "divide(74360, 180993)",
+    "predicted_answer": "0.40887"
+  },
+  {
+    "id": "SNA/2007/page_49.pdf-4",
+    "predicted_program": "subtract(1.11, 1.08), divide(#0, 1.08)",
+    "predicted_answer": "0.0102"
+  },
+  {
+    "id": "GS/2015/page_188.pdf-1",
+    "predicted_program": "divide(1160, 2575), multiply(#0, 100)",
+    "predicted_answer": "0.4488888888888889"
+  },
+  {
+    "id": "UPS/2012/page_32.pdf-4",
+    "predicted_program": "subtract(86.42, 80.20), divide(#0, 100)",
+    "predicted_answer": "0.0842"
+  },
+  {
+    "id": "AON/2015/page_96.pdf-3",
+    "predicted_program": "divide(sum(411636, 300000, 350000), 3)",
+    "predicted_answer": "133333.333"
+  },
+  {
+    "id": "STT/2009/page_127.pdf-2",
+    "predicted_program": "subtract(5650, 2238)",
+    "predicted_answer": "3412"
+  },
+  {
+    "id": "RSG/2018/page_94.pdf-1",
+    "predicted_program": "subtract(44.0, 34.3), divide(#0, 34.3)",
+    "predicted_answer": "0.2097"
+  },
+  {
+    "id": "MRO/2004/page_46.pdf-1",
+    "predicted_program": "divide(sum(45686, 42749), 45686)",
+    "predicted_answer": "0.93855"
+  },
+  {
+    "id": "IP/2006/page_30.pdf-1",
+    "predicted_program": "divide(6930, 7135), multiply(#0, 0.44), add(subtract(3000, 6930), #0), divide(add(3500, #0), 6930)",
+    "predicted_answer": "0.3463529411765"
+  },
+  {
+    "id": "APD/2016/page_40.pdf-2",
+    "predicted_program": "add(divide(895.2, 3), divide(762.6, 3))",
+    "predicted_answer": "867.4666666666667"
+  },
+  {
+    "id": "CDNS/2018/page_66.pdf-4",
+    "predicted_program": "subtract(772709, 426932), add(91640), add(-8349), add(2638)",
+    "predicted_answer": "326722"
+  },
+  {
+    "id": "CDNS/2015/page_30.pdf-2",
+    "predicted_program": "subtract(137.90, 100.00), divide(#0, 100)",
+    "predicted_answer": "0.379"
+  },
+  {
+    "id": "AAPL/2006/page_131.pdf-2",
+    "predicted_program": "add(362400, 9378423), divide(#0, 1000000)",
+    "predicted_answer": "3.7984"
+  },
+  {
+    "id": "L/2009/page_84.pdf-4",
+    "predicted_program": "divide(subtract(179.47, 100.00), 100.00), divide(subtract(135.92, 100.00), 100.00), divide(subtract(121.48, 100.00), 100.00)",
+    "predicted_answer": "0.4385"
+  },
+  {
+    "id": "ECL/2016/page_52.pdf-4",
+    "predicted_program": "divide(4968, 1000000)",
+    "predicted_answer": "0.04968"
+  },
+  {
+    "id": "ETR/2011/page_301.pdf-1",
+    "predicted_program": "subtract(63003, 23596), divide(#0, 63003)",
+    "predicted_answer": "0.6182549019607844"
+  },
+  {
+    "id": "AWK/2013/page_122.pdf-3",
+    "predicted_program": "divide(7439, 180993), multiply(#0, 100)",
+    "predicted_answer": "0.04137351515151515"
+  },
+  {
+    "id": "DISCA/2014/page_64.pdf-1",
+    "predicted_program": "subtract(disca[5], disca[0]), divide(#0, disca[0])",
+    "predicted_answer": "1.2465"
+  },
+  {
+    "id": "C/2009/page_45.pdf-2",
+    "predicted_program": "divide(subtract(3173, 896), subtract(3332, 988))",
+    "predicted_answer": "0.93855"
+  },
+  {
+    "id": "GPN/2013/page_92.pdf-1",
+    "predicted_program": "divide(11057, 57096)",
+    "predicted_answer": "0.19357"
+  },
+  {
+    "id": "GPN/2010/page_89.pdf-4",
+    "predicted_program": "subtract(sum(multiply(762, 42)), sum(multiply(518, 39))), divide(abs(#0), sum(multiply(518, 39)))",
+    "predicted_answer": "0.13355"
+  },
+  {
+    "id": "AON/2010/page_86.pdf-1",
+    "predicted_program": "divide(2715, 4932)",
+    "predicted_answer": "0.54955"
+  },
+  {
+    "id": "EOG/2018/page_75.pdf-1",
+    "predicted_program": "add(383221, divide(subtract(466421, 383221), 2))",
+    "predicted_answer": "425351.5"
+  },
+  {
+    "id": "CME/2010/page_69.pdf-2",
+    "predicted_program": "divide(sum([750.0, 750.0, 612.5]), sum([420.5]))",
+    "predicted_answer": "1.6878571428571428"
+  },
+  {
+    "id": "GS/2014/page_51.pdf-2",
+    "predicted_program": "subtract(255534, 230667)",
+    "predicted_answer": "24866.000000000003"
+  },
+  {
+    "id": "UNP/2007/page_25.pdf-1",
+    "predicted_program": "subtract(2880, 2426), divide(#0, 1000000)",
+    "predicted_answer": "454.38"
+  },
+  {
+    "id": "AES/2002/page_128.pdf-2",
+    "predicted_program": "subtract(30, 20), subtract(20, 15), subtract(15, 11), subtract(11, 9), subtract(9, 8), subtract(8, 4), subtract(4, #0)",
+    "predicted_answer": "121.5"
+  },
+  {
+    "id": "AMT/2016/page_49.pdf-3",
+    "predicted_program": "divide(subtract(118.09, 108.11), 1), multiply(100, #0)",
+    "predicted_answer": "0.083284"
+  },
+  {
+    "id": "ADBE/1999/page_64.pdf-3",
+    "predicted_program": "subtract(subtract(8867, 2014), add(subtract(8867, 6221), 1874))",
+    "predicted_answer": "7583"
+  },
+  {
+    "id": "GPN/2008/page_78.pdf-2",
+    "predicted_program": "subtract(13536, 4091), subtract(#0, 1031), divide(#0, 16594)",
+    "predicted_answer": "0.38681464266130465"
+  },
+  {
+    "id": "PNC/2012/page_68.pdf-1",
+    "predicted_program": "divide(subtract(2220, 1522), 1522), multiply(100, #0)",
+    "predicted_answer": "43.8753"
+  },
+  {
+    "id": "MRO/2013/page_19.pdf-3",
+    "predicted_program": "divide(add(586, 3057, 236), 3)",
+    "predicted_answer": "1.28444"
+  },
+  {
+    "id": "C/2008/page_22.pdf-2",
+    "predicted_program": "add(469, 534), subtract(306), divide(#0, 1000000)",
+    "predicted_answer": "1011"
+  },
+  {
+    "id": "UPS/2007/page_49.pdf-1",
+    "predicted_program": "add(10527, 8026, 3465, 285, 560, 6919)",
+    "predicted_answer": "13265.6"
+  },
+  {
+    "id": "NCLH/2018/page_64.pdf-1",
+    "predicted_program": "divide(1767383, 5304579), multiply(#0, 100)",
+    "predicted_answer": "0.0332265275122422"
+  },
+  {
+    "id": "MKTX/2012/page_42.pdf-1",
+    "predicted_program": "subtract(37.79, 24.19)",
+    "predicted_answer": "13.60"
+  },
+  {
+    "id": "PNC/2014/page_111.pdf-2",
+    "predicted_program": "subtract(10728, 10560)",
+    "predicted_answer": "168.0"
+  },
+  {
+    "id": "AWK/2014/page_121.pdf-1",
+    "predicted_program": "add(195237, 542705), subtract(180993), add(-6323), add(-628049), subtract(30275), subtract(36528), add(157), add(-242)",
+    "predicted_answer": "224769"
+  },
+  {
+    "id": "AAL/2013/page_172.pdf-4",
+    "predicted_program": "divide(3329, 5424), multiply(#0, 1246)",
+    "predicted_answer": "0.6938"
+  },
+  {
+    "id": "ECL/2016/page_52.pdf-1",
+    "predicted_program": "subtract(327, 184), divide(#0, 327)",
+    "predicted_answer": "0.5653559523809524"
+  },
+  {
+    "id": "JPM/2010/page_281.pdf-3",
+    "predicted_program": "divide(521.3, 655.0), multiply(#0, 100)",
+    "predicted_answer": "0.8013"
+  },
+  {
+    "id": "CME/2017/page_40.pdf-2",
+    "predicted_program": "divide(subtract(208.14, 132.39), 5)",
+    "predicted_answer": "0.13542"
+  },
+  {
+    "id": "AMT/2012/page_50.pdf-1",
+    "predicted_program": "divide(102400, 619314), multiply(#0, 100)",
+    "predicted_answer": "0.16498"
+  },
+  {
+    "id": "SNA/2012/page_110.pdf-2",
+    "predicted_program": "subtract(add(707, 203), add(509, 54208))",
+    "predicted_answer": "1226.3"
+  },
+  {
+    "id": "GPN/2010/page_89.pdf-3",
+    "predicted_program": "add(add(add(multiply(43, 518), multiply(42, 430)), multiply(302, 42)), add(multiply(159, 42), multiply(167, 42)))",
+    "predicted_answer": "3055.000000000001"
+  },
+  {
+    "id": "C/2018/page_175.pdf-3",
+    "predicted_program": "divide(5186, 9062), multiply(#0, 100)",
+    "predicted_answer": "0.57255"
+  },
+  {
+    "id": "AMT/2012/page_118.pdf-2",
+    "predicted_program": "divide(83539, 1500)",
+    "predicted_answer": "5569.266666666667"
+  },
+  {
+    "id": "DISCA/2011/page_49.pdf-1",
+    "predicted_program": "divide(subtract(296.67, 102.53), 100)",
+    "predicted_answer": "1.89753"
+  },
+  {
+    "id": "ZBH/2007/page_67.pdf-2",
+    "predicted_program": "divide(25.2, 6.1), subtract(#0, 1)",
+    "predicted_answer": "3.8825416455172414"
+  },
+  {
+    "id": "RSG/2016/page_145.pdf-1",
+    "predicted_program": "divide(120000, 120000)",
+    "predicted_answer": "1.0"
+  },
+  {
+    "id": "ZBH/2009/page_58.pdf-2",
+    "predicted_program": "divide(1095.6, 2719.3), multiply(#0, 100)",
+    "predicted_answer": "0.4005123787944121"
+  },
+  {
+    "id": "DRE/2008/page_46.pdf-2",
+    "predicted_program": "divide(subtract(217692, 2968), 149393)",
+    "predicted_answer": "1.4275"
+  },
+  {
+    "id": "IP/2006/page_75.pdf-2",
+    "predicted_program": "add(divide(sum([144, 117, 94, 74, 60, 110]), sum([2329, 462, 362, 352, 323, 1794])), divide(divide(sum([23, 19, 15, 7, 5, 7]), sum([335, 199, 157, 143, 141, 331])), 100)) * 100",
+    "predicted_answer": "0.022152380952380953"
+  },
+  {
+    "id": "DRE/2002/page_15.pdf-2",
+    "predicted_program": "subtract(60692, 45708), divide(#0, 60692)",
+    "predicted_answer": "0.07532702602654154"
+  },
+  {
+    "id": "MRO/2003/page_84.pdf-3",
+    "predicted_program": "subtract(57, 41)",
+    "predicted_answer": "0.39216"
+  },
+  {
+    "id": "AON/2007/page_171.pdf-1",
+    "predicted_program": "subtract(-1010, -726)",
+    "predicted_answer": "284"
+  },
+  {
+    "id": "K/2013/page_23.pdf-1",
+    "predicted_program": "multiply(underlying_operating_profit_2013, 1.05)",
+    "predicted_answer": "2185.35"
+  },
+  {
+    "id": "AMT/2003/page_102.pdf-2",
+    "predicted_program": "divide(subtract(109435, 73684), 73684)",
+    "predicted_answer": "1.4832152542372881"
+  },
+  {
+    "id": "JPM/2018/page_90.pdf-5",
+    "predicted_program": "subtract(3.25%, 2.51%)",
+    "predicted_answer": "0.74"
+  },
+  {
+    "id": "AMT/2014/page_160.pdf-4",
+    "predicted_program": "greater(655.0, 574438)",
+    "predicted_answer": ""
+  },
+  {
+    "id": "PNC/2007/page_92.pdf-2",
+    "predicted_program": "divide(sum(9557, 6337), 2)",
+    "predicted_answer": "7818.571428571428"
+  },
+  {
+    "id": "ETR/2016/page_23.pdf-3",
+    "predicted_program": "add(5735, subtract(subtract(5829, 187), 95))",
+    "predicted_answer": "5812.05"
+  },
+  {
+    "id": "IP/2006/page_31.pdf-2",
+    "predicted_program": "divide(955, 4925), multiply(#0, 100)",
+    "predicted_answer": "0.19615448979591836"
+  },
+  {
+    "id": "HST/2018/page_135.pdf-1",
+    "predicted_program": "subtract($ 11, $ 11)",
+    "predicted_answer": "0"
+  },
+  {
+    "id": "PNC/2012/page_174.pdf-5",
+    "predicted_program": "divide(1589, 2859), multiply(#0, 100)",
+    "predicted_answer": "0.55562"
+  },
+  {
+    "id": "CME/2017/page_40.pdf-5",
+    "predicted_program": "greater(370.32, 208.14)",
+    "predicted_answer": ""
+  },
+  {
+    "id": "CMCSA/2015/page_67.pdf-2",
+    "predicted_program": "divide(2424, 7034), multiply(#0, 100)",
+    "predicted_answer": "0.34554"
+  },
+  {
+    "id": "ANET/2015/page_156.pdf-2",
+    "predicted_program": "subtract(18917, 1336)",
+    "predicted_answer": "18781"
+  },
+  {
+    "id": "AMAT/2013/page_37.pdf-2",
+    "predicted_program": "multiply(100000, add(subtract(127.94, 100.00), add(138.29, 100.00), add(159.32, 100.00), add(175.76, 100.00), add(202.61, 100.00)))",
+    "predicted_answer": "1131290.0"
+  },
+  {
+    "id": "PNC/2012/page_247.pdf-3",
+    "predicted_program": "subtract(54, 43), divide(#0, 54)",
+    "predicted_answer": "0.1818"
+  },
+  {
+    "id": "HOLX/2006/page_100.pdf-1",
+    "predicted_program": "divide(6900, 31300)",
+    "predicted_answer": "0.21987201123529412"
+  },
+  {
+    "id": "UPS/2007/page_98.pdf-1",
+    "predicted_program": "add(multiply(1.8, 9.80), add(multiply(1.9, 10.30), multiply(2.0, 9.46)))",
+    "predicted_answer": "32.14"
+  },
+  {
+    "id": "CB/2010/page_83.pdf-2",
+    "predicted_program": "subtract(divide(sum(multiply(2017, 18)), sum(multiply(2010, 1))), divide(sum(multiply(2017, 18)), sum(multiply(2009, 1))))",
+    "predicted_answer": "0.026666666666666665"
+  },
+  {
+    "id": "GPN/2018/page_94.pdf-1",
+    "predicted_program": "add(multiply(1226, 78.29), multiply(650, 109.85))",
+    "predicted_answer": "115181.1"
+  },
+  {
+    "id": "BLK/2014/page_120.pdf-2",
+    "predicted_program": "divide(sum(111, 112, 111, 105, 613), sum(111, 112, 111, 105, 126))",
+    "predicted_answer": "0.93962"
+  },
+  {
+    "id": "AWK/2014/page_121.pdf-4",
+    "predicted_program": "divide(6498, 628049), multiply(#0, 100)",
+    "predicted_answer": "0.010351515151515152"
+  },
+  {
+    "id": "DG/2010/page_136.pdf-1",
+    "predicted_program": "# find the maximum useful life for furniture fixtures and equipment",
+    "predicted_answer": "0.1"
+  },
+  {
+    "id": "MKTX/2004/page_99.pdf-1",
+    "predicted_program": "subtract(110000000, subtract(110000000, 100000000))",
+    "predicted_answer": "100000000"
+  },
+  {
+    "id": "DG/2007/page_67.pdf-1",
+    "predicted_program": "subtract(9.4, 0.2), subtract(#0, 9.0)",
+    "predicted_answer": "8.998"
+  },
+  {
+    "id": "EOG/2018/page_75.pdf-2",
+    "predicted_program": "divide(12, 29), multiply(#0, 100)",
+    "predicted_answer": "0.4138"
+  },
+  {
+    "id": "AES/2001/page_33.pdf-2",
+    "predicted_program": "subtract(52.25, 39.95)",
+    "predicted_answer": "12.30"
+  },
+  {
+    "id": "CMCSA/2015/page_67.pdf-1",
+    "predicted_program": "divide(2424, 7034), multiply(#0, 100)",
+    "predicted_answer": "0.3478"
+  },
+  {
+    "id": "SLG/2001/page_48.pdf-3",
+    "predicted_program": "add(divide(sum([notional_value]), 3), #0)",
+    "predicted_answer": "56666.67"
+  },
+  {
+    "id": "JKHY/2017/page_26.pdf-1",
+    "predicted_program": "divide(271.10, 197.92), subtract(#0, 1)",
+    "predicted_answer": "0.40352"
+  },
+  {
+    "id": "CE/2016/page_19.pdf-3",
+    "predicted_program": "subtract(86, 119)",
+    "predicted_answer": "-33"
+  },
+  {
+    "id": "GS/2012/page_189.pdf-2",
+    "predicted_program": "max_tier_2_capital = greater(tier_1_capital[1], tier_1_capital[0])",
+    "predicted_answer": "3900000000"
+  },
+  {
+    "id": "FIS/2016/page_45.pdf-2",
+    "predicted_program": "divide(332, 10591), add(divide(1068, 14429), divide(2712, 14429))",
+    "predicted_answer": "0.0315"
+  },
+  {
+    "id": "SNA/2007/page_69.pdf-3",
+    "predicted_program": "subtract(-3.7, -4.9), divide(#0, -1)",
+    "predicted_answer": "-0.1321"
+  },
+  {
+    "id": "IPG/2017/page_92.pdf-2",
+    "predicted_program": "subtract(79.0, 53.9)/79.0",
+    "predicted_answer": "0.3315154641025641"
+  },
+  {
+    "id": "GS/2017/page_132.pdf-2",
+    "predicted_program": "subtract(18035, 15395)",
+    "predicted_answer": "2840"
+  },
+  {
+    "id": "ETR/2008/page_298.pdf-3",
+    "predicted_program": "subtract(55509, 11589), add(11589, 375000), subtract(#0, 189700), subtract(#0, 325000), add(11589, 75048), subtract(#0, 64011)",
+    "predicted_answer": "133122"
+  },
+  {
+    "id": "MRO/2013/page_19.pdf-1",
+    "predicted_program": "divide(189, 1000)",
+    "predicted_answer": "0.0186"
+  },
+  {
+    "id": "LMT/2012/page_73.pdf-3",
+    "predicted_program": "divide(335.9, 323.7), multiply(#0, 100)",
+    "predicted_answer": "1.0402"
+  },
+  {
+    "id": "ZBH/2015/page_57.pdf-2",
+    "predicted_program": "subtract(33.9, 31.9)",
+    "predicted_answer": "1.9999999999999998"
+  },
+  {
+    "id": "ADBE/2008/page_89.pdf-4",
+    "predicted_program": "subtract(57.7, 68.9)",
+    "predicted_answer": "-11.200999999999999"
+  },
+  {
+    "id": "MRO/2003/page_45.pdf-2",
+    "predicted_program": "multiply(365, 30)",
+    "predicted_answer": "10950000"
+  },
+  {
+    "id": "ABMD/2012/page_41.pdf-2",
+    "predicted_program": "greater(abiomed_inc[3/31/2012], nasdaq_medical_equipment_sic_code_3840-3849[3/31/2012])",
+    "predicted_answer": "Yes"
+  },
+  {
+    "id": "BLL/2012/page_31.pdf-2",
+    "predicted_program": "divide(subtract(207.62, 100), subtract(107.76, 100)), divide(#0, subtract(12.63, 3))",
+    "predicted_answer": "0.1671"
+  },
+  {
+    "id": "AON/2007/page_188.pdf-4",
+    "predicted_program": "subtract(24, 4)",
+    "predicted_answer": "20"
+  },
+  {
+    "id": "MRO/2004/page_46.pdf-3",
+    "predicted_program": "multiply(45686, 37.73)",
+    "predicted_answer": "1687327.38"
+  },
+  {
+    "id": "L/2009/page_84.pdf-3",
+    "predicted_program": "divide(subtract(128.16, 100.00), 3), multiply(1, 12)",
+    "predicted_answer": "0.081532"
+  },
+  {
+    "id": "IP/2006/page_38.pdf-1",
+    "predicted_program": "divide(sum(add(692, 129), add(1143, 1198), add(381, 3680)), sum(add(144, 94, 60, 110), add(2329, 462, 362, 352, 323, 1794)))",
+    "predicted_answer": "0.03823"
+  },
+  {
+    "id": "AWK/2012/page_117.pdf-2",
+    "predicted_program": "add(46961, 40620)",
+    "predicted_answer": "87581"
+  },
+  {
+    "id": "V/2014/page_126.pdf-2",
+    "predicted_program": "divide(subtract(44.11, 39.03), 39.03), multiply(#0, 100)",
+    "predicted_answer": "11.497364320985506"
+  },
+  {
+    "id": "UA/2007/page_70.pdf-1",
+    "predicted_program": "divide(14684, 53584), multiply(#0, 100)",
+    "predicted_answer": "0.27513"
+  },
+  {
+    "id": "SLG/2011/page_91.pdf-1",
+    "predicted_program": "subtract(add(granted, canceled), vestedDuringTheYear), add(balanceAtBeginningOfYear, granted)",
+    "predicted_answer": "$ 2921323"
+  },
+  {
+    "id": "LMT/2016/page_49.pdf-4",
+    "predicted_program": "add(subtract(1344, 1018), subtract(7092, 6608)) / 2",
+    "predicted_answer": "1.1146"
+  },
+  {
+    "id": "JPM/2008/page_87.pdf-2",
+    "predicted_program": "subtract(divide(multiply(1000000000, 114), 100), divide(add(subtract(multiply(1000000000, 10), 600000000), 180000000), 10))",
+    "predicted_answer": "3.53125e+09"
+  },
+  {
+    "id": "HWM/2018/page_96.pdf-2",
+    "predicted_program": "add(multiply(11, 26.79), multiply(13, 26.93))",
+    "predicted_answer": "133.77"
+  },
+  {
+    "id": "PKG/2013/page_88.pdf-2",
+    "predicted_program": "multiply(151945, 24.61)",
+    "predicted_answer": "3827615.75"
+  },
+  {
+    "id": "AES/2001/page_33.pdf-1",
+    "predicted_program": "subtract(17.80, 11.60)",
+    "predicted_answer": "6.20"
+  },
+  {
+    "id": "GS/2018/page_78.pdf-4",
+    "predicted_program": "divide(sum(1165, 352), sum(1517))",
+    "predicted_answer": "0.23756"
+  },
+  {
+    "id": "STT/2006/page_95.pdf-3",
+    "predicted_program": "subtract(26, 22), divide(#0, 22)",
+    "predicted_answer": "0.13181818181818181818181818181818"
+  },
+  {
+    "id": "ECL/2016/page_52.pdf-2",
+    "predicted_program": "divide(1567, 6652), multiply(#0, 100)",
+    "predicted_answer": "0.23438"
+  },
+  {
+    "id": "HOLX/2009/page_151.pdf-1",
+    "predicted_program": "multiply(2770, 21.96)",
+    "predicted_answer": "61154.4"
+  },
+  {
+    "id": "RSG/2018/page_94.pdf-2",
+    "predicted_program": "divide(78.6, 108.1), multiply(#0, 100)",
+    "predicted_answer": "0.7256"
+  },
+  {
+    "id": "MMM/2007/page_23.pdf-1",
+    "predicted_program": "divide(781, 817), multiply(#0, 100)",
+    "predicted_answer": "0.9613214285714286"
+  },
+  {
+    "id": "LMT/2014/page_91.pdf-2",
+    "predicted_program": "add(divide(380000000, 41700000), divide(383000000, 44700000)), divide(#0, 3)",
+    "predicted_answer": "0.00845454545454545454545454545454545454545454545454545454545454545454545454545454545454545454545454545454545454545454545454545454545454545454545454545454545454545454545454545454545454545454545454"
+  },
+  {
+    "id": "FBHS/2017/page_22.pdf-1",
+    "predicted_program": "divide(2467.1, 502.9)",
+    "predicted_answer": "4.9236"
+  },
+  {
+    "id": "AAPL/2003/page_48.pdf-2",
+    "predicted_program": "subtract(7.2, 5.5)",
+    "predicted_answer": "1.7"
+  },
+  {
+    "id": "AMT/2007/page_29.pdf-4",
+    "predicted_program": "divide(57100, 163000)",
+    "predicted_answer": "0.3527"
+  },
+  {
+    "id": "IPG/2006/page_77.pdf-4",
+    "predicted_program": "divide(subtract(240.9, 257.0), 257.0), multiply(#0, 100)",
+    "predicted_answer": "-11.7188"
+  },
+  {
+    "id": "CDNS/2018/page_66.pdf-1",
+    "predicted_program": "subtract(772709, 426932), divide(#0, 426932)",
+    "predicted_answer": "0.8297256822580645"
+  },
+  {
+    "id": "AAL/2016/page_8.pdf-3",
+    "predicted_program": "divide(23000, 122300), multiply(#0, 100)",
+    "predicted_answer": "0.1878"
+  },
+  {
+    "id": "CDW/2017/page_38.pdf-1",
+    "predicted_program": "divide(gross_profit, net_sales), multiply(#0, 100)",
+    "predicted_answer": "15.5643"
+  },
+  {
+    "id": "AMT/2006/page_113.pdf-4",
+    "predicted_program": "divide(sum(add(subtract(3689, 692), add(subtract(1096, 96), subtract(419, 118))), sum(subtract(add(2397, 448), add(888, 325)), divide(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add",
+    "predicted_answer": ""
+  },
+  {
+    "id": "C/2008/page_44.pdf-2",
+    "predicted_program": "subtract(438, -291), divide(#0, 1.0)",
+    "predicted_answer": "1.6324"
+  },
+  {
+    "id": "CME/2010/page_91.pdf-2",
+    "predicted_program": "divide(9.9, 146.1), multiply(#0, 100)",
+    "predicted_answer": "0.068328124510943395296586202890625"
+  },
+  {
+    "id": "ADI/2019/page_29.pdf-2",
+    "predicted_program": "multiply(1482914, 110.17)",
+    "predicted_answer": "163133283.54"
+  },
+  {
+    "id": "ABMD/2007/page_78.pdf-2",
+    "predicted_program": "multiply(8.05, 1.0497)^7.5, multiply(6.91, 1.0414)^7.3, multiply(8.75, 1.0497)^6.25, add/#0, divide(#0, 3)",
+    "predicted_answer": "15.4469"
+  },
+  {
+    "id": "AMT/2007/page_29.pdf-3",
+    "predicted_program": "# define monopole_height as a variable",
+    "predicted_answer": "1018.0"
+  },
+  {
+    "id": "DVN/2012/page_77.pdf-2",
+    "predicted_program": "divide(6725, 11664)",
+    "predicted_answer": "0.5773"
+  },
+  {
+    "id": "ETR/2016/page_374.pdf-2",
+    "predicted_program": "subtract(705.4, 696.3), divide(#0, 100)",
+    "predicted_answer": "0.01513"
+  },
+  {
+    "id": "IPG/2017/page_92.pdf-1",
+    "predicted_program": "add(subtract(268.4, 79.0), subtract(268.4, 79.0))",
+    "predicted_answer": "$ 401.6"
+  },
+  {
+    "id": "DRE/2002/page_15.pdf-3",
+    "predicted_program": "divide(5080, 45708)*100",
+    "predicted_answer": "0.1102"
+  },
+  {
+    "id": "GPN/2010/page_87.pdf-1",
+    "predicted_program": "subtract(18.1, 14.6), multiply(#0, 0.35), add(#0, 14.6)",
+    "predicted_answer": "11.6965"
+  },
+  {
+    "id": "MSI/2012/page_87.pdf-4",
+    "predicted_program": "divide(48000000, 23000000), subtract(1, divide(#0, 2)), multiply(100, #0)",
+    "predicted_answer": "0.10869230769230769"
+  },
+  {
+    "id": "GS/2013/page_63.pdf-1",
+    "predicted_program": "divide(911507, 78467), divide(#0, 11.6)",
+    "predicted_answer": "11.6235"
+  },
+  {
+    "id": "ADI/2010/page_80.pdf-2",
+    "predicted_program": "divide(subtract(6850, 6213), 6213)",
+    "predicted_answer": "0.10887611111111111"
+  },
+  {
+    "id": "MMM/2013/page_75.pdf-2",
+    "predicted_program": "subtract(1.6, 1.2), divide(#0, 1.3333333333333333)",
+    "predicted_answer": "0.03815789473684211"
+  },
+  {
+    "id": "UPS/2007/page_98.pdf-2",
+    "predicted_program": "multiply(9.80, 2.13), divide(#0, 100), multiply(#0, 2)",
+    "predicted_answer": "0.0458576"
+  },
+  {
+    "id": "GPN/2008/page_78.pdf-4",
+    "predicted_program": "divide(goodwill, net_assets_acquired)",
+    "predicted_answer": "0.08171544881420289"
+  },
+  {
+    "id": "MRO/2006/page_93.pdf-4",
+    "predicted_program": "subtract(711, 438), divide(#0, 1000000)",
+    "predicted_answer": "273"
+  },
+  {
+    "id": "CMCSA/2008/page_36.pdf-2",
+    "predicted_program": "divide(1024, 5545), multiply(#0, 100)",
+    "predicted_answer": "0.18635"
+  },
+  {
+    "id": "GS/2018/page_78.pdf-3",
+    "predicted_program": "divide(subtract(1165, 352), 12)",
+    "predicted_answer": "10.256083333333333"
+  },
+  {
+    "id": "ABC/2005/page_49.pdf-4",
+    "predicted_program": "divide(630, 700), multiply(#0, 100)",
+    "predicted_answer": "0.8971428571428571"
+  },
+  {
+    "id": "TFX/2017/page_78.pdf-1",
+    "predicted_program": "divide(sum(1708928, 3629455), sum(1708928, 3629455, 1708928))",
+    "predicted_answer": "0.98235"
+  },
+  {
+    "id": "UNP/2018/page_74.pdf-1",
+    "predicted_program": "divide(378, 419), multiply(#0, 100)",
+    "predicted_answer": "0.90487"
+  },
+  {
+    "id": "STT/2009/page_25.pdf-2",
+    "predicted_program": "subtract(24, 31), divide(#0, 31), multiply(#0, 100)",
+    "predicted_answer": "-26.064512903230765"
+  },
+  {
+    "id": "CDW/2015/page_93.pdf-4",
+    "predicted_program": "add(170.3, 1.5), add(#0, 0.4), add(#0, 171.8)",
+    "predicted_answer": "343.1"
+  },
+  {
+    "id": "IP/2006/page_31.pdf-1",
+    "predicted_program": "divide(955, 4925), multiply(#0, 100)",
+    "predicted_answer": "0.19615142857142855"
+  },
+  {
+    "id": "SNA/2012/page_110.pdf-3",
+    "predicted_program": "add(multiply(707, 48.87), multiply(203, 60.00))",
+    "predicted_answer": "23118.21"
+  },
+  {
+    "id": "CDW/2015/page_93.pdf-1",
+    "predicted_program": "divide(subtract(171.8, 156.6), 2)",
+    "predicted_answer": "1.625"
+  },
+  {
+    "id": "JPM/2010/page_120.pdf-1",
+    "predicted_program": "divide(subtract(341046, 303057), 303057)",
+    "predicted_answer": "1.1315248389285714"
+  },
+  {
+    "id": "IP/2006/page_35.pdf-2",
+    "predicted_program": "divide(116, 1009), multiply(#0, 100)",
+    "predicted_answer": "11.1576%"
+  },
+  {
+    "id": "LMT/2016/page_49.pdf-2",
+    "predicted_program": "subtract(6608, 7092), add(1018, 1344)",
+    "predicted_answer": "-424,"
+  },
+  {
+    "id": "PKG/2005/page_74.pdf-2",
+    "predicted_program": "subtract(1760000, 1280000), divide(#0, 1000000)",
+    "predicted_answer": "48000000.0"
+  },
+  {
+    "id": "ETR/2017/page_143.pdf-1",
+    "predicted_program": "add(857679, 898500), add(898500, 960764), add(960764, 1304431)",
+    "predicted_answer": "4111374"
+  },
+  {
+    "id": "ETR/2016/page_23.pdf-1",
+    "predicted_program": "subtract(5829, 5735), divide(#0, 5735)",
+    "predicted_answer": "0.013476"
+  },
+  {
+    "id": "STT/2006/page_95.pdf-4",
+    "predicted_program": "subtract(greater(subtract(227, -227), 0), subtract(231, -231)), divide(#0, 2), multiply(100, #0)",
+    "predicted_answer": "1.857142857142857"
+  },
+  {
+    "id": "MSI/2007/page_70.pdf-1",
+    "predicted_program": "add(divide(5038, 3), divide(5400, 3))",
+    "predicted_answer": "51.22666666667"
+  },
+  {
+    "id": "AMAT/2018/page_33.pdf-1",
+    "predicted_program": "divide(subtract(198.27, 100.00), 100.00), multiply(#0, 100.00)",
+    "predicted_answer": "0.9842"
+  },
+  {
+    "id": "GS/2012/page_189.pdf-3",
+    "predicted_program": "subtract(112824, 109669)",
+    "predicted_answer": "3155.5"
+  },
+  {
+    "id": "IP/2006/page_75.pdf-1",
+    "predicted_program": "divide(sum(2329, 144), sum(sum(2329, 144), sum(462, 94), sum(362, 74), sum(352, 60), sum(323, 50)))",
+    "predicted_answer": "0.045945"
+  },
+  {
+    "id": "RCL/2016/page_6.pdf-1",
+    "predicted_program": "divide(503000, 298)",
+    "predicted_answer": "1696.88"
+  },
+  {
+    "id": "AAL/2016/page_8.pdf-2",
+    "predicted_program": "divide(26900, 122300), multiply(#0, 100)",
+    "predicted_answer": "0.21875"
+  },
+  {
+    "id": "ZBH/2009/page_58.pdf-4",
+    "predicted_program": "divide(sum(1127.6, 94.3, 234.2), sum(2719.3))",
+    "predicted_answer": "0.41334"
+  },
+  {
+    "id": "PPG/2006/page_42.pdf-1",
+    "predicted_program": "multiply(619, greater(1+0.045, 1))",
+    "predicted_answer": "853.23"
+  },
+  {
+    "id": "PKG/2013/page_88.pdf-1",
+    "predicted_program": "divide(2140954, 151945), divide(#0, 13.98)",
+    "predicted_answer": "135.1365"
+  },
+  {
+    "id": "AMT/2003/page_102.pdf-3",
+    "predicted_program": "divide(808043, 3316258), multiply(#0, 100)",
+    "predicted_answer": "0.24333"
+  },
+  {
+    "id": "ETR/2015/page_17.pdf-2",
+    "predicted_program": "divide(5829, 5735), subtract(1, #0)",
+    "predicted_answer": "0.010511237209302325"
+  },
+  {
+    "id": "ILMN/2008/page_86.pdf-3",
+    "predicted_program": "subtract(23778, 21376), divide(#0, 21376)",
+    "predicted_answer": "0.10931"
+  },
+  {
+    "id": "INTC/2015/page_41.pdf-2",
+    "predicted_program": "divide(30.7, 56.0), multiply(#0, 100)",
+    "predicted_answer": "0.5476"
+  },
+  {
+    "id": "AMT/2014/page_160.pdf-3",
+    "predicted_program": "divide(502847, 495200), multiply(#0, 100), subtract(100, #1)",
+    "predicted_answer": "0.021981"
+  },
+  {
+    "id": "JPM/2014/page_70.pdf-2",
+    "predicted_program": "divide(43634, 94205), multiply(#0, 100)",
+    "predicted_answer": "0.46833588139534884"
+  },
+  {
+    "id": "PPG/2012/page_29.pdf-2",
+    "predicted_program": "divide(subtract(2878, 1930), 1200)",
+    "predicted_answer": "0.048125"
+  },
+  {
+    "id": "AAPL/2004/page_68.pdf-1",
+    "predicted_program": "subtract(8.2, 5.5)",
+    "predicted_answer": "2.7"
+  },
+  {
+    "id": "STT/2009/page_127.pdf-3",
+    "predicted_program": "subtract(5205, 1636)",
+    "predicted_answer": "3569"
+  },
+  {
+    "id": "DISCA/2011/page_49.pdf-3",
+    "predicted_program": "subtract(disca[3], s&p_500[3]), divide(#0, s&p_500[3])",
+    "predicted_answer": "0.2287"
+  },
+  {
+    "id": "ETR/2016/page_150.pdf-1",
+    "predicted_program": "add(21700, 22300, 22700, 23200, 11000)",
+    "predicted_answer": "110300"
+  },
+  {
+    "id": "WRK/2018/page_107.pdf-4",
+    "predicted_program": "add(127.1, 148.9), divide(#0, 127.1)",
+    "predicted_answer": "1.1037"
+  },
+  {
+    "id": "GS/2018/page_69.pdf-4",
+    "predicted_program": "greater(657, 182)",
+    "predicted_answer": "657"
+  },
+  {
+    "id": "AMT/2007/page_29.pdf-2",
+    "predicted_program": "subtract(106200, 57100), divide(#0, 106200)",
+    "predicted_answer": "0.49512244897959185"
+  },
+  {
+    "id": "SLG/2001/page_48.pdf-2",
+    "predicted_program": "add(divide(sum([notional_value]), 3), 0)",
+    "predicted_answer": "53333.33333333333"
+  },
+  {
+    "id": "AAL/2010/page_72.pdf-3",
+    "predicted_program": "add(729, 170), add(#0, 4959)",
+    "predicted_answer": "5087.00"
+  },
+  {
+    "id": "MRO/2017/page_96.pdf-1",
+    "predicted_program": "greater(4.70%, 4.50%)",
+    "predicted_answer": "0.02"
+  },
+  {
+    "id": "IPG/2008/page_72.pdf-1",
+    "predicted_program": "divide(131.8, 148.8), multiply(#0, 100)",
+    "predicted_answer": "0.9026"
+  },
+  {
+    "id": "ETR/2015/page_17.pdf-4",
+    "predicted_program": "divide(107, (subtract(5829, 5735) + 187 + 95 + 35 + 32 + 14))",
+    "predicted_answer": "0.18333333333333336"
+  },
+  {
+    "id": "STT/2007/page_111.pdf-2",
+    "predicted_program": "divide(572.93, 527.37), multiply(#0, 100), subtract(100, #1)",
+    "predicted_answer": "0.098376"
+  },
+  {
+    "id": "UNP/2007/page_25.pdf-2",
+    "predicted_program": "divide(3277, 2880), multiply(#0, 100), subtract(100, #0)",
+    "predicted_answer": "1.1414"
+  },
+  {
+    "id": "BLL/2012/page_31.pdf-1",
+    "predicted_program": "divide(subtract(207.62, 100), 100)",
+    "predicted_answer": "0.1428"
+  },
+  {
+    "id": "C/2015/page_96.pdf-1",
+    "predicted_program": "subtract(divide(44.0, 378.5), divide(43.3, 355.6))",
+    "predicted_answer": "0.012371111111111111"
+  },
+  {
+    "id": "AMT/2008/page_107.pdf-1",
+    "predicted_program": "subtract(11.2, 9.2), add(subtract(10.5, 7.1), subtract(7.8, 0.7)), divide(add(subtract(subtract(liability_as_of_december_31_2008, liability_as_of_december_31_2007), 1901), 12389), 2), multiply(100, divide(1, add(1, divide(subtract(subtract(subtract(liability_as_of_december_31_2008, 7327), 1901), 6110), 304), 1)))",
+    "predicted_answer": "0.1078174532928962"
+  },
+  {
+    "id": "PPG/2008/page_52.pdf-1",
+    "predicted_program": "subtract(110, 21), subtract(#0, 89)",
+    "predicted_answer": "88.99999999999999"
+  },
+  {
+    "id": "BLK/2015/page_124.pdf-1",
+    "predicted_program": "divide(560, 1203), multiply(#0, 100)",
+    "predicted_answer": "0.46523809523809524"
+  },
+  {
+    "id": "FIS/2006/page_31.pdf-1",
+    "predicted_program": "divide(19, sum([57, 26, 22, 19, 9, 8, 7, 63]))",
+    "predicted_answer": "0.1123"
+  },
+  {
+    "id": "ZBH/2008/page_57.pdf-4",
+    "predicted_program": "divide(sum(149.3, 56.8), sum(460.1, 116.9, 237.0))",
+    "predicted_answer": "0.31284"
+  },
+  {
+    "id": "GS/2017/page_179.pdf-3",
+    "predicted_program": "subtract(8100000000, 2900000000), subtract(#0, 46000000), subtract(#0, 5500000), subtract(#0, 2000000)",
+    "predicted_answer": "6921000000"
+  },
+  {
+    "id": "JPM/2009/page_175.pdf-5",
+    "predicted_program": "subtract(381415, 384102), add(121417, 65439), subtract(78841, 94737)",
+    "predicted_answer": "113.68"
+  },
+  {
+    "id": "RCL/2012/page_75.pdf-2",
+    "predicted_program": "divide(greater(subtract(3_20, 3), 0), 3), multiply(100, #0)",
+    "predicted_answer": "10.0"
+  },
+  {
+    "id": "KHC/2018/page_132.pdf-3",
+    "predicted_program": "subtract(1224, 1214), divide(#0, 1000000)",
+    "predicted_answer": "8.571428571428571"
+  },
+  {
+    "id": "IP/2006/page_35.pdf-1",
+    "predicted_program": "divide(116, 1009), multiply(#0, 100)",
+    "predicted_answer": "11.1587%"
+  },
+  {
+    "id": "AMT/2014/page_160.pdf-1",
+    "predicted_program": "divide(subtract(502847, 495200), 495200) * 100",
+    "predicted_answer": "1.9486"
+  },
+  {
+    "id": "C/2009/page_243.pdf-2",
+    "predicted_program": "divide(2.5, 1.6)",
+    "predicted_answer": ""
+  },
+  {
+    "id": "MKTX/2004/page_99.pdf-4",
+    "predicted_program": "subtract(110000000, 100000000)",
+    "predicted_answer": "10000000"
+  },
+  {
+    "id": "BLK/2012/page_33.pdf-1",
+    "predicted_program": "divide(752707, 593356), subtract(1, divide(#0, 100))",
+    "predicted_answer": "0.263851"
+  },
+  {
+    "id": "AMT/2014/page_160.pdf-2",
+    "predicted_program": "divide(4214600, 6903188), multiply(#0, 0.5)",
+    "predicted_answer": "0.6112524999999999"
+  },
+  {
+    "id": "AWK/2017/page_148.pdf-1",
+    "predicted_program": "subtract(850, 779), divide(#0, 850)",
+    "predicted_answer": "0.103535533529411765"
+  },
+  {
+    "id": "GRMN/2008/page_73.pdf-1",
+    "predicted_program": "divide(sum(11061, 13789, 12301), sum(44048, 51471))",
+    "predicted_answer": "0.32532"
+  },
+  {
+    "id": "GS/2013/page_72.pdf-2",
+    "predicted_program": "subtract(58219, 71267), divide(#0, 71267)",
+    "predicted_answer": "-0.11912"
+  },
+  {
+    "id": "ZBH/2008/page_57.pdf-1",
+    "predicted_program": "divide(subtract(sum([460.1, 116.9, 237.0]), sum([2013, 2013, 2013])), sum([460.1, 116.9, 237.0])) * 100",
+    "predicted_answer": "0.4521"
+  },
+  {
+    "id": "LMT/2014/page_50.pdf-1",
+    "predicted_program": "subtract(20500, 18100), divide(#0, 100)",
+    "predicted_answer": "11.5789"
+  },
+  {
+    "id": "PNC/2012/page_247.pdf-1",
+    "predicted_program": "divide(abs(subtract(47, 43)), divide(add(47, 54), 2))",
+    "predicted_answer": "0.1316"
+  },
+  {
+    "id": "GS/2014/page_165.pdf-2",
+    "predicted_program": "subtract(subtract(16044, 843), 270), divide(#0, 1000000)",
+    "predicted_answer": "251.26"
+  },
+  {
+    "id": "AMT/2005/page_102.pdf-3",
+    "predicted_program": "subtract(2266, 692), divide(#0, 1.0), subtract(1919, 823), divide(subtract(3689, 1096), 3632), multiply(#0, 100)",
+    "predicted_answer": "0.8236363636363636"
+  },
+  {
+    "id": "AON/2015/page_96.pdf-2",
+    "predicted_program": "add(divide(104, 3), divide(61, 3), divide(73, 3))",
+    "predicted_answer": "71.33333333333333"
+  },
+  {
+    "id": "ADI/2010/page_60.pdf-1",
+    "predicted_program": "subtract(1343, #0), divide(#0, 100)",
+    "predicted_answer": "0"
+  },
+  {
+    "id": "C/2008/page_44.pdf-1",
+    "predicted_program": "subtract(-291, -599), divide(#0, -599)",
+    "predicted_answer": "-0.5254"
+  },
+  {
+    "id": "ADBE/1999/page_64.pdf-1",
+    "predicted_program": "add(subtract(8867, 772), add(subtract(2014, 6221), add(1874, 1500000))) / 1000000",
+    "predicted_answer": "11.4274"
+  },
+  {
+    "id": "SLG/2011/page_91.pdf-4",
+    "predicted_program": "add(subtract(2330532, 1824190), add(subtract(2728290, 2912456), add(multiply(15.3644, 1000000), add(multiply(3.4, 1000000), add(multiply(2.2, 1000000), add(multiply(1.7, 1000000)))))) ### Final Answer: 1321320000",
+    "predicted_answer": "1321320000"
+  },
+  {
+    "id": "GS/2013/page_126.pdf-1",
+    "predicted_program": "divide(subtract(911507, 938555), 938555), multiply(100, #0)",
+    "predicted_answer": "-3.8218%"
+  },
+  {
+    "id": "ETR/2004/page_281.pdf-1",
+    "predicted_program": "divide(42500, add(61592, 19064))",
+    "predicted_answer": "0.06883"
+  },
+  {
+    "id": "AES/2001/page_85.pdf-1",
+    "predicted_program": "divide(2672, 22258), multiply(#0, 100)",
+    "predicted_answer": "0.1197154487142857"
+  },
+  {
+    "id": "ABC/2005/page_49.pdf-1",
+    "predicted_program": "subtract(subtract(5016, 8275), subtract(12319, 13456))",
+    "predicted_answer": "-12383"
+  },
+  {
+    "id": "UNP/2018/page_74.pdf-2",
+    "predicted_program": "divide(155, 148), multiply(#0, 100), divide(#0, 10000)",
+    "predicted_answer": "1.0533"
+  },
+  {
+    "id": "MSI/2014/page_76.pdf-1",
+    "predicted_program": "subtract(22.1%, 21.7%), multiply(#0, 100), divide(#0, 100)",
+    "predicted_answer": "1.4286"
+  },
+  {
+    "id": "ETFC/2012/page_24.pdf-2",
+    "predicted_program": "divide(254000, 107000)",
+    "predicted_answer": "2.3761904761904763"
+  },
+  {
+    "id": "UA/2011/page_69.pdf-1",
+    "predicted_program": "divide(65919, 6882), multiply(#0, 100), subtract(100, #1)",
+    "predicted_answer": "-36.3782"
+  },
+  {
+    "id": "RL/2008/page_23.pdf-1",
+    "predicted_program": "divide(22, 158), multiply(#0, 100)",
+    "predicted_answer": "0.1393"
+  },
+  {
+    "id": "PNC/2012/page_100.pdf-1",
+    "predicted_program": "subtract(110, 74)",
+    "predicted_answer": "36"
+  },
+  {
+    "id": "HWM/2015/page_173.pdf-1",
+    "predicted_program": "subtract(subtract(add(15, 2), 2), add(8, 2)), add(subtract(subtract(add(15, 2), 2), 2), 5))",
+    "predicted_answer": "12"
+  },
+  {
+    "id": "ECL/2017/page_94.pdf-1",
+    "predicted_program": "subtract(35.0%, 13.7%)",
+    "predicted_answer": "21.3%"
+  },
+  {
+    "id": "NKE/2009/page_43.pdf-1",
+    "predicted_program": "add(342.9, 78.5)",
+    "predicted_answer": "421.4"
+  },
+  {
+    "id": "CME/2017/page_40.pdf-1",
+    "predicted_program": "divide(370.32, 208.14), multiply(#0, 100), divide(#0, 5)",
+    "predicted_answer": "1.78552"
+  },
+  {
+    "id": "MMM/2015/page_93.pdf-2",
+    "predicted_program": "divide(264, 210), multiply(#0, divide(2015, 2014))",
+    "predicted_answer": "1.2136363636363636"
+  },
+  {
+    "id": "GS/2013/page_126.pdf-2",
+    "predicted_program": "divide(subtract(40013, 25679), subtract(600173, 377677))",
+    "predicted_answer": "0.02231"
+  },
+  {
+    "id": "AON/2007/page_188.pdf-2",
+    "predicted_program": "divide(57, 70)",
+    "predicted_answer": "0.8142857142857143"
+  },
+  {
+    "id": "GS/2017/page_132.pdf-3",
+    "predicted_program": "subtract(18035, 15395), divide(#0, 1000000000)",
+    "predicted_answer": "-0.02857142857142857"
+  },
+  {
+    "id": "UNP/2010/page_21.pdf-1",
+    "predicted_program": "divide(1106042, 3063816), multiply(#0, 100)",
+    "predicted_answer": "0.36156"
+  },
+  {
+    "id": "ADBE/2008/page_74.pdf-2",
+    "predicted_program": "greater(4, 1)",
+    "predicted_answer": ""
+  },
+  {
+    "id": "MRK/2013/page_125.pdf-4",
+    "predicted_program": "subtract(1200000000, 665000000), divide(#0, 465000000)",
+    "predicted_answer": "0.26087"
+  },
+  {
+    "id": "SYY/2006/page_71.pdf-2",
+    "predicted_program": "subtract(56499000, 39904000), divide(#0, 39904000)",
+    "predicted_answer": "0.43832"
+  },
+  {
+    "id": "JPM/2009/page_175.pdf-1",
+    "predicted_program": "subtract(318063, 110457), subtract(#0, 60224), divide(#0, 1000000)",
+    "predicted_answer": "25140200.0"
+  },
+  {
+    "id": "MMM/2007/page_84.pdf-1",
+    "predicted_program": "divide(332, 121)",
+    "predicted_answer": "2.7995"
+  },
+  {
+    "id": "MAS/2017/page_27.pdf-4",
+    "predicted_program": "divide(200.79, 151.94)",
+    "predicted_answer": "1.3225721860465116"
+  },
+  {
+    "id": "IPG/2006/page_77.pdf-2",
+    "predicted_program": "subtract(257.0, 240.9), multiply(#0, 0.0425), multiply(#0, 12), add(#0, 200), subtract(2251.2, #0)",
+    "predicted_answer": "-106.4528"
+  },
+  {
+    "id": "JPM/2008/page_87.pdf-1",
+    "predicted_program": "subtract(10000000000, #0), divide(#0, 10000000000)",
+    "predicted_answer": "0.000009523809523809523809523809523809523809523809523809523809523809523809523809523809523809523809523809523809523809523809523809523809523809523809523809523809523809523809523809523809523809523809523809523809523809523"
+  },
+  {
+    "id": "AMT/2008/page_107.pdf-4",
+    "predicted_program": "subtract(7327, 20963), add(subtract(20963, 7327), subtract(12389, 6110))",
+    "predicted_answer": "10224"
+  },
+  {
+    "id": "RSG/2009/page_140.pdf-1",
+    "predicted_program": "divide(3.1, 1.5), multiply(#0, 100)",
+    "predicted_answer": "106.66666666666667"
+  },
+  {
+    "id": "SLB/2012/page_56.pdf-1",
+    "predicted_program": "subtract(1361, 76), divide(#0, 1000000)",
+    "predicted_answer": "13.46666666667"
+  },
+  {
+    "id": "TMUS/2017/page_29.pdf-2",
+    "predicted_program": "divide(sum(map(call_centers, size)), length(call_centers))",
+    "predicted_answer": "82352.9411765"
+  },
+  {
+    "id": "UPS/2016/page_114.pdf-2",
+    "predicted_program": "subtract(1721, 1653), divide(#0, 1000000)",
+    "predicted_answer": "-68"
+  },
+  {
+    "id": "MRO/2017/page_96.pdf-3",
+    "predicted_program": "add(divide(sum([initial_healthcare_trend_rate_2015, initial_healthcare_trend_rate_2016, initial_healthcare_trend_rate_2017]), 3), 0.01), divide(#0, 3)",
+    "predicted_answer": "8.033333333333334%"
+  },
+  {
+    "id": "GS/2013/page_220.pdf-1",
+    "predicted_program": "subtract(248.36, 100), divide(#0, 100)",
+    "predicted_answer": "1.4366"
+  },
+  {
+    "id": "LKQ/2016/page_87.pdf-1",
+    "predicted_program": "divide(200450, 148500), multiply(#0, 100), subtract(100, #0)",
+    "predicted_answer": "37.2887"
+  },
+  {
+    "id": "SNA/2013/page_84.pdf-1",
+    "predicted_program": "subtract(-14.9, -19.0), divide(#0, add(531.6, 516.9))",
+    "predicted_answer": "0.026732612166506035"
+  },
+  {
+    "id": "DVN/2015/page_79.pdf-3",
+    "predicted_program": "divide(subtract(30.3%, 26.2%), 30.3%)",
+    "predicted_answer": "0.08258714285714285"
+  },
+  {
+    "id": "FIS/2017/page_64.pdf-4",
+    "predicted_program": "divide(130, 100), subtract(#0, 35), divide(#0, 100)",
+    "predicted_answer": "-0.03448285714285714"
+  },
+  {
+    "id": "LMT/2014/page_77.pdf-3",
+    "predicted_program": "divide(1300000000, 804000000)",
+    "predicted_answer": "1.625"
+  },
+  {
+    "id": "ETFC/2012/page_43.pdf-1",
+    "predicted_program": "subtract(-14.9, -16.9)",
+    "predicted_answer": "2.0"
+  },
+  {
+    "id": "HWM/2017/page_42.pdf-2",
+    "predicted_program": "divide(subtract(177.79, 100), 5)",
+    "predicted_answer": ""
+  },
+  {
+    "id": "GRMN/2006/page_68.pdf-2",
+    "predicted_program": "divide(sum(265409, 31145), sum(265409, 31145))",
+    "predicted_answer": "0.9238154814813671"
+  },
+  {
+    "id": "JPM/2003/page_106.pdf-1",
+    "predicted_program": "divide(23.5, 18.0)",
+    "predicted_answer": "1.3111111111111111"
+  },
+  {
+    "id": "PNC/2012/page_247.pdf-2",
+    "predicted_program": "add(47, 4), divide(#0, 1000000000)",
+    "predicted_answer": "0.0474"
+  },
+  {
+    "id": "SLG/2011/page_91.pdf-3",
+    "predicted_program": "add(subtract(2330532, 1824190), add(subtract(2728290, 2912456), add(subtract(185333, 1167), subtract(400925, 3167))))",
+    "predicted_answer": "1116589"
+  },
+  {
+    "id": "PNC/2012/page_65.pdf-5",
+    "predicted_program": "divide(add(48568, 51052), 1000000)",
+    "predicted_answer": "11.1276"
+  },
+  {
+    "id": "MS/2013/page_132.pdf-1",
+    "predicted_program": "divide(sum([10240, 10410, 10095, 9981, 9514, 7190, 6788, 6526, 5658, 4867, 4171, 5593]), sum([12240, 10410, 10095, 9981, 9514, 7190, 6788, 6526, 5658, 4867, 4171, 5593]))",
+    "predicted_answer": "0.8712157894736842"
+  },
+  {
+    "id": "GPN/2010/page_89.pdf-2",
+    "predicted_program": "add(multiply(713, 42), add(multiply(518, 39), multiply(430, 43))), subtract(subtract(add(multiply(518, 39), multiply(430, 43)), multiply(159, 39)), subtract(add(multiply(762, 42), multiply(420, 42)), multiply(302, 41))))",
+    "predicted_answer": "13812.96"
+  },
+  {
+    "id": "TFX/2015/page_89.pdf-1",
+    "predicted_program": "divide(6304, 7819), multiply(#0, 0.78518)",
+    "predicted_answer": "0.45737"
+  },
+  {
+    "id": "ETR/2011/page_17.pdf-3",
+    "predicted_program": "subtract(5051, 4904), divide(#0, 4904)",
+    "predicted_answer": "0.02857"
+  },
+  {
+    "id": "CDW/2015/page_93.pdf-3",
+    "predicted_program": "add(170.3, 1.5), add(#0, 0.4), add(#0, 156.6)",
+    "predicted_answer": "172.36"
+  },
+  {
+    "id": "FIS/2016/page_31.pdf-1",
+    "predicted_program": "subtract(311.81, 100), divide(#0, 100)",
+    "predicted_answer": "1.3181"
+  },
+  {
+    "id": "IP/2009/page_84.pdf-1",
+    "predicted_program": "subtract(168, 205), divide(#0, 168)",
+    "predicted_answer": "0.18421"
+  },
+  {
+    "id": "CDW/2017/page_38.pdf-2",
+    "predicted_program": "divide(gross_profit, net_sales), multiply(#0, 100)",
+    "predicted_answer": "15.563154594594595%"
+  },
+  {
+    "id": "SYY/2005/page_70.pdf-2",
+    "predicted_program": "divide(subtract(46957000, 27316000), 27316000), multiply(#0, 100)",
+    "predicted_answer": "0.7259248248248249"
+  },
+  {
+    "id": "CB/2008/page_229.pdf-4",
+    "predicted_program": "divide(7001, 684), divide(#0, 10.5)",
+    "predicted_answer": "10.2732"
+  },
+  {
+    "id": "GS/2013/page_72.pdf-1",
+    "predicted_program": "subtract(594662, 58219), add(71267, 3705, 671, 908, 3468, 9091, 489)",
+    "predicted_answer": "63421"
+  },
+  {
+    "id": "GIS/2019/page_68.pdf-1",
+    "predicted_program": "subtract(17057.4, 16772.9), divide(#0, 16772.9), multiply(#0, 100)",
+    "predicted_answer": "1.9457"
+  },
+  {
+    "id": "CME/2017/page_89.pdf-3",
+    "predicted_program": "multiply(2.6, divide(100, 1))",
+    "predicted_answer": "2.6"
+  },
+  {
+    "id": "AWK/2013/page_122.pdf-2",
+    "predicted_program": "divide(subtract(6432, 242), subtract(3844, 260))",
+    "predicted_answer": "1.1711"
+  },
+  {
+    "id": "V/2008/page_180.pdf-2",
+    "predicted_program": "divide(1088, 4944)",
+    "predicted_answer": "0.21965"
+  },
+  {
+    "id": "AAL/2010/page_72.pdf-1",
+    "predicted_program": "divide(sum(574, 602, 665, 729, 785), sum(173, 170, 169, 170, 173))",
+    "predicted_answer": "2.8118545454545455"
+  },
+  {
+    "id": "ETR/2004/page_212.pdf-1",
+    "predicted_program": "subtract(973.7, 931.3), divide(#0, 100)",
+    "predicted_answer": "-4.3599"
+  },
+  {
+    "id": "MRO/2004/page_46.pdf-4",
+    "predicted_program": "divide(sum(6015, 5145, 34526), 45686), multiply(#0, 100)",
+    "predicted_answer": "82.6721"
+  },
+  {
+    "id": "AES/2001/page_33.pdf-4",
+    "predicted_program": "add(44.72, 60.15), divide(#0, 2)",
+    "predicted_answer": "52.435"
+  },
+  {
+    "id": "LMT/2014/page_50.pdf-2",
+    "predicted_program": "subtract(20500, 18900)",
+    "predicted_answer": "1600"
+  },
+  {
+    "id": "AMAT/2013/page_37.pdf-1",
+    "predicted_program": "add(multiply(100000, 175.76), sum(multiply(100000, 0.1), divide(sum(sum(multiply(100000, 0.08), 4), 12)))",
+    "predicted_answer": "2118384.88"
+  },
+  {
+    "id": "C/2009/page_63.pdf-3",
+    "predicted_program": "divide(sum(47162, 59656, 69344, 28132, 34895, 124830), sum(83659, 61368, 70718, 29334, 36040, 131392))",
+    "predicted_answer": "0.58262"
+  },
+  {
+    "id": "ADBE/2008/page_74.pdf-1",
+    "predicted_program": "divide(100, 4)",
+    "predicted_answer": "25"
+  },
+  {
+    "id": "HIG/2011/page_53.pdf-3",
+    "predicted_program": "add(320, 290)",
+    "predicted_answer": "610"
+  },
+  {
+    "id": "BLL/2010/page_37.pdf-3",
+    "predicted_program": "subtract(559.7, 515.2), divide(#0, 559.7)",
+    "predicted_answer": "0.04673569323076923"
+  },
+  {
+    "id": "JPM/2005/page_80.pdf-1",
+    "predicted_program": "add(subtract(265, 162), divide(172, 2))",
+    "predicted_answer": "208.5"
+  },
+  {
+    "id": "CDNS/2015/page_30.pdf-3",
+    "predicted_program": "subtract(314.36, 223.74), divide(#0, 100)",
+    "predicted_answer": "0.4192"
+  },
+  {
+    "id": "RSG/2013/page_123.pdf-1",
+    "predicted_program": "subtract(28.9%, 27.8%), divide(#0, 1.0)",
+    "predicted_answer": "0.011"
+  },
+  {
+    "id": "ECL/2017/page_69.pdf-1",
+    "predicted_program": "subtract(6490.8, 7167.1), divide(#0, 6490.8)",
+    "predicted_answer": "-0.10484"
+  },
+  {
+    "id": "GS/2013/page_85.pdf-1",
+    "predicted_program": "divide(subtract(45826, 136824), subtract(182650, 125111)), multiply(#0, 100)",
+    "predicted_answer": "0.2053"
+  },
+  {
+    "id": "GS/2018/page_69.pdf-3",
+    "predicted_program": "add(add(add(9450, 3200), 5820), 3770)",
+    "predicted_answer": "13647"
+  },
+  {
+    "id": "JPM/2010/page_281.pdf-2",
+    "predicted_program": "divide(521.3, 655.0), multiply(#0, 100)",
+    "predicted_answer": "0.80045"
+  },
+  {
+    "id": "AMT/2006/page_113.pdf-1",
+    "predicted_program": "subtract(692, 2397), divide(#0, 2397)",
+    "predicted_answer": "-0.28327368421052636"
+  },
+  {
+    "id": "ETR/2004/page_212.pdf-4",
+    "predicted_program": "subtract(973.7, 931.3), divide(#0, subtract(973.7, 931.3))",
+    "predicted_answer": "0.038845515438787815"
+  },
+  {
+    "id": "ECL/2017/page_79.pdf-1",
+    "predicted_program": "divide(subtract(total_assets_acquired, tangible_assets), total_assets_acquired)",
+    "predicted_answer": "0.57431"
+  },
+  {
+    "id": "CME/2010/page_69.pdf-1",
+    "predicted_program": "divide(2900.0, 900.1), multiply(#0, greater(subtract(750.0, 420.5), 0))",
+    "predicted_answer": "3.25521"
+  },
+  {
+    "id": "JPM/2015/page_137.pdf-1",
+    "predicted_program": "subtract(78975, 59677)",
+    "predicted_answer": "19298"
+  },
+  {
+    "id": "AWK/2018/page_146.pdf-4",
+    "predicted_program": "add(divide(54000000, 1000000), divide(45000000, 1000000))",
+    "predicted_answer": "11.1"
+  },
+  {
+    "id": "GIS/2018/page_110.pdf-3",
+    "predicted_program": "divide(subtract(115.7, 0.3), 559.3), multiply(#0, 100)",
+    "predicted_answer": "0.20335536231884064"
+  },
+  {
+    "id": "GPN/2013/page_87.pdf-1",
+    "predicted_program": "add(1096, 472), multiply(#0, 44), add(#0, 33500000), divide(#0, 2500000)",
+    "predicted_answer": "153.28"
+  },
+  {
+    "id": "GPN/2013/page_92.pdf-2",
+    "predicted_program": "divide(11057, 8985), multiply(#0, 100), subtract(100, #0)",
+    "predicted_answer": "0.12453599245359925"
+  },
+  {
+    "id": "ETR/2017/page_143.pdf-2",
+    "predicted_program": "divide(857679, 760000), subtract(1, divide(#0, 100))",
+    "predicted_answer": "1.1336"
+  },
+  {
+    "id": "DISH/2011/page_122.pdf-3",
+    "predicted_program": "divide(153258, 86080), divide(#0, 1.2)",
+    "predicted_answer": "1.7615"
+  },
+  {
+    "id": "HWM/2018/page_96.pdf-1",
+    "predicted_program": "multiply(add(add(add(multiply(9, 26.79), multiply(11, 33.32)), multiply(13, 26.93)), 2014), 26.79), add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(add(",
+    "predicted_answer": ""
+  },
+  {
+    "id": "CE/2009/page_65.pdf-2",
+    "predicted_program": "subtract(#0, add(#2, #3), add(#4, #5), add(#6, #7), add(#8, #9), add(#10, #11))",
+    "predicted_answer": "-611"
+  },
+  {
+    "id": "FIS/2012/page_48.pdf-3",
+    "predicted_program": "subtract(27.1, 26.4), divide(#0, 26.4), multiply(#0, 100)",
+    "predicted_answer": "3.3886423711258064"
+  },
+  {
+    "id": "GS/2013/page_149.pdf-4",
+    "predicted_program": "subtract(27885, 24296), subtract(#0, 3389), subtract(22176, 18178), subtract(#0, 911), subtract(#0, 2989)",
+    "predicted_answer": "1212"
+  },
+  {
+    "id": "BLL/2006/page_67.pdf-2",
+    "predicted_program": "divide(property_plant_and_equipment, net_assets_acquired), multiply(#0, 100)",
+    "predicted_answer": "0.29661"
+  },
+  {
+    "id": "FIS/2016/page_9.pdf-4",
+    "predicted_program": "divide(2360, 6596), multiply(#0, 100)",
+    "predicted_answer": "0.36035"
+  },
+  {
+    "id": "GS/2018/page_69.pdf-2",
+    "predicted_program": "divide(3770, 1000)",
+    "predicted_answer": "0.0377"
+  },
+  {
+    "id": "DVN/2012/page_77.pdf-1",
+    "predicted_program": "divide(subtract(750, 500), 11664), multiply(#0, 100)",
+    "predicted_answer": "0.05873712815625"
+  },
+  {
+    "id": "ECL/2017/page_94.pdf-2",
+    "predicted_program": "subtract(35.0%, 13.7%)",
+    "predicted_answer": "21.3%"
+  },
+  {
+    "id": "SNA/2013/page_83.pdf-1",
+    "predicted_program": "subtract(7.7, 19.6), abs()",
+    "predicted_answer": "11.9"
+  },
+  {
+    "id": "FIS/2006/page_31.pdf-2",
+    "predicted_program": "divide(sum([california: 57, florida: 26]), sum([calculate(length(list(table)), 1)]))",
+    "predicted_answer": "0.4222222222222222"
+  },
+  {
+    "id": "AMT/2012/page_144.pdf-2",
+    "predicted_program": "add(subtract(4815, 3827), add(subtract(95, 19), subtract(13, 6)))",
+    "predicted_answer": "5382"
+  },
+  {
+    "id": "GPN/2013/page_92.pdf-3",
+    "predicted_program": "divide(11057+8985+7378+6700+6164, 57096)*12",
+    "predicted_answer": "0.35321568627451"
+  },
+  {
+    "id": "V/2014/page_126.pdf-1",
+    "predicted_program": "add(multiply(172000000, 1), add(multiply(179000000, 1), multiply(147000000, 1)))",
+    "predicted_answer": "5086000000"
+  },
+  {
+    "id": "SLG/2011/page_91.pdf-2",
+    "predicted_program": "divide(subtract(23301744, 15327206), 23301744), multiply(#0, 100)",
+    "predicted_answer": "0.03935"
+  },
+  {
+    "id": "ILMN/2008/page_86.pdf-4",
+    "predicted_program": "subtract(23778, 21376), divide(#0, 1000000)",
+    "predicted_answer": "2.398"
+  },
+  {
+    "id": "MAS/2012/page_26.pdf-1",
+    "predicted_program": "divide(50000000, add(subtract(24000000, 1000000), 92.49)), divide(#0, 100)",
+    "predicted_answer": ""
+  },
+  {
+    "id": "UPS/2010/page_52.pdf-4",
+    "predicted_program": "divide(sum(debt_principal, debt_interest), sum(total))",
+    "predicted_answer": "0.45052"
+  },
+  {
+    "id": "AMT/2012/page_118.pdf-1",
+    "predicted_program": "add(38519, 5536)",
+    "predicted_answer": "44055"
+  },
+  {
+    "id": "AON/2007/page_188.pdf-1",
+    "predicted_program": "divide(70, 53), multiply(#0, 100)",
+    "predicted_answer": "1.31519"
+  },
+  {
+    "id": "CDW/2015/page_70.pdf-2",
+    "predicted_program": "subtract(61.1, 16.6)",
+    "predicted_answer": "44.5"
+  },
+  {
+    "id": "LMT/2014/page_77.pdf-2",
+    "predicted_program": "subtract(326.5, 322.4)",
+    "predicted_answer": "4.1"
+  },
+  {
+    "id": "GPN/2008/page_78.pdf-1",
+    "predicted_program": "divide(4091, 16594), multiply(#0, 10000)",
+    "predicted_answer": "0.24824564285714286"
+  },
+  {
+    "id": "AON/2007/page_171.pdf-2",
+    "predicted_program": "add(118, subtract(284, 118))",
+    "predicted_answer": "166"
+  },
+  {
+    "id": "HOLX/2009/page_127.pdf-2",
+    "predicted_program": "divide(2094800, 6156900)",
+    "predicted_answer": "0.34158"
+  },
+  {
+    "id": "PNC/2015/page_93.pdf-2",
+    "predicted_program": "divide(5758, 8124), multiply(#0, 100)",
+    "predicted_answer": "0.7085555555555556"
+  },
+  {
+    "id": "C/2008/page_65.pdf-1",
+    "predicted_program": "subtract(656.2, 618.3), divide(#0, 618.3)",
+    "predicted_answer": "0.053433533528627455"
+  },
+  {
+    "id": "AMT/2006/page_113.pdf-2",
+    "predicted_program": "subtract(665, 2239), add(subtract(665, 2239), 823), subtract(add(subtract(665, 2239), 823), 2397), add(add(subtract(665, 2239), 823), 2397), subtract(add(add(subtract(665, 2239), 823), 2397), 448), add(add(subtract(665, 2239), 823), 2397), subtract(add(add(subtract(665, 2239), 823), 2397), 108)",
+    "predicted_answer": "-3546.0"
+  },
+  {
+    "id": "DVN/2018/page_35.pdf-2",
+    "predicted_program": "add(156, 15), divide(#0, 100), subtract(#0, 15)",
+    "predicted_answer": "0.1333"
+  },
+  {
+    "id": "AWK/2018/page_146.pdf-3",
+    "predicted_program": "divide(5.5, add(subtract(45, 0.6), subtract(54, 0.7)))",
+    "predicted_answer": "0.09523809523809524"
+  },
+  {
+    "id": "HIG/2011/page_53.pdf-1",
+    "predicted_program": "divide(57, 320), multiply(#0, 100)",
+    "predicted_answer": "17.1875"
+  },
+  {
+    "id": "NWS/2017/page_119.pdf-1",
+    "predicted_program": "divide(39, 1000000), multiply(#0, 39)",
+    "predicted_answer": "0.0038999999999999996"
+  },
+  {
+    "id": "MRO/2008/page_45.pdf-4",
+    "predicted_program": "add(1405, 1049)",
+    "predicted_answer": "2454"
+  },
+  {
+    "id": "JPM/2014/page_122.pdf-1",
+    "predicted_program": "divide(subtract(324502, 308263), 308263)",
+    "predicted_answer": "0.0561515151515151515151515151515151515151515151515151515151515151515151515151515151515151515151515151515151515151515151515151515151515151515151515151515151515151515151515151515151515151515151515151515151515151515151515151"
+  },
+  {
+    "id": "MO/2016/page_19.pdf-2",
+    "predicted_program": "greater(subtract(286.61, 192.56), subtract(151.74, 108.78))",
+    "predicted_answer": "11.05"
+  },
+  {
+    "id": "TFX/2015/page_89.pdf-2",
+    "predicted_program": "divide(474, 7819), multiply(#0, 0.06)",
+    "predicted_answer": "0.00605264"
+  },
+  {
+    "id": "AMT/2008/page_94.pdf-2",
+    "predicted_program": "subtract(1018, 780), add(#0, 1962822), add(#0, 60989), add(#0, 1837), subtract(4332366, #0)",
+    "predicted_answer": "-1314171.0"
+  },
+  {
+    "id": "AMT/2006/page_104.pdf-3",
+    "predicted_program": "divide(subtract(400.0, 325.1), 400.0), multiply(#0, 100)",
+    "predicted_answer": "0.2275"
+  },
+  {
+    "id": "RSG/2015/page_98.pdf-1",
+    "predicted_program": "subtract(46.7, 38.9), divide(#0, 38.9)",
+    "predicted_answer": "0.2162"
+  },
+  {
+    "id": "MO/2014/page_62.pdf-2",
+    "predicted_program": "divide(subtract(5058, 12), 1978), add(divide(subtract(5058, 12), 1978), divide(subtract(5058, 13), 2024)), multiply(#0, divide(86, 53))",
+    "predicted_answer": "0.09288452859649121"
+  },
+  {
+    "id": "NCLH/2018/page_64.pdf-2",
+    "predicted_program": "divide(subtract(5304579, 15973855), 15973855)",
+    "predicted_answer": "-0.73528"
+  },
+  {
+    "id": "STT/2006/page_95.pdf-1",
+    "predicted_program": "subtract(25250, 17900), divide(#0, 17900)",
+    "predicted_answer": "0.4353"
+  },
+  {
+    "id": "PNC/2012/page_174.pdf-3",
+    "predicted_program": "subtract(1589, 1141)",
+    "predicted_answer": "448"
+  },
+  {
+    "id": "MAS/2017/page_27.pdf-3",
+    "predicted_program": "subtract(206.49, 169.82), divide(#0, 169.82)",
+    "predicted_answer": "0.2062"
+  },
+  {
+    "id": "HOLX/2009/page_127.pdf-1",
+    "predicted_program": "divide(3671500, 1000000)",
+    "predicted_answer": "3.6715"
+  },
+  {
+    "id": "AOS/2010/page_18.pdf-1",
+    "predicted_program": "subtract(178.8, 123.8)",
+    "predicted_answer": "55.00"
+  },
+  {
+    "id": "GPN/2013/page_87.pdf-2",
+    "predicted_program": "divide(33500000, 2.5)*(12/12)",
+    "predicted_answer": "13440000"
+  },
+  {
+    "id": "STT/2011/page_69.pdf-2",
+    "predicted_program": "Answer: 3830 # This is an estimate based on the given information. The text states that 5% of the global workforce was terminated in 2010, which was approximately 1400 employees. It also states that 530 employees were terminated in the third quarter of 2011. However, it does not provide a clear number for the size of the global workforce before the restructuring program. Therefore, we can only estimate the approximate total number of employees before the restructuring program based on the given information. We know that 1400 + 530 = 1930 employees were terminated by the end of 2011, and we can assume that the majority of these terminations occurred before the end of 2011 since the text states that \"in connection with the planned aggregate staff reductions of 1930 employees described above, 1332 employees had been involuntarily terminated and left state street, including 782 employees in 2011.\" Therefore, we can estimate that the approximate total number of employees before the restructuring program was around 383",
+    "predicted_answer": "3830"
+  },
+  {
+    "id": "HUM/2009/page_105.pdf-1",
+    "predicted_program": "divide(subtract(17.95, 14.24), 1), multiply(#0, 100)",
+    "predicted_answer": "0.282288"
+  },
+  {
+    "id": "HIG/2004/page_140.pdf-3",
+    "predicted_program": "subtract(-23, 0)",
+    "predicted_answer": "23"
+  },
+  {
+    "id": "GS/2018/page_69.pdf-1",
+    "predicted_program": "add(divide(9.45, 1000), add(divide(3.20, 1000)))",
+    "predicted_answer": "12.65"
+  },
+  {
+    "id": "EL/2008/page_59.pdf-1",
+    "predicted_program": "multiply(25, divide(expected_return_on_assets, 100))",
+    "predicted_answer": "-0.25"
+  },
+  {
+    "id": "PNC/2012/page_100.pdf-2",
+    "predicted_program": "divide(110, 2)",
+    "predicted_answer": "55.0"
+  },
+  {
+    "id": "UAA/2016/page_42.pdf-3",
+    "predicted_program": "subtract(917491, 783031), divide(#0, 783031)",
+    "predicted_answer": "0.1722"
+  },
+  {
+    "id": "HII/2015/page_88.pdf-1",
+    "predicted_program": "divide(3000, 3)",
+    "predicted_answer": "1000"
+  },
+  {
+    "id": "MRO/2004/page_125.pdf-2",
+    "predicted_program": "subtract(development_costs_incurred_during_the_period[2004], development_costs_incurred_during_the_period[2003]), divide(#0, development_costs_incurred_during_the_period[2003])",
+    "predicted_answer": "0.5855612278481012"
+  },
+  {
+    "id": "GPN/2013/page_87.pdf-3",
+    "predicted_program": "add(subtract(1096, 869), add(subtract(472, 321), subtract(561, 315))), subtract(subtract(13600000, 12900000), add(subtract(16200000, 13600000), subtract(12500000, 10800000)))",
+    "predicted_answer": "1520000"
+  },
+  {
+    "id": "AWK/2013/page_122.pdf-1",
+    "predicted_program": "add(177947, 6241), add(#0, 6432), add(#0, 242), add(#0, 260)",
+    "predicted_answer": "185014.00000000002"
+  },
+  {
+    "id": "MRO/2017/page_96.pdf-2",
+    "predicted_program": "subtract(8.00%, 4.70%)",
+    "predicted_answer": "0.033"
+  },
+  {
+    "id": "AAL/2013/page_172.pdf-1",
+    "predicted_program": "divide(849, 5424), multiply(#0, 100)",
+    "predicted_answer": "0.15736842105263157"
+  },
+  {
+    "id": "HII/2015/page_121.pdf-2",
+    "predicted_program": "divide(96, 1717), multiply(#0, 100)",
+    "predicted_answer": "0.055573529411765"
+  },
+  {
+    "id": "DG/2010/page_136.pdf-2",
+    "predicted_program": "# Define variables",
+    "predicted_answer": ""
+  },
+  {
+    "id": "MRO/2007/page_136.pdf-1",
+    "predicted_program": "add(subtract(1971112, 777194), subtract(437960, 79580)), divide(#0, 1000000)",
+    "predicted_answer": "1.2226"
+  },
+  {
+    "id": "DXC/2018/page_56.pdf-3",
+    "predicted_program": "divide(17944, 22885), multiply(#0, 100)",
+    "predicted_answer": "78.83299999999999"
+  },
+  {
+    "id": "GS/2015/page_188.pdf-4",
+    "predicted_program": "add(27.51, 27.03), divide(#0, 1000000000) ###",
+    "predicted_answer": "0.5454"
+  },
+  {
+    "id": "AAL/2016/page_8.pdf-1",
+    "predicted_program": "divide(sum(13400, 24700, 14900, 16600, 15900), sum(101500, 20800))",
+    "predicted_answer": "0.46627"
+  },
+  {
+    "id": "ETR/2013/page_21.pdf-4",
+    "predicted_program": "subtract(2045, 1854), divide(abs(#0), abs(-33)), multiply(#0, 100)",
+    "predicted_answer": "0.11212121212121212"
+  },
+  {
+    "id": "JPM/2018/page_90.pdf-6",
+    "predicted_program": "divide(subtract(52600, 3087), subtract(1619553, 609635)), multiply(#0, 100)",
+    "predicted_answer": "1.5978556431227524"
+  },
+  {
+    "id": "UNP/2011/page_33.pdf-1",
+    "predicted_program": "multiply(18.1, divide(100, 100.0 + 3))",
+    "predicted_answer": "15.431543154315432"
+  },
+  {
+    "id": "AMT/2012/page_118.pdf-4",
+    "predicted_program": "divide(83539, 1500)",
+    "predicted_answer": "5571.26"
+  },
+  {
+    "id": "JPM/2008/page_117.pdf-1",
+    "predicted_program": "divide(32, 1000000000), subtract(#0, 32), divide(#0, 12), multiply(#0, 365), add(#0, 38), divide(38, 1000000000)",
+    "predicted_answer": "0.0000000257248046875"
+  },
+  {
+    "id": "C/2008/page_65.pdf-2",
+    "predicted_program": "subtract(12.393, 6.006), divide(#0, 1)",
+    "predicted_answer": "1.0555"
+  },
+  {
+    "id": "DG/2009/page_77.pdf-1",
+    "predicted_program": "# Define variables",
+    "predicted_answer": ""
+  },
+  {
+    "id": "DRE/2002/page_15.pdf-1",
+    "predicted_program": "subtract(9165, 5080), divide(#0, 5080)",
+    "predicted_answer": "0.4324"
+  },
+  {
+    "id": "SNA/2007/page_69.pdf-1",
+    "predicted_program": "subtract(1.7, 1.2), divide(#0, 1.03)",
+    "predicted_answer": "0.0524"
+  },
+  {
+    "id": "HOLX/2006/page_71.pdf-1",
+    "predicted_program": "multiply(3650734, 15.52), add(3650734*15.52, multiply(567331, 15.52))",
+    "predicted_answer": "5795372.34"
+  },
+  {
+    "id": "ETR/2011/page_17.pdf-2",
+    "predicted_program": "add(13, 49), subtract(5051, #0)",
+    "predicted_answer": "-661.6"
+  },
+  {
+    "id": "CDNS/2015/page_30.pdf-4",
+    "predicted_program": "divide(314.36, 100), divide(#0, 100)",
+    "predicted_answer": "1.031436"
+  },
+  {
+    "id": "GS/2017/page_132.pdf-1",
+    "predicted_program": "greater(18035, 3802)",
+    "predicted_answer": "14333"
+  },
+  {
+    "id": "MO/2014/page_39.pdf-1",
+    "predicted_program": "divide(subtract(247, 230), add(787.5, 793.3)), multiply(#0, 100)",
+    "predicted_answer": "0.15322"
+  },
+  {
+    "id": "UNP/2009/page_35.pdf-2",
+    "predicted_program": "add(divide(846.5, 479.2), 1), multiply(#0, 76.0)",
+    "predicted_answer": "1.7316640000000002"
+  },
+  {
+    "id": "AWK/2018/page_146.pdf-1",
+    "predicted_program": "add(add(4, 4), 12) ###",
+    "predicted_answer": "20"
+  },
+  {
+    "id": "HII/2015/page_121.pdf-1",
+    "predicted_program": "divide(90, 1594), multiply(#0, 100)",
+    "predicted_answer": "0.05742346153846154"
+  },
+  {
+    "id": "GS/2018/page_78.pdf-2",
+    "predicted_program": "multiply(665, 12), divide(#0, 12)",
+    "predicted_answer": "55.41666666666667"
+  },
+  {
+    "id": "IP/2009/page_45.pdf-1",
+    "predicted_program": "divide(sum(add(574, 562), add(304, 519)), sum(add(d, c)))",
+    "predicted_answer": "0.5127"
+  },
+  {
+    "id": "PNC/2012/page_247.pdf-4",
+    "predicted_program": "add(54, 4), divide(#0, 2)",
+    "predicted_answer": "27.0"
+  },
+  {
+    "id": "AMT/2016/page_49.pdf-2",
+    "predicted_program": "multiply(108.11, 427195037)",
+    "predicted_answer": "46134312923.11"
+  },
+  {
+    "id": "RCL/2012/page_75.pdf-3",
+    "predicted_program": "divide(greater(subtract(multiply(3, 20), multiply(10, 40)), multiply(3, 30)), multiply(3, 30))",
+    "predicted_answer": "0.06666666666666667"
+  },
+  {
+    "id": "GS/2017/page_132.pdf-4",
+    "predicted_program": "subtract(18035, 15395)",
+    "predicted_answer": "2840"
+  },
+  {
+    "id": "ZBH/2009/page_58.pdf-1",
+    "predicted_program": "divide(sum(1127.6, 94.3, 234.2), sum(2719.3))",
+    "predicted_answer": "0.41342"
+  },
+  {
+    "id": "AMAT/2018/page_33.pdf-2",
+    "predicted_program": "divide(subtract(198.27, 100.00), 5)",
+    "predicted_answer": "0.39654"
+  },
+  {
+    "id": "BLK/2012/page_145.pdf-2",
+    "predicted_program": "divide(subtract(5687, 6275), 6275), multiply(-1, #0)",
+    "predicted_answer": "-0.11132421765432427"
+  },
+  {
+    "id": "SNA/2007/page_29.pdf-1",
+    "predicted_program": "divide(130.66, 152.42)",
+    "predicted_answer": "0.8588555555555556"
+  },
+  {
+    "id": "MSI/2008/page_69.pdf-2",
+    "predicted_program": "subtract(1201, 2199), divide(#0, 100)",
+    "predicted_answer": "-0.4657"
+  },
+  {
+    "id": "STT/2006/page_95.pdf-2",
+    "predicted_program": "divide(abs(7), abs(224))",
+    "predicted_answer": "0.0311"
+  },
+  {
+    "id": "AMT/2007/page_29.pdf-1",
+    "predicted_program": "sum(map(lambda x:x[2], filter(lambda x:x[0]==\"ma\", table)))",
+    "predicted_answer": "239500"
+  },
+  {
+    "id": "BLL/2011/page_32.pdf-3",
+    "predicted_program": "subtract(8630.9, 7630.0), divide(#0, 1000)",
+    "predicted_answer": "1100.9"
+  },
+  {
+    "id": "MRO/2008/page_45.pdf-3",
+    "predicted_program": "divide(1451, 2500), multiply(#0, 100)",
+    "predicted_answer": "0.5764"
+  },
+  {
+    "id": "MRK/2013/page_3.pdf-1",
+    "predicted_program": "divide(subtract(44033, 47267), 1), multiply(100, #0)",
+    "predicted_answer": "-6.1951"
+  },
+  {
+    "id": "CE/2013/page_16.pdf-1",
+    "predicted_program": "divide(83000000, 78000000), multiply(#0, 100), subtract(100, #0)",
+    "predicted_answer": "0.09412"
+  },
+  {
+    "id": "ETR/2008/page_442.pdf-2",
+    "predicted_program": "divide(8000, sum(8000, 8000, 8000))",
+    "predicted_answer": "0.2777777777777778"
+  },
+  {
+    "id": "CB/2008/page_229.pdf-2",
+    "predicted_program": "add(divide(subtract(7605, 4431), 2), divide(subtract(8579, 5321), 2))",
+    "predicted_answer": "11.3752"
+  },
+  {
+    "id": "AMT/2010/page_99.pdf-2",
+    "predicted_program": "divide(4141060, 5512492), multiply(#0, 100)",
+    "predicted_answer": "0.7506111111111111"
+  },
+  {
+    "id": "GS/2014/page_74.pdf-2",
+    "predicted_program": "divide(subtract(45826, 45410), subtract(182650, 136824)), multiply(#0, 100)",
+    "predicted_answer": "0.253634"
+  },
+  {
+    "id": "AON/2018/page_87.pdf-4",
+    "predicted_program": "subtract(280, 279), multiply(#0, 100.00%), divide(#0, 100.00%)",
+    "predicted_answer": "0.3571428571428571%"
+  },
+  {
+    "id": "GPN/2008/page_78.pdf-3",
+    "predicted_program": "divide(13536, 16594)",
+    "predicted_answer": "0.81733"
+  },
+  {
+    "id": "GS/2012/page_142.pdf-4",
+    "predicted_program": "max_liability = add(subtract(35066, 27885), add(2183, 2500))",
+    "predicted_answer": "11471"
+  },
+  {
+    "id": "GS/2013/page_149.pdf-3",
+    "predicted_program": "maximum_net_derivative_liabilities = subtract(22176, 18178)",
+    "predicted_answer": ""
+  }
+]

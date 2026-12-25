@@ -1,0 +1,2502 @@
+[
+  {
+    "id": "ETR/2016/page_23.pdf-2",
+    "predicted_program": "add(",
+    "predicted_answer": "5846"
+  },
+  {
+    "id": "INTC/2015/page_41.pdf-4",
+    "predicted_program": "add(8.1, 56.0)  # Total Leased Facilities",
+    "predicted_answer": "18%"
+  },
+  {
+    "id": "ADI/2011/page_61.pdf-2",
+    "predicted_program": "add(subtract(multiply(20692, 0.01), 20692), 2014)",
+    "predicted_answer": "0.001"
+  },
+  {
+    "id": "FIS/2010/page_70.pdf-2",
+    "predicted_program": "add(4187.8, 0)  # initialize total purchase price",
+    "predicted_answer": "2.90%"
+  },
+  {
+    "id": "MAS/2017/page_27.pdf-2",
+    "predicted_program": "add(multiply(subtract(divide(318.46, 43.94), 1), 1),",
+    "predicted_answer": "14.97"
+  },
+  {
+    "id": "SYY/2006/page_71.pdf-1",
+    "predicted_program": "add(100690000, subtract(multiply(subtract(add(1669999000, 60000000), 1442721000), 92710000), 86842000))",
+    "predicted_answer": "101390000"
+  },
+  {
+    "id": "AES/2010/page_227.pdf-3",
+    "predicted_program": "add(4612,",
+    "predicted_answer": ""
+  },
+  {
+    "id": "GS/2015/page_188.pdf-2",
+    "predicted_program": "add(2575, 0)  # initialize total",
+    "predicted_answer": "11.85%"
+  },
+  {
+    "id": "MO/2016/page_19.pdf-1",
+    "predicted_program": "add(",
+    "predicted_answer": ""
+  },
+  {
+    "id": "CMCSA/2015/page_112.pdf-2",
+    "predicted_program": "add(1171, 67)  # 1238",
+    "predicted_answer": ""
+  },
+  {
+    "id": "STT/2007/page_111.pdf-3",
+    "predicted_program": "add(multiply(558368, 0.01), multiply(506032, 0.01))",
+    "predicted_answer": "0.05236"
+  },
+  {
+    "id": "UAA/2016/page_42.pdf-2",
+    "predicted_program": "add(multiply(subtract(divide(add(cash_and_cash_equivalents, inventories), total_assets), subtract(total_debt_including_current_maturities, total_stockholders_2019_equity)), 1))",
+    "predicted_answer": ""
+  },
+  {
+    "id": "GIS/2018/page_110.pdf-2",
+    "predicted_program": "add(multiply(559.3, divide(greater(subtract(add(137.4, 115.7), 92.3), 70.9), 51.8)), 0.5)",
+    "predicted_answer": "123.45"
+  },
+  {
+    "id": "JKHY/2019/page_18.pdf-3",
+    "predicted_program": "greater(multiply(subtract(divide(240.29, 100), 1), 5),",
+    "predicted_answer": "Yes"
+  },
+  {
+    "id": "AWK/2014/page_121.pdf-2",
+    "predicted_program": "add(195237, subtract(subtract(add(177947, 53818), 36528), 180993))",
+    "predicted_answer": "15244"
+  },
+  {
+    "id": "MRO/2011/page_108.pdf-1",
+    "predicted_program": "add(",
+    "predicted_answer": ""
+  },
+  {
+    "id": "RCL/2012/page_75.pdf-1",
+    "predicted_program": "add(455, divide(subtract(multiply(6, 41), 1), 7))",
+    "predicted_answer": "65.71428571428572"
+  },
+  {
+    "id": "ETR/2017/page_372.pdf-1",
+    "predicted_program": "add(705.4, 13.5) # 718.9",
+    "predicted_answer": "0.7031"
+  },
+  {
+    "id": "ADBE/2008/page_89.pdf-3",
+    "predicted_program": "add(139549, 0) # initialize variable",
+    "predicted_answer": "Yes"
+  },
+  {
+    "id": "JPM/2010/page_273.pdf-2",
+    "predicted_program": "add(multiply(16568,1000000000),multiply(9804,1000000000))",
+    "predicted_answer": "35734259000"
+  },
+  {
+    "id": "PNC/2012/page_68.pdf-2",
+    "predicted_program": "add(subtract(multiply(772, 100), multiply(843, 100)),",
+    "predicted_answer": "-71"
+  },
+  {
+    "id": "FIS/2016/page_31.pdf-2",
+    "predicted_program": "add(",
+    "predicted_answer": "0.2513"
+  },
+  {
+    "id": "AMT/2016/page_49.pdf-1",
+    "predicted_program": "add(",
+    "predicted_answer": "0.0118"
+  },
+  {
+    "id": "MAR/2018/page_43.pdf-2",
+    "predicted_program": "add(multiply(divide(subtract(add(10483, 230), 1074), 4392), 2054), 2963)",
+    "predicted_answer": "4508"
+  },
+  {
+    "id": "AAL/2016/page_8.pdf-4",
+    "predicted_program": "add(26900, 20800) # total flight attendants",
+    "predicted_answer": "1.5977"
+  },
+  {
+    "id": "ETFC/2007/page_18.pdf-1",
+    "predicted_program": "add(",
+    "predicted_answer": "1.25"
+  },
+  {
+    "id": "GPN/2010/page_87.pdf-3",
+    "predicted_program": "add(18.1, 14.6) # 32.7",
+    "predicted_answer": "677.8"
+  },
+  {
+    "id": "ADBE/2008/page_89.pdf-2",
+    "predicted_program": "add(139549, 0) # initialize with the ending balance",
+    "predicted_answer": "44.6"
+  },
+  {
+    "id": "DG/2005/page_44.pdf-2",
+    "predicted_program": "add(",
+    "predicted_answer": "6.8"
+  },
+  {
+    "id": "ALXN/2016/page_153.pdf-2",
+    "predicted_program": "add(175,",
+    "predicted_answer": "0.000001345555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555555"
+  },
+  {
+    "id": "UNP/2015/page_56.pdf-1",
+    "predicted_program": "add(20397, 1416)",
+    "predicted_answer": "16.43%"
+  },
+  {
+    "id": "C/2009/page_45.pdf-1",
+    "predicted_program": "add(multiply(3173, 100), subtract(subtract(add(3332, 6855), 42906), 20619))",
+    "predicted_answer": "5%"
+  },
+  {
+    "id": "AAPL/2006/page_100.pdf-3",
+    "predicted_program": "add(",
+    "predicted_answer": "829"
+  },
+  {
+    "id": "JPM/2018/page_90.pdf-1",
+    "predicted_program": "add(",
+    "predicted_answer": "3.25%"
+  },
+  {
+    "id": "PNC/2012/page_65.pdf-4",
+    "predicted_program": "add(",
+    "predicted_answer": "59992.00000000001"
+  },
+  {
+    "id": "ABMD/2008/page_86.pdf-1",
+    "predicted_program": "add(224, 0) # initialize",
+    "predicted_answer": "168000000"
+  },
+  {
+    "id": "ETFC/2012/page_24.pdf-1",
+    "predicted_program": "add(254000,",
+    "predicted_answer": "25.4"
+  },
+  {
+    "id": "ETFC/2007/page_18.pdf-2",
+    "predicted_program": "add(219000, subtract(166000, multiply(100, divide(greater(219000, 166000), 100))))",
+    "predicted_answer": "53.0"
+  },
+  {
+    "id": "GS/2017/page_179.pdf-4",
+    "predicted_program": "add(",
+    "predicted_answer": "12.35"
+  },
+  {
+    "id": "MKTX/2004/page_99.pdf-3",
+    "predicted_program": "add(110000000, 10000000) # authorized shares of common stock",
+    "predicted_answer": "333333.33"
+  },
+  {
+    "id": "ETR/2013/page_21.pdf-3",
+    "predicted_program": "add(2045, subtract(multiply(-194, 100), multiply(-33, 100)))",
+    "predicted_answer": "191"
+  },
+  {
+    "id": "GS/2013/page_220.pdf-2",
+    "predicted_program": "add(multiply(subtract(divide(248.36, 100), 1), 100),",
+    "predicted_answer": "24.41%"
+  },
+  {
+    "id": "FBHS/2017/page_83.pdf-1",
+    "predicted_program": "add(6.8e6, 6.0e6) # granted share awards in 2016",
+    "predicted_answer": ""
+  },
+  {
+    "id": "ZBH/2008/page_57.pdf-2",
+    "predicted_program": "What percentage of total contractual obligations is categorized as long-term debt?",
+    "predicted_answer": ""
+  },
+  {
+    "id": "K/2006/page_52.pdf-2",
+    "predicted_program": "add(957.4,",
+    "predicted_answer": "957.4"
+  },
+  {
+    "id": "GPN/2014/page_92.pdf-1",
+    "predicted_program": "add(766801, 8945694)",
+    "predicted_answer": "10403195"
+  },
+  {
+    "id": "FIS/2017/page_64.pdf-3",
+    "predicted_program": "add(",
+    "predicted_answer": "1.3"
+  },
+  {
+    "id": "BLL/2010/page_37.pdf-2",
+    "predicted_program": "add(",
+    "predicted_answer": "-11.3"
+  },
+  {
+    "id": "PNC/2012/page_65.pdf-1",
+    "predicted_program": "add(multiply(divide(subtract(add(10354, 10860), 12066, 12450), 367, 368), 20), 100)",
+    "predicted_answer": "8.55"
+  },
+  {
+    "id": "SNA/2018/page_31.pdf-1",
+    "predicted_program": "add(55610781,",
+    "predicted_answer": ""
+  },
+  {
+    "id": "FIS/2016/page_45.pdf-4",
+    "predicted_program": "add(10591, 2829) # long-term debt + interest",
+    "predicted_answer": "-0.0345"
+  },
+  {
+    "id": "ETFC/2011/page_144.pdf-2",
+    "predicted_program": "add(",
+    "predicted_answer": "0.03433333333333333"
+  },
+  {
+    "id": "STT/2009/page_127.pdf-4",
+    "predicted_program": "add(",
+    "predicted_answer": ""
+  },
+  {
+    "id": "ILMN/2008/page_82.pdf-1",
+    "predicted_program": "add(multiply(401362, 7.27), multiply(252164, 0))",
+    "predicted_answer": "2.933418000000001"
+  },
+  {
+    "id": "ETR/2004/page_239.pdf-3",
+    "predicted_program": "add(380.2, 46.4) # 426.6 = 380.2 + 46.4",
+    "predicted_answer": "46.4"
+  },
+  {
+    "id": "HOLX/2007/page_126.pdf-2",
+    "predicted_program": "add(multiply(73200, 2800), subtract(subtract(add(multiply(73200, 12300), multiply(73200, 17000)), multiply(73200, 2800)), 9500))",
+    "predicted_answer": "47800"
+  },
+  {
+    "id": "FBHS/2017/page_83.pdf-2",
+    "predicted_program": "add(6.8e6, subtract(multiply(exp(6.8e6, 0.01), subtract(greater(6.8e6, 6.0e6), 7.8e6)), 70.6e6))",
+    "predicted_answer": "1.0125e6"
+  },
+  {
+    "id": "UA/2007/page_70.pdf-2",
+    "predicted_program": "add(112700000, -10800000) / add(112700000, 25800000)",
+    "predicted_answer": "0.04545454545454545"
+  },
+  {
+    "id": "FIS/2012/page_48.pdf-1",
+    "predicted_program": "add(",
+    "predicted_answer": "0.03333333333333333"
+  },
+  {
+    "id": "AON/2015/page_96.pdf-1",
+    "predicted_program": "add(3780000000, divide(multiply(subtract(add(10400000, 4000000), 3600000), 2.1), 12)) / 3",
+    "predicted_answer": "12666666.67"
+  },
+  {
+    "id": "CME/2010/page_91.pdf-1",
+    "predicted_program": "add(165.6, 61.0) - add(165.6, 24.1) - add(add(165.6, 61.0), 18.3) - subtract(add(add(165.6, 61.0), 18.3), 23.8) - add(add(add(165.6, 61.0), 18.3), 18.0) - subtract(add(add(add(165.6, 61.0), 18.3), 18.0), 17.0) - add(add(add(add(165.6, 61.0), 18.3), 18.0), 11.8) - subtract(add(add(add(add(165.6, 61.0), 18.3), 18.0), 11.8), 27.3) - add(add(add(add(add(165.6, 61.0), 18.3), 18.0), 11.8), 11.2) - subtract(add(add(add(add(add(165.6, 61.0), 18.3), 18.0), 11.8),",
+    "predicted_answer": ""
+  },
+  {
+    "id": "HIG/2004/page_140.pdf-1",
+    "predicted_program": "add(30, 294) # 324",
+    "predicted_answer": "0.01588"
+  },
+  {
+    "id": "CME/2010/page_123.pdf-2",
+    "predicted_program": "add(1217121, 0) # initial value",
+    "predicted_answer": "373,531,310.00"
+  },
+  {
+    "id": "AON/2007/page_175.pdf-2",
+    "predicted_program": "add(2014, 116) # initial balance",
+    "predicted_answer": "134"
+  },
+  {
+    "id": "ETR/2013/page_21.pdf-2",
+    "predicted_program": "add(2045, 0) # initial value",
+    "predicted_answer": "9.0%"
+  },
+  {
+    "id": "ABMD/2005/page_29.pdf-2",
+    "predicted_program": "add(subtract(multiply(44000, 1), multiply(19000, 1)), multiply(28000, 1))",
+    "predicted_answer": "53000"
+  },
+  {
+    "id": "NWS/2017/page_119.pdf-2",
+    "predicted_program": "add(216, 100) # intangible assets = 316",
+    "predicted_answer": "31.6"
+  },
+  {
+    "id": "PNC/2012/page_65.pdf-3",
+    "predicted_program": "add(multiply(subtract(divide(add(367000000, 367000000), 368000000), 1), 100),",
+    "predicted_answer": "74.92%"
+  },
+  {
+    "id": "AES/2010/page_227.pdf-4",
+    "predicted_program": "add(",
+    "predicted_answer": "-1054000000.0"
+  },
+  {
+    "id": "PNC/2012/page_68.pdf-4",
+    "predicted_program": "add(772, 843)  # 1615",
+    "predicted_answer": "65.4%"
+  },
+  {
+    "id": "GIS/2017/page_31.pdf-1",
+    "predicted_program": "add(13440.0, 0) # initialize total long-term obligations",
+    "predicted_answer": "63.45%"
+  },
+  {
+    "id": "PM/2017/page_32.pdf-1",
+    "predicted_program": "add(",
+    "predicted_answer": "145,500,000.00"
+  },
+  {
+    "id": "CME/2010/page_123.pdf-4",
+    "predicted_program": "add(1211143, 5978) # 1217121",
+    "predicted_answer": "99.0%"
+  },
+  {
+    "id": "HUM/2014/page_44.pdf-1",
+    "predicted_program": "add(multiply(subtract(divide(subtract(add(100, multiply(100, 0.25)), 100), 100), 100), 1.6), 100) / add(multiply(subtract(divide(subtract(add(100, multiply(100, 0.15)), 100), 100), 100), 1.17), 100)",
+    "predicted_answer": "0.8"
+  },
+  {
+    "id": "VNO/2014/page_57.pdf-1",
+    "predicted_program": "add(",
+    "predicted_answer": "57"
+  },
+  {
+    "id": "MSI/2014/page_76.pdf-3",
+    "predicted_program": "add(",
+    "predicted_answer": "29.41278039215625%"
+  },
+  {
+    "id": "MRO/2008/page_45.pdf-1",
+    "predicted_program": "add(2365, 0) # initial value",
+    "predicted_answer": "2365"
+  },
+  {
+    "id": "CB/2010/page_83.pdf-1",
+    "predicted_program": "add(",
+    "predicted_answer": "184"
+  },
+  {
+    "id": "GS/2017/page_86.pdf-2",
+    "predicted_program": "add(multiply(78, 227), multiply(81, 808))",
+    "predicted_answer": "156135"
+  },
+  {
+    "id": "BLL/2012/page_31.pdf-3",
+    "predicted_program": "add(",
+    "predicted_answer": "106.49"
+  },
+  {
+    "id": "BLL/2012/page_31.pdf-4",
+    "predicted_program": "add(",
+    "predicted_answer": "106.46"
+  },
+  {
+    "id": "MRO/2007/page_136.pdf-2",
+    "predicted_program": "add(",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AMT/2012/page_50.pdf-3",
+    "predicted_program": "add(multiply(subtract(divide(add(619314, 15790), 102400), 1), 74.25), 46.0)",
+    "predicted_answer": "8.33333333333333"
+  },
+  {
+    "id": "AWK/2012/page_117.pdf-4",
+    "predicted_program": "add(74360, 46961) # other long-term liabilities in 2011",
+    "predicted_answer": "0.6346"
+  },
+  {
+    "id": "SNA/2007/page_49.pdf-4",
+    "predicted_program": "add(multiply(subtract(divide(1.11, 1.08), 1), 0.01), 0.05)",
+    "predicted_answer": "0.02"
+  },
+  {
+    "id": "GS/2015/page_188.pdf-1",
+    "predicted_program": "add(2575,",
+    "predicted_answer": "0.0885"
+  },
+  {
+    "id": "UPS/2012/page_32.pdf-4",
+    "predicted_program": "add(",
+    "predicted_answer": "0.0345"
+  },
+  {
+    "id": "AON/2015/page_96.pdf-3",
+    "predicted_program": "add(104, 40) # 144",
+    "predicted_answer": "26.2"
+  },
+  {
+    "id": "STT/2009/page_127.pdf-2",
+    "predicted_program": "add(",
+    "predicted_answer": ""
+  },
+  {
+    "id": "RSG/2018/page_94.pdf-1",
+    "predicted_program": "add(34.3, 44.0) # initial value",
+    "predicted_answer": "-12.5%"
+  },
+  {
+    "id": "MRO/2004/page_46.pdf-1",
+    "predicted_program": "add(multiply(divide(subtract(add(42749, 2936), 45686), 38), 100))",
+    "predicted_answer": ""
+  },
+  {
+    "id": "IP/2006/page_30.pdf-1",
+    "predicted_program": "add(subtract(multiply(100, divide(subtract(add(6930, 920), 7170), 6930)), 3), 43)",
+    "predicted_answer": "37.5"
+  },
+  {
+    "id": "APD/2016/page_40.pdf-2",
+    "predicted_program": "add(",
+    "predicted_answer": "841.55"
+  },
+  {
+    "id": "CDNS/2018/page_66.pdf-4",
+    "predicted_program": "add(",
+    "predicted_answer": "772709"
+  },
+  {
+    "id": "CDNS/2015/page_30.pdf-2",
+    "predicted_program": "add(multiply(subtract(divide(add(100, subtract(173.62, 137.90)), 100), 1), 1),",
+    "predicted_answer": "44.41%"
+  },
+  {
+    "id": "AAPL/2006/page_131.pdf-2",
+    "predicted_program": "add(0,",
+    "predicted_answer": ""
+  },
+  {
+    "id": "L/2009/page_84.pdf-4",
+    "predicted_program": "add(multiply(subtract(divide(add(multiply(subtract(divide(add(multiply(subtract(divide(add(multiply(subtract(divide(add(multiply(subtract(divide(add(multiply(subtract(divide(add(multiply(subtract(divide(add(multiply(subtract(divide(add(multiply(subtract(divide(add(multiply(subtract(divide(add(multiply(subtract(divide(add(multiply(subtract(divide(add(multiply(subtract(divide(add(multiply(subtract(divide(add(multiply(subtract(divide(add(multiply(subtract(divide(add(multiply(subtract(divide(add(multiply(subtract(divide(add(multiply(subtract(divide(add(multiply(subtract(divide(add(multiply(subtract(divide(add(multiply(subtract(divide(add(multiply(subtract(divide(add(multiply(subtract(divide(add(multiply(subtract(divide(add(multiply(subtract(divide(add(multiply(subtract(divide(add(multiply(subtract(divide(add(multiply(subtract(divide(add(multiply(subtract(divide(add(multiply(subtract(divide(add(multiply(subtract(divide(add(multiply(subtract(divide(add(multiply(subtract(divide(add(multiply(subtract(divide(add(multiply(subtract(divide(add(m",
+    "predicted_answer": ""
+  },
+  {
+    "id": "ECL/2016/page_52.pdf-4",
+    "predicted_program": "add(9379, 0) # initial value",
+    "predicted_answer": "3.361"
+  },
+  {
+    "id": "ETR/2011/page_301.pdf-1",
+    "predicted_program": "add(63003, 50131) # 2010 + 2009 = 123134",
+    "predicted_answer": "Yes"
+  },
+  {
+    "id": "AWK/2013/page_122.pdf-3",
+    "predicted_program": "add(158578, 40620) # 199098",
+    "predicted_answer": "92.86%"
+  },
+  {
+    "id": "DISCA/2014/page_64.pdf-1",
+    "predicted_program": "add(",
+    "predicted_answer": ""
+  },
+  {
+    "id": "C/2009/page_45.pdf-2",
+    "predicted_program": "add(",
+    "predicted_answer": "61.37%"
+  },
+  {
+    "id": "GPN/2013/page_92.pdf-1",
+    "predicted_program": "add(57096,",
+    "predicted_answer": ""
+  },
+  {
+    "id": "GPN/2010/page_89.pdf-4",
+    "predicted_program": "add(multiply(subtract(divide(762000, 518000), divide(420000, 430000)), subtract(divide(302000, 762000), divide(159000, 518000))), subtract(divide(167000, 762000), divide(27, 518000)))",
+    "predicted_answer": "0.0345"
+  },
+  {
+    "id": "AON/2010/page_86.pdf-1",
+    "predicted_program": "add(multiply(divide(add(subtract(4932, 2217), 391), 1000000), 12), 0)",
+    "predicted_answer": "2715.0"
+  },
+  {
+    "id": "EOG/2018/page_75.pdf-1",
+    "predicted_program": "add(multiply(subtract(add(divide(466421, 1), 23062), 26219), -296122),",
+    "predicted_answer": ""
+  },
+  {
+    "id": "CME/2010/page_69.pdf-2",
+    "predicted_program": "add(420.5, 750.0) # 1170.5",
+    "predicted_answer": "127.66%"
+  },
+  {
+    "id": "GS/2014/page_51.pdf-2",
+    "predicted_program": "add(432248, 22599) # Total Assets",
+    "predicted_answer": "-11.33%"
+  },
+  {
+    "id": "UNP/2007/page_25.pdf-1",
+    "predicted_program": "add(",
+    "predicted_answer": "1511"
+  },
+  {
+    "id": "AES/2002/page_128.pdf-2",
+    "predicted_program": "add(127000000, 0) # initial value",
+    "predicted_answer": "-129000000"
+  },
+  {
+    "id": "AMT/2016/page_49.pdf-3",
+    "predicted_program": "add(",
+    "predicted_answer": "-0.0118"
+  },
+  {
+    "id": "ADBE/1999/page_64.pdf-3",
+    "predicted_program": "add(772, subtract(add(subtract(8867, 2014), 6221), 1874))",
+    "predicted_answer": "1566"
+  },
+  {
+    "id": "GPN/2008/page_78.pdf-2",
+    "predicted_program": "add(multiply(19427, 100), subtract(greater(13536, 4091), 1031))",
+    "predicted_answer": "83.33"
+  },
+  {
+    "id": "PNC/2012/page_68.pdf-1",
+    "predicted_program": "add(1522, 698)  # 2220 - 1522 = 698",
+    "predicted_answer": "45.9%"
+  },
+  {
+    "id": "MRO/2013/page_19.pdf-3",
+    "predicted_program": "add(",
+    "predicted_answer": "12943.0"
+  },
+  {
+    "id": "C/2008/page_22.pdf-2",
+    "predicted_program": "add(581, -214) # 367",
+    "predicted_answer": "367"
+  },
+  {
+    "id": "UPS/2007/page_49.pdf-1",
+    "predicted_program": "add(",
+    "predicted_answer": ""
+  },
+  {
+    "id": "NCLH/2018/page_64.pdf-1",
+    "predicted_program": "add(",
+    "predicted_answer": "160,555,119"
+  },
+  {
+    "id": "MKTX/2012/page_42.pdf-1",
+    "predicted_program": "add(",
+    "predicted_answer": "13.54"
+  },
+  {
+    "id": "PNC/2014/page_111.pdf-2",
+    "predicted_program": "add(",
+    "predicted_answer": "1349.0"
+  },
+  {
+    "id": "AWK/2014/page_121.pdf-1",
+    "predicted_program": "add(180993, 27229) # 198322",
+    "predicted_answer": "195237"
+  },
+  {
+    "id": "AAL/2013/page_172.pdf-4",
+    "predicted_program": "add(5424, subtract(multiply(3329, 0.235), add(1246, 849)))",
+    "predicted_answer": "1246"
+  },
+  {
+    "id": "ECL/2016/page_52.pdf-1",
+    "predicted_program": "add(9379, subtract(add(multiply(184, 0), 327), 76))",
+    "predicted_answer": "184"
+  },
+  {
+    "id": "JPM/2010/page_281.pdf-3",
+    "predicted_program": "add(450.1, 655.0) # total assets pledged and collateral accepted",
+    "predicted_answer": "115.51%"
+  },
+  {
+    "id": "CME/2017/page_40.pdf-2",
+    "predicted_program": "add(",
+    "predicted_answer": "0.1234"
+  },
+  {
+    "id": "AMT/2012/page_50.pdf-1",
+    "predicted_program": "add(multiply(divide(subtract(add(619314, 27524), 489390), 102400), 74.25), 100) / 10000",
+    "predicted_answer": "0.0009"
+  },
+  {
+    "id": "SNA/2012/page_110.pdf-2",
+    "predicted_program": "add(1400000, 0) # $14.1 million of unrecognized compensation cost",
+    "predicted_answer": "875000.0"
+  },
+  {
+    "id": "GPN/2010/page_89.pdf-3",
+    "predicted_program": "add(",
+    "predicted_answer": "12110000"
+  },
+  {
+    "id": "C/2018/page_175.pdf-3",
+    "predicted_program": "add(multiply(divide(subtract(add(9062, 0), 5186), 5186), 100), 0)",
+    "predicted_answer": "57.45"
+  },
+  {
+    "id": "AMT/2012/page_118.pdf-2",
+    "predicted_program": "add(multiply(divide(add(subtract(71529, 98047), 83539), 2), 368000), 9922)",
+    "predicted_answer": "488935"
+  },
+  {
+    "id": "DISCA/2011/page_49.pdf-1",
+    "predicted_program": "add(296.67,",
+    "predicted_answer": "123.45%"
+  },
+  {
+    "id": "ZBH/2007/page_67.pdf-2",
+    "predicted_program": "add(multiply(subtract(add(divide(25.2, 6.1), 1), 1), 100), 0)",
+    "predicted_answer": "318.05"
+  },
+  {
+    "id": "RSG/2016/page_145.pdf-1",
+    "predicted_program": "add(multiply(divide(120000, 120000), exp(81.50, -1)), 0)",
+    "predicted_answer": "1.0"
+  },
+  {
+    "id": "ZBH/2009/page_58.pdf-2",
+    "predicted_program": "What percentage of total contractual obligations is made up of interest payments?",
+    "predicted_answer": ""
+  },
+  {
+    "id": "DRE/2008/page_46.pdf-2",
+    "predicted_program": "add(",
+    "predicted_answer": ""
+  },
+  {
+    "id": "IP/2006/page_75.pdf-2",
+    "predicted_program": "add(",
+    "predicted_answer": ""
+  },
+  {
+    "id": "DRE/2002/page_15.pdf-2",
+    "predicted_program": "add(",
+    "predicted_answer": ""
+  },
+  {
+    "id": "MRO/2003/page_84.pdf-3",
+    "predicted_program": "add(",
+    "predicted_answer": "-105.0"
+  },
+  {
+    "id": "AON/2007/page_171.pdf-1",
+    "predicted_program": "add(subtract(add(multiply(284, 1), multiply(76, 1)), multiply(-1110, 1)), multiply(-15, 1))",
+    "predicted_answer": "-1031"
+  },
+  {
+    "id": "K/2013/page_23.pdf-1",
+    "predicted_program": "add(multiply(add(subtract(6103, 510), 174), 0.02), 2014)",
+    "predicted_answer": "2016.0"
+  },
+  {
+    "id": "AMT/2003/page_102.pdf-2",
+    "predicted_program": "add(109435, subtract(multiply(688077, 0.035), add(73684, 145107)))",
+    "predicted_answer": "109435.0"
+  },
+  {
+    "id": "JPM/2018/page_90.pdf-5",
+    "predicted_program": "add(",
+    "predicted_answer": "12.41"
+  },
+  {
+    "id": "AMT/2014/page_160.pdf-4",
+    "predicted_program": "add(655000000, 495200000) # 2014 rent expense",
+    "predicted_answer": "No"
+  },
+  {
+    "id": "PNC/2007/page_92.pdf-2",
+    "predicted_program": "add(multiply(9557, 1000000), multiply(6337, 1000000)) / 2",
+    "predicted_answer": "7947.0"
+  },
+  {
+    "id": "ETR/2016/page_23.pdf-3",
+    "predicted_program": "add(5735,",
+    "predicted_answer": "5829"
+  },
+  {
+    "id": "IP/2006/page_31.pdf-2",
+    "predicted_program": "add(2005, 0) # set a = 2005",
+    "predicted_answer": "20.45"
+  },
+  {
+    "id": "HST/2018/page_135.pdf-1",
+    "predicted_program": "subtract(subtract(exp(11, 0), 3), subtract(exp(11, 0), 11))",
+    "predicted_answer": "0"
+  },
+  {
+    "id": "PNC/2012/page_174.pdf-5",
+    "predicted_program": "add(",
+    "predicted_answer": "587.0"
+  },
+  {
+    "id": "CME/2017/page_40.pdf-5",
+    "predicted_program": "add(",
+    "predicted_answer": "1234.11"
+  },
+  {
+    "id": "CMCSA/2015/page_67.pdf-2",
+    "predicted_program": "add(7034, 6154) # total capital expenditures",
+    "predicted_answer": "14.25%"
+  },
+  {
+    "id": "ANET/2015/page_156.pdf-2",
+    "predicted_program": "add(41210, 1336)",
+    "predicted_answer": "41546"
+  },
+  {
+    "id": "AMAT/2013/page_37.pdf-2",
+    "predicted_program": "add(multiply(100000, divide(subtract(add(divide(subtract(add(multiply(118.21, 100), 46900000), 40800000), 43800000), 100000), 100)), 5))",
+    "predicted_answer": "123,111.11"
+  },
+  {
+    "id": "PNC/2012/page_247.pdf-3",
+    "predicted_program": "add(47, 4) # 51",
+    "predicted_answer": "91.5%"
+  },
+  {
+    "id": "HOLX/2006/page_100.pdf-1",
+    "predicted_program": "Please generate your response according to the guidelines provided.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "UPS/2007/page_98.pdf-1",
+    "predicted_program": "add(",
+    "predicted_answer": ""
+  },
+  {
+    "id": "CB/2010/page_83.pdf-2",
+    "predicted_program": "add(",
+    "predicted_answer": "-106"
+  },
+  {
+    "id": "GPN/2018/page_94.pdf-1",
+    "predicted_program": "add(1226, 650) # 1876",
+    "predicted_answer": "1876000"
+  },
+  {
+    "id": "BLK/2014/page_120.pdf-2",
+    "predicted_program": "add(",
+    "predicted_answer": "0.33333333333333"
+  },
+  {
+    "id": "AWK/2014/page_121.pdf-4",
+    "predicted_program": "add(542705, 628049) # state nol's",
+    "predicted_answer": "24.45"
+  },
+  {
+    "id": "DG/2010/page_136.pdf-1",
+    "predicted_program": "add(multiply(3, 10), 7)",
+    "predicted_answer": "37"
+  },
+  {
+    "id": "MKTX/2004/page_99.pdf-1",
+    "predicted_program": "add(110000000, 10000000) # authorized shares of common stock",
+    "predicted_answer": "109500000"
+  },
+  {
+    "id": "DG/2007/page_67.pdf-1",
+    "predicted_program": "add(9.4, -0.2) # 9.4 - 0.2 = 9.2",
+    "predicted_answer": "9.2"
+  },
+  {
+    "id": "EOG/2018/page_75.pdf-2",
+    "predicted_program": "add(multiply(add(subtract(466421, 26219), 23062), 100),",
+    "predicted_answer": "0.04"
+  },
+  {
+    "id": "AES/2001/page_33.pdf-2",
+    "predicted_program": "add(subtract(high(2001,'second'), low(2001,'second')), subtract(high(2000,'second'), low(2000,'second')))",
+    "predicted_answer": "10.30"
+  },
+  {
+    "id": "CMCSA/2015/page_67.pdf-1",
+    "predicted_program": "add(7034,",
+    "predicted_answer": "242.45"
+  },
+  {
+    "id": "SLG/2001/page_48.pdf-3",
+    "predicted_program": "add(",
+    "predicted_answer": "5417"
+  },
+  {
+    "id": "JKHY/2017/page_26.pdf-1",
+    "predicted_program": "add(multiply(subtract(divide(add(177.10, 195.72), 195.72), 195.72), 0.02), 0.01)",
+    "predicted_answer": "11.33"
+  },
+  {
+    "id": "CE/2016/page_19.pdf-3",
+    "predicted_program": "add(119, -78) # subtract 78 from 119",
+    "predicted_answer": "41"
+  },
+  {
+    "id": "GS/2012/page_189.pdf-2",
+    "predicted_program": "add(",
+    "predicted_answer": "207.43"
+  },
+  {
+    "id": "FIS/2016/page_45.pdf-2",
+    "predicted_program": "add(10478, 0) # initialize with the total debt",
+    "predicted_answer": "3.68%"
+  },
+  {
+    "id": "SNA/2007/page_69.pdf-3",
+    "predicted_program": "add(multiply(subtract(divide(2.5, 2.7), 1), 100), 0)",
+    "predicted_answer": "-7.41%"
+  },
+  {
+    "id": "IPG/2017/page_92.pdf-2",
+    "predicted_program": "add(",
+    "predicted_answer": "-189.0"
+  },
+  {
+    "id": "GS/2017/page_132.pdf-2",
+    "predicted_program": "add(18035, -15395) # subtract 15395 from 18035",
+    "predicted_answer": "2670"
+  },
+  {
+    "id": "ETR/2008/page_298.pdf-3",
+    "predicted_program": "add(",
+    "predicted_answer": "166137"
+  },
+  {
+    "id": "MRO/2013/page_19.pdf-1",
+    "predicted_program": "add(multiply(divide(add(subtract(225, 189), 2605), 2), 1000), 46)",
+    "predicted_answer": "586000000"
+  },
+  {
+    "id": "LMT/2012/page_73.pdf-3",
+    "predicted_program": "add(multiply(subtract(divide(364.2, 328.4), 1), 100), 0)",
+    "predicted_answer": "-0.67%"
+  },
+  {
+    "id": "ZBH/2015/page_57.pdf-2",
+    "predicted_program": "add(subtract(multiply(46.4, -1), 14.5), subtract(multiply(49.4, -1), 15.5))",
+    "predicted_answer": "31.9"
+  },
+  {
+    "id": "ADBE/2008/page_89.pdf-4",
+    "predicted_program": "add(139549, 0) # initialize",
+    "predicted_answer": "No"
+  },
+  {
+    "id": "MRO/2003/page_45.pdf-2",
+    "predicted_program": "add(365, multiply(346, divide(345, 1)))",
+    "predicted_answer": "365.0"
+  },
+  {
+    "id": "ABMD/2012/page_41.pdf-2",
+    "predicted_program": "add(162.45,",
+    "predicted_answer": "162.45"
+  },
+  {
+    "id": "BLL/2012/page_31.pdf-2",
+    "predicted_program": "add(",
+    "predicted_answer": "15.44%"
+  },
+  {
+    "id": "AON/2007/page_188.pdf-4",
+    "predicted_program": "add(24, 4) # additions for tax positions of prior years and the current year",
+    "predicted_answer": "23"
+  },
+  {
+    "id": "MRO/2004/page_46.pdf-3",
+    "predicted_program": "add(",
+    "predicted_answer": "741117.92"
+  },
+  {
+    "id": "L/2009/page_84.pdf-3",
+    "predicted_program": "add(multiply(subtract(divide(exp(219.01, 2004), 100), 1), 1),",
+    "predicted_answer": "0.1439"
+  },
+  {
+    "id": "IP/2006/page_38.pdf-1",
+    "predicted_program": "add(",
+    "predicted_answer": "34.42%"
+  },
+  {
+    "id": "AWK/2012/page_117.pdf-2",
+    "predicted_program": "add(74360, 46961) # initial balance",
+    "predicted_answer": "18193"
+  },
+  {
+    "id": "V/2014/page_126.pdf-2",
+    "predicted_program": "add(",
+    "predicted_answer": ""
+  },
+  {
+    "id": "UA/2007/page_70.pdf-1",
+    "predicted_program": "add(53584,",
+    "predicted_answer": "0.9999"
+  },
+  {
+    "id": "SLG/2011/page_91.pdf-1",
+    "predicted_program": "add(",
+    "predicted_answer": "22825000"
+  },
+  {
+    "id": "LMT/2016/page_49.pdf-4",
+    "predicted_program": "add(multiply(subtract(1344, 264), 0.01),",
+    "predicted_answer": ""
+  },
+  {
+    "id": "JPM/2008/page_87.pdf-2",
+    "predicted_program": "add(multiply(1000000000, 0.114), 5000000000)",
+    "predicted_answer": "5700000000.0"
+  },
+  {
+    "id": "HWM/2018/page_96.pdf-2",
+    "predicted_program": "add(",
+    "predicted_answer": "12.41"
+  },
+  {
+    "id": "PKG/2013/page_88.pdf-2",
+    "predicted_program": "add(multiply(151945, 24.61), 2140954)",
+    "predicted_answer": "1832199.59"
+  },
+  {
+    "id": "AES/2001/page_33.pdf-1",
+    "predicted_program": "add(subtract(multiply(60.15, 1), multiply(41.30, 1)), subtract(multiply(72.81, 1), multiply(45.00, 1)))",
+    "predicted_answer": "26.21"
+  },
+  {
+    "id": "GS/2018/page_78.pdf-4",
+    "predicted_program": "add(multiply(subtract(1165, 1087), 20), multiply(subtract(330, 326), 3)) / multiply(add(1165, 330), 100)",
+    "predicted_answer": "0.3333333333333333"
+  },
+  {
+    "id": "STT/2006/page_95.pdf-3",
+    "predicted_program": "add(",
+    "predicted_answer": "0.00%"
+  },
+  {
+    "id": "ECL/2016/page_52.pdf-2",
+    "predicted_program": "add(multiply(divide(subtract(add(6652, 431), 510), 2), 967), multiply(divide(subtract(add(6652, 431), 510), 2), 1567))",
+    "predicted_answer": "1500.67"
+  },
+  {
+    "id": "HOLX/2009/page_151.pdf-1",
+    "predicted_program": "add(multiply(1461, 31.23), add(subtract(multiply(1669, 14.46), multiply(210, 23.87)), subtract(multiply(150, 23.44))))",
+    "predicted_answer": "4446.13"
+  },
+  {
+    "id": "RSG/2018/page_94.pdf-2",
+    "predicted_program": "add(108.1, 0) # $108.1 million of restricted cash and marketable securities",
+    "predicted_answer": "72.71"
+  },
+  {
+    "id": "MMM/2007/page_23.pdf-1",
+    "predicted_program": "add(",
+    "predicted_answer": "78"
+  },
+  {
+    "id": "LMT/2014/page_91.pdf-2",
+    "predicted_program": "Please provide your solution in the format specified above.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "FBHS/2017/page_22.pdf-1",
+    "predicted_program": "add(multiply(divide(subtract(add(2467.1, 1720.8), 502.9), 592.5), 0.47), 0.33)",
+    "predicted_answer": "2.53"
+  },
+  {
+    "id": "AAPL/2003/page_48.pdf-2",
+    "predicted_program": "add(5.5, 0.5) # 6.0",
+    "predicted_answer": "7.2"
+  },
+  {
+    "id": "AMT/2007/page_29.pdf-4",
+    "predicted_program": "add(",
+    "predicted_answer": "10580"
+  },
+  {
+    "id": "IPG/2006/page_77.pdf-4",
+    "predicted_program": "add(2251.2, 258.6) # 2500.8",
+    "predicted_answer": "274"
+  },
+  {
+    "id": "CDNS/2018/page_66.pdf-1",
+    "predicted_program": "add(426932, 345777)",
+    "predicted_answer": "0.0113"
+  },
+  {
+    "id": "AAL/2016/page_8.pdf-3",
+    "predicted_program": "add(122300, 0) # initialize total personnel",
+    "predicted_answer": "0.625"
+  },
+  {
+    "id": "CDW/2017/page_38.pdf-1",
+    "predicted_program": "add(multiply(divide(subtract(2449.9, 15191.5), 100), 100), 100)",
+    "predicted_answer": "1.61"
+  },
+  {
+    "id": "AMT/2006/page_113.pdf-4",
+    "predicted_program": "add(3689, 692) # 4381",
+    "predicted_answer": "1080000"
+  },
+  {
+    "id": "C/2008/page_44.pdf-2",
+    "predicted_program": "add(438, 291) # non-interest revenue 2008",
+    "predicted_answer": "0.5319"
+  },
+  {
+    "id": "CME/2010/page_91.pdf-2",
+    "predicted_program": "add(146.1, 165.6) # Total Other Current Assets",
+    "predicted_answer": "No"
+  },
+  {
+    "id": "ADI/2019/page_29.pdf-2",
+    "predicted_program": "add(",
+    "predicted_answer": "627,911,999,999"
+  },
+  {
+    "id": "ABMD/2007/page_78.pdf-2",
+    "predicted_program": "add(",
+    "predicted_answer": "8.43"
+  },
+  {
+    "id": "AMT/2007/page_29.pdf-3",
+    "predicted_program": "Please generate the program and calculate the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "DVN/2012/page_77.pdf-2",
+    "predicted_program": "add(multiply(3189, 100),",
+    "predicted_answer": "58.13%"
+  },
+  {
+    "id": "ETR/2016/page_374.pdf-2",
+    "predicted_program": "add(696.3,",
+    "predicted_answer": "9.1"
+  },
+  {
+    "id": "IPG/2017/page_92.pdf-1",
+    "predicted_program": "add(268.4, 0) # 268.4",
+    "predicted_answer": "268.4"
+  },
+  {
+    "id": "DRE/2002/page_15.pdf-3",
+    "predicted_program": "add(",
+    "predicted_answer": "74.45"
+  },
+  {
+    "id": "GPN/2010/page_87.pdf-1",
+    "predicted_program": "add(18.1, subtract(14.6, 4.9))",
+    "predicted_answer": "8.6"
+  },
+  {
+    "id": "MSI/2012/page_87.pdf-4",
+    "predicted_program": "add(",
+    "predicted_answer": "-12.67%"
+  },
+  {
+    "id": "GS/2013/page_63.pdf-1",
+    "predicted_program": "add(",
+    "predicted_answer": "11.59"
+  },
+  {
+    "id": "ADI/2010/page_80.pdf-2",
+    "predicted_program": "add(multiply(6850, 1), subtract(divide(add(1840, 6850), 100), 6213))",
+    "predicted_answer": "87.0"
+  },
+  {
+    "id": "MMM/2013/page_75.pdf-2",
+    "predicted_program": "add(",
+    "predicted_answer": "-14.1"
+  },
+  {
+    "id": "UPS/2007/page_98.pdf-2",
+    "predicted_program": "add(",
+    "predicted_answer": "9.80"
+  },
+  {
+    "id": "GPN/2008/page_78.pdf-4",
+    "predicted_program": "What percentage of net assets acquired was considered goodwill? = (13536 / 16594) * 100",
+    "predicted_answer": "82.00%"
+  },
+  {
+    "id": "MRO/2006/page_93.pdf-4",
+    "predicted_program": "add(438, 189) # 527",
+    "predicted_answer": "711.46"
+  },
+  {
+    "id": "CMCSA/2008/page_36.pdf-2",
+    "predicted_program": "add(multiply(divide(subtract(add(1024, 212), 407), 522), 233), 3147)",
+    "predicted_answer": "1233.33333333333"
+  },
+  {
+    "id": "GS/2018/page_78.pdf-3",
+    "predicted_program": "add(multiply(1165, 1000000), multiply(983, 1000000))",
+    "predicted_answer": "2148"
+  },
+  {
+    "id": "ABC/2005/page_49.pdf-4",
+    "predicted_program": "add(12319, 3052) # 12319 + 3052 = 15371",
+    "predicted_answer": "1%"
+  },
+  {
+    "id": "TFX/2017/page_78.pdf-1",
+    "predicted_program": "What portion of the total number of securities approved by security holders is issued?",
+    "predicted_answer": "0.47"
+  },
+  {
+    "id": "UNP/2018/page_74.pdf-1",
+    "predicted_program": "add(subtract(divide(multiply(378, 0.05), 100), 419), 155)",
+    "predicted_answer": "12.35"
+  },
+  {
+    "id": "STT/2009/page_25.pdf-2",
+    "predicted_program": "add(multiply(subtract(divide(add(85, 31), 31), 1), 100), 24)",
+    "predicted_answer": "-6.67%"
+  },
+  {
+    "id": "CDW/2015/page_93.pdf-4",
+    "predicted_program": "add(156.6, 2.1) # 158.7",
+    "predicted_answer": "162.8"
+  },
+  {
+    "id": "IP/2006/page_31.pdf-1",
+    "predicted_program": "add(2006, 0) // get 2006",
+    "predicted_answer": "19.16"
+  },
+  {
+    "id": "SNA/2012/page_110.pdf-3",
+    "predicted_program": "add(707000, subtract(multiply(203000, 60), add(subtract(379000, 379000), add(subtract(22000, 22000), 14100000))))",
+    "predicted_answer": "14090000"
+  },
+  {
+    "id": "CDW/2015/page_93.pdf-1",
+    "predicted_program": "add(",
+    "predicted_answer": "14.33"
+  },
+  {
+    "id": "JPM/2010/page_120.pdf-1",
+    "predicted_program": "add(687125, 36.9) # Total Wholesale Credit Exposure in 2010",
+    "predicted_answer": "1.03%"
+  },
+  {
+    "id": "IP/2006/page_35.pdf-2",
+    "predicted_program": "Please provide your answer in the format specified above.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "LMT/2016/page_49.pdf-2",
+    "predicted_program": "add(multiply(subtract(1282, 264), 0.01),",
+    "predicted_answer": ""
+  },
+  {
+    "id": "PKG/2005/page_74.pdf-2",
+    "predicted_program": "add(multiply(17, 1000), multiply(19, 1000))",
+    "predicted_answer": "3600000"
+  },
+  {
+    "id": "ETR/2017/page_143.pdf-1",
+    "predicted_program": "add(",
+    "predicted_answer": "3983471"
+  },
+  {
+    "id": "ETR/2016/page_23.pdf-1",
+    "predicted_program": "add(",
+    "predicted_answer": "5829"
+  },
+  {
+    "id": "STT/2006/page_95.pdf-4",
+    "predicted_program": "add(",
+    "predicted_answer": "-224.00000000000002"
+  },
+  {
+    "id": "MSI/2007/page_70.pdf-1",
+    "predicted_program": "add(",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AMAT/2018/page_33.pdf-1",
+    "predicted_program": "add(multiply(subtract(divide(343.16, 100), 1), 1),",
+    "predicted_answer": "0.5833333333333334"
+  },
+  {
+    "id": "GS/2012/page_189.pdf-3",
+    "predicted_program": "add(subtract(multiply(109669, 0.189), multiply(112824, 0.171)), 0)",
+    "predicted_answer": "-33055"
+  },
+  {
+    "id": "IP/2006/page_75.pdf-1",
+    "predicted_program": "add(",
+    "predicted_answer": "97.5"
+  },
+  {
+    "id": "RCL/2016/page_6.pdf-1",
+    "predicted_program": "add(",
+    "predicted_answer": "1698.3333333333335"
+  },
+  {
+    "id": "AAL/2016/page_8.pdf-2",
+    "predicted_program": "add(multiply(101500, 100), subtract(multiply(26900, 100), multiply(24700, 100)))",
+    "predicted_answer": "12300"
+  },
+  {
+    "id": "ZBH/2009/page_58.pdf-4",
+    "predicted_program": "add(1127.6, 0) # long-term debt",
+    "predicted_answer": "1127.6"
+  },
+  {
+    "id": "PPG/2006/page_42.pdf-1",
+    "predicted_program": "add(",
+    "predicted_answer": "119.54"
+  },
+  {
+    "id": "PKG/2013/page_88.pdf-1",
+    "predicted_program": "add(multiply(divide(2140954, 151945), 24.61), 1)",
+    "predicted_answer": "14.15"
+  },
+  {
+    "id": "AMT/2003/page_102.pdf-3",
+    "predicted_program": "add(808043, 1875760) # 2706603",
+    "predicted_answer": "7.333333333333332"
+  },
+  {
+    "id": "ETR/2015/page_17.pdf-2",
+    "predicted_program": "add(5829, 0) # 5829",
+    "predicted_answer": "84.00"
+  },
+  {
+    "id": "ILMN/2008/page_86.pdf-3",
+    "predicted_program": "add(23778, 21376) - 2402",
+    "predicted_answer": "22352"
+  },
+  {
+    "id": "INTC/2015/page_41.pdf-2",
+    "predicted_program": "add(47.9, 8.1) # total owned + leased facilities",
+    "predicted_answer": "45.9"
+  },
+  {
+    "id": "AMT/2014/page_160.pdf-3",
+    "predicted_program": "add(655000000, subtract(multiply(495200000, add(1, divide(subtract(2013, 2012), 2012))), 419000000))",
+    "predicted_answer": "101.45%"
+  },
+  {
+    "id": "JPM/2014/page_70.pdf-2",
+    "predicted_program": "add(",
+    "predicted_answer": ""
+  },
+  {
+    "id": "PPG/2012/page_29.pdf-2",
+    "predicted_program": "add(2878, 2568) # 5446",
+    "predicted_answer": "524"
+  },
+  {
+    "id": "AAPL/2004/page_68.pdf-1",
+    "predicted_program": "add(7.2, 0.5) # 7.7",
+    "predicted_answer": "3800000"
+  },
+  {
+    "id": "STT/2009/page_127.pdf-3",
+    "predicted_program": "add(",
+    "predicted_answer": "-1238"
+  },
+  {
+    "id": "DISCA/2011/page_49.pdf-3",
+    "predicted_program": "add(",
+    "predicted_answer": "34.41"
+  },
+  {
+    "id": "ETR/2016/page_150.pdf-1",
+    "predicted_program": "add(",
+    "predicted_answer": "687000"
+  },
+  {
+    "id": "WRK/2018/page_107.pdf-4",
+    "predicted_program": "add(add(subtract(multiply(148.9, 100), multiply(108.7, 100)), multiply(3.4, 100)), multiply(3.1, 100))",
+    "predicted_answer": "126.54"
+  },
+  {
+    "id": "GS/2018/page_69.pdf-4",
+    "predicted_program": "add(subtract(multiply(674, 1000000), multiply(657, 1000000)), multiply(182, 1000000))",
+    "predicted_answer": "915"
+  },
+  {
+    "id": "AMT/2007/page_29.pdf-2",
+    "predicted_program": "add(",
+    "predicted_answer": "57100.0"
+  },
+  {
+    "id": "SLG/2001/page_48.pdf-2",
+    "predicted_program": "add(811, 532) # 1343",
+    "predicted_answer": "-2092"
+  },
+  {
+    "id": "AAL/2010/page_72.pdf-3",
+    "predicted_program": "add(",
+    "predicted_answer": "5997"
+  },
+  {
+    "id": "MRO/2017/page_96.pdf-1",
+    "predicted_program": "add(4.70, 0)  # 4.70%",
+    "predicted_answer": "4.70%"
+  },
+  {
+    "id": "IPG/2008/page_72.pdf-1",
+    "predicted_program": "add(148.8, 0)  # initialize",
+    "predicted_answer": "0.0884"
+  },
+  {
+    "id": "ETR/2015/page_17.pdf-4",
+    "predicted_program": "Please generate the program and calculate the ratio of the regulatory liability to the tax liability.",
+    "predicted_answer": "0.3057"
+  },
+  {
+    "id": "STT/2007/page_111.pdf-2",
+    "predicted_program": "add(multiply(subtract(divide(add(558368, 35339), 100), 0.18), 0.82), multiply(subtract(divide(add(506032, 30251), 100), 0.18), 0.82))",
+    "predicted_answer": "57192.91"
+  },
+  {
+    "id": "UNP/2007/page_25.pdf-2",
+    "predicted_program": "add(subtract(multiply(3277, 0.09), 2426), subtract(divide(364, 100), 516))",
+    "predicted_answer": "487.00000000000003"
+  },
+  {
+    "id": "BLL/2012/page_31.pdf-1",
+    "predicted_program": "add(",
+    "predicted_answer": "0.0346"
+  },
+  {
+    "id": "C/2015/page_96.pdf-1",
+    "predicted_program": "add(",
+    "predicted_answer": "0.0423"
+  },
+  {
+    "id": "AMT/2008/page_107.pdf-1",
+    "predicted_program": "add(",
+    "predicted_answer": "23.4"
+  },
+  {
+    "id": "PPG/2008/page_52.pdf-1",
+    "predicted_program": "add(110, 12) # 122",
+    "predicted_answer": "68"
+  },
+  {
+    "id": "BLK/2015/page_124.pdf-1",
+    "predicted_program": "add(1203,",
+    "predicted_answer": "12.04"
+  },
+  {
+    "id": "FIS/2006/page_31.pdf-1",
+    "predicted_program": "add(multiply(divide(add(subtract(121000, 0), 1), 10000), 1),",
+    "predicted_answer": "0.15555555555555556"
+  },
+  {
+    "id": "ZBH/2008/page_57.pdf-4",
+    "predicted_program": "add(1020.1,",
+    "predicted_answer": "74.8"
+  },
+  {
+    "id": "GS/2017/page_179.pdf-3",
+    "predicted_program": "add(subtract(add(multiply(29.0, 231.87), multiply(8.1 million,?)), multiply(4.6 million,?)), 36.6)",
+    "predicted_answer": ""
+  },
+  {
+    "id": "JPM/2009/page_175.pdf-5",
+    "predicted_program": "add(",
+    "predicted_answer": "275687"
+  },
+  {
+    "id": "RCL/2012/page_75.pdf-2",
+    "predicted_program": "add(0,",
+    "predicted_answer": ""
+  },
+  {
+    "id": "KHC/2018/page_132.pdf-3",
+    "predicted_program": "add(",
+    "predicted_answer": "6"
+  },
+  {
+    "id": "IP/2006/page_35.pdf-1",
+    "predicted_program": "add(multiply(100, 116), divide(subtract(add(988, 21), 257), 973))",
+    "predicted_answer": "12.07"
+  },
+  {
+    "id": "AMT/2014/page_160.pdf-1",
+    "predicted_program": "add(6903188, 655000000) # Total Rent Expense",
+    "predicted_answer": "7.43%"
+  },
+  {
+    "id": "C/2009/page_243.pdf-2",
+    "predicted_program": "add(multiply(subtract(divide(add(2.5, 1.3), 1.6), 0.3), 1.3), 0.8)",
+    "predicted_answer": "1.4"
+  },
+  {
+    "id": "MKTX/2004/page_99.pdf-4",
+    "predicted_program": "add(177973, 2014) # 177973 + 2014 = 197987",
+    "predicted_answer": "-109999341.49"
+  },
+  {
+    "id": "BLK/2012/page_33.pdf-1",
+    "predicted_program": "add(593356, 85168) # 593356 + 85168 = 778524",
+    "predicted_answer": "Yes"
+  },
+  {
+    "id": "AMT/2014/page_160.pdf-2",
+    "predicted_program": "add(multiply(6903188, divide(subtract(2024, 2019), 5)), 4214600)",
+    "predicted_answer": "4214600"
+  },
+  {
+    "id": "AWK/2017/page_148.pdf-1",
+    "predicted_program": "add(subtract(multiply(850, 0.024), 850), multiply(779, 0.0124))",
+    "predicted_answer": "-27.41%"
+  },
+  {
+    "id": "GRMN/2008/page_73.pdf-1",
+    "predicted_program": "add(95519, 0) # total contractual obligations",
+    "predicted_answer": "0.4616"
+  },
+  {
+    "id": "GS/2013/page_72.pdf-2",
+    "predicted_program": "add(71267, 3705) # 74572",
+    "predicted_answer": "No"
+  },
+  {
+    "id": "ZBH/2008/page_57.pdf-1",
+    "predicted_program": "Please provide your solution in the format specified above.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "LMT/2014/page_50.pdf-1",
+    "predicted_program": "add(subtract(multiply(18900, 0.01), 20500), 18100)",
+    "predicted_answer": "64.0"
+  },
+  {
+    "id": "PNC/2012/page_247.pdf-1",
+    "predicted_program": "add(43, 47) # initial values",
+    "predicted_answer": "0.02"
+  },
+  {
+    "id": "GS/2014/page_165.pdf-2",
+    "predicted_program": "add(2.84, 0) # initial issue of junior subordinated debt",
+    "predicted_answer": "0.02"
+  },
+  {
+    "id": "AMT/2005/page_102.pdf-3",
+    "predicted_program": "add(",
+    "predicted_answer": "0.04333333333333333"
+  },
+  {
+    "id": "AON/2015/page_96.pdf-2",
+    "predicted_program": "add(104, 61) ### 165",
+    "predicted_answer": "152"
+  },
+  {
+    "id": "ADI/2010/page_60.pdf-1",
+    "predicted_program": "add(1343, 0) # initial value",
+    "predicted_answer": "0.0007444444444444446"
+  },
+  {
+    "id": "C/2008/page_44.pdf-1",
+    "predicted_program": "add(",
+    "predicted_answer": "34.5%"
+  },
+  {
+    "id": "ADBE/1999/page_64.pdf-1",
+    "predicted_program": "add(7720000, 3000000) + add(1000000, 4000000)",
+    "predicted_answer": "12,700,000"
+  },
+  {
+    "id": "SLG/2011/page_91.pdf-4",
+    "predicted_program": "Please provide your response in the format specified above.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "GS/2013/page_126.pdf-1",
+    "predicted_program": "add(",
+    "predicted_answer": "2013.44"
+  },
+  {
+    "id": "ETR/2004/page_281.pdf-1",
+    "predicted_program": "add(subtract(multiply(61592, 100), multiply(42.5, 100)), 6.8)",
+    "predicted_answer": "62141.2"
+  },
+  {
+    "id": "AES/2001/page_85.pdf-1",
+    "predicted_program": "add(850000000, 850000000) # initial revolving credit agreement",
+    "predicted_answer": "0.0121"
+  },
+  {
+    "id": "ABC/2005/page_49.pdf-1",
+    "predicted_program": "add(10580, 12143) # expense recorded during the period",
+    "predicted_answer": "22.723"
+  },
+  {
+    "id": "UNP/2018/page_74.pdf-2",
+    "predicted_program": "add(multiply(subtract(2019, 2018), 100), divide(add(2019, 2020), 2))",
+    "predicted_answer": "5.75"
+  },
+  {
+    "id": "MSI/2014/page_76.pdf-1",
+    "predicted_program": "subtract(divide(subtract(exp(22.1%, 1), exp(24.0%, 1)), 1), 1.6%)",
+    "predicted_answer": "-0.03333333333333333"
+  },
+  {
+    "id": "ETFC/2012/page_24.pdf-2",
+    "predicted_program": "Please write your program and calculate the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "UA/2011/page_69.pdf-1",
+    "predicted_program": "add(subtract(exp(1, 1), exp(1, 1)), subtract(add(multiply(1.5, 0.25), multiply(1.5, 0.35)), add(multiply(1.25, 0.25), multiply(1.75, 0.35))))",
+    "predicted_answer": "0.0347"
+  },
+  {
+    "id": "RL/2008/page_23.pdf-1",
+    "predicted_program": "add(multiply(divide(158, 158), 22), 0)",
+    "predicted_answer": "0.13898351449275395"
+  },
+  {
+    "id": "PNC/2012/page_100.pdf-1",
+    "predicted_program": "add(subtract($74, $110), 0)",
+    "predicted_answer": "-36"
+  },
+  {
+    "id": "HWM/2015/page_173.pdf-1",
+    "predicted_program": "add(35, 2) # 37",
+    "predicted_answer": "43"
+  },
+  {
+    "id": "ECL/2017/page_94.pdf-1",
+    "predicted_program": "add(",
+    "predicted_answer": ""
+  },
+  {
+    "id": "NKE/2009/page_43.pdf-1",
+    "predicted_program": "add(342.9, 78.5) = 421.4",
+    "predicted_answer": "421.4"
+  },
+  {
+    "id": "CME/2017/page_40.pdf-1",
+    "predicted_program": "add(100,",
+    "predicted_answer": ""
+  },
+  {
+    "id": "MMM/2015/page_93.pdf-2",
+    "predicted_program": "add(",
+    "predicted_answer": ""
+  },
+  {
+    "id": "GS/2013/page_126.pdf-2",
+    "predicted_program": "Please provide your response in the format specified above.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AON/2007/page_188.pdf-2",
+    "predicted_program": "add(70, 0) # initialize with the ending amount of unrecognized tax benefits",
+    "predicted_answer": "81.43%"
+  },
+  {
+    "id": "GS/2017/page_132.pdf-3",
+    "predicted_program": "add(",
+    "predicted_answer": "17.5"
+  },
+  {
+    "id": "UNP/2010/page_21.pdf-1",
+    "predicted_program": "add(multiply(divide(3063816, 17556522), 100), 0)",
+    "predicted_answer": "17.44%"
+  },
+  {
+    "id": "ADBE/2008/page_74.pdf-2",
+    "predicted_program": "add(multiply(4, 1), localize)",
+    "predicted_answer": "5"
+  },
+  {
+    "id": "MRK/2013/page_125.pdf-4",
+    "predicted_program": "add(subtract(multiply(divide(add(177, 320), 1000), 665), 603), 69)",
+    "predicted_answer": "8.33%"
+  },
+  {
+    "id": "SYY/2006/page_71.pdf-2",
+    "predicted_program": "add(100690000, subtract(multiply(subtract(add(1669999000, 60000000), 92710000), 86842000), 100690000))",
+    "predicted_answer": "0.0434"
+  },
+  {
+    "id": "JPM/2009/page_175.pdf-1",
+    "predicted_program": "add(multiply(subtract(divide(add(trading_assets_2009_debt_and_equity_instruments, trading_assets_2009_derivative_receivables), trading_liabilities_2009_debt_and_equity_instruments)), 1000000)",
+    "predicted_answer": ""
+  },
+  {
+    "id": "MMM/2007/page_84.pdf-1",
+    "predicted_program": "add(subtract(divide(multiply(332, 380), multiply(121, 181)), 15), 15)",
+    "predicted_answer": "0.9173916666666666"
+  },
+  {
+    "id": "MAS/2017/page_27.pdf-4",
+    "predicted_program": "add(masco[2015], divide(s&p 500 index[2015], masco[2015]))",
+    "predicted_answer": "1.3333333333333333"
+  },
+  {
+    "id": "IPG/2006/page_77.pdf-2",
+    "predicted_program": "add(2251.2,",
+    "predicted_answer": ""
+  },
+  {
+    "id": "JPM/2008/page_87.pdf-1",
+    "predicted_program": "add(1000000000, 0) # initialize",
+    "predicted_answer": "0.02"
+  },
+  {
+    "id": "AMT/2008/page_107.pdf-4",
+    "predicted_program": "add(",
+    "predicted_answer": "7327"
+  },
+  {
+    "id": "RSG/2009/page_140.pdf-1",
+    "predicted_program": "add(",
+    "predicted_answer": "32.53%"
+  },
+  {
+    "id": "SLB/2012/page_56.pdf-1",
+    "predicted_program": "add(1434, -106) 1328",
+    "predicted_answer": "1328"
+  },
+  {
+    "id": "TMUS/2017/page_29.pdf-2",
+    "predicted_program": "add(multiply(17, 1400000), subtract(add(multiply(61, 1300000), add(multiply(6, 500000))), add(multiply(15, 500000))))",
+    "predicted_answer": "1430000"
+  },
+  {
+    "id": "UPS/2016/page_114.pdf-2",
+    "predicted_program": "add(subtract(multiply(207, 1), 190), 0)",
+    "predicted_answer": "17"
+  },
+  {
+    "id": "MRO/2017/page_96.pdf-3",
+    "predicted_program": "add(8.00, 0)  # 8.00",
+    "predicted_answer": "4.06%"
+  },
+  {
+    "id": "GS/2013/page_220.pdf-1",
+    "predicted_program": "add(multiply(100, exp(1, 0.02)),",
+    "predicted_answer": "248.36"
+  },
+  {
+    "id": "LKQ/2016/page_87.pdf-1",
+    "predicted_program": "add(211500000, subtract(multiply(168400000, divide(subtract(add(200450000, 168926000), 136462000), 2014)), 148500000))",
+    "predicted_answer": "104250000.0"
+  },
+  {
+    "id": "SNA/2013/page_84.pdf-1",
+    "predicted_program": "add(subtract(multiply(546.5, 100), multiply(14.9, 100)), 497.9)",
+    "predicted_answer": "531.6"
+  },
+  {
+    "id": "DVN/2015/page_79.pdf-3",
+    "predicted_program": "add(multiply(divide(30.3, 26.2), 100), -100)",
+    "predicted_answer": "15.38%"
+  },
+  {
+    "id": "FIS/2017/page_64.pdf-4",
+    "predicted_program": "add(multiply(subtract(divide(130, 129), 1), 100),",
+    "predicted_answer": "25.00%"
+  },
+  {
+    "id": "LMT/2014/page_77.pdf-3",
+    "predicted_program": "add(1300000000, 1200000000) /",
+    "predicted_answer": "0.12961538461538462"
+  },
+  {
+    "id": "ETFC/2012/page_43.pdf-1",
+    "predicted_program": "subtract(multiply(16.9, 1000000), multiply(14.9, 1000000))",
+    "predicted_answer": "2000000"
+  },
+  {
+    "id": "HWM/2017/page_42.pdf-2",
+    "predicted_program": "add(",
+    "predicted_answer": "0.0613"
+  },
+  {
+    "id": "GRMN/2006/page_68.pdf-2",
+    "predicted_program": "add(268766, 6271) # 268766 + 6271 = 274037",
+    "predicted_answer": "92.19%"
+  },
+  {
+    "id": "JPM/2003/page_106.pdf-1",
+    "predicted_program": "subtract(divide(subtract(multiply(23.5, 1), 17.5), 23.5), divide(subtract(multiply(18.0, 1), 11.7), 18.0))",
+    "predicted_answer": "0.2615384615384623"
+  },
+  {
+    "id": "PNC/2012/page_247.pdf-2",
+    "predicted_program": "add(multiply(add(47, 4), -8), 47)",
+    "predicted_answer": "43"
+  },
+  {
+    "id": "SLG/2011/page_91.pdf-3",
+    "predicted_program": "add(",
+    "predicted_answer": "2912456"
+  },
+  {
+    "id": "PNC/2012/page_65.pdf-5",
+    "predicted_program": "add(",
+    "predicted_answer": ""
+  },
+  {
+    "id": "MS/2013/page_132.pdf-1",
+    "predicted_program": "add(",
+    "predicted_answer": ""
+  },
+  {
+    "id": "GPN/2010/page_89.pdf-2",
+    "predicted_program": "add(",
+    "predicted_answer": "1131.5"
+  },
+  {
+    "id": "TFX/2015/page_89.pdf-1",
+    "predicted_program": "add(",
+    "predicted_answer": "7828.71"
+  },
+  {
+    "id": "ETR/2011/page_17.pdf-3",
+    "predicted_program": "add(5051,",
+    "predicted_answer": "147"
+  },
+  {
+    "id": "CDW/2015/page_93.pdf-3",
+    "predicted_program": "add(170.3, 1.5)  // 171.8",
+    "predicted_answer": "171.8"
+  },
+  {
+    "id": "FIS/2016/page_31.pdf-1",
+    "predicted_program": "add(",
+    "predicted_answer": "34.42"
+  },
+  {
+    "id": "IP/2009/page_84.pdf-1",
+    "predicted_program": "add(subtract(multiply(add(190000000, 0.3*190000000), 156000000), 26000000),",
+    "predicted_answer": "-1235000000"
+  },
+  {
+    "id": "CDW/2017/page_38.pdf-2",
+    "predicted_program": "add(2327.2, 13981.9)",
+    "predicted_answer": "23.13%"
+  },
+  {
+    "id": "SYY/2005/page_70.pdf-2",
+    "predicted_program": "add(46957000, 627000) # 2010 pension benefits",
+    "predicted_answer": "39.51%"
+  },
+  {
+    "id": "CB/2008/page_229.pdf-4",
+    "predicted_program": "add(7001, 5337) / add(684, 798)",
+    "predicted_answer": "0.83333333333333"
+  },
+  {
+    "id": "GS/2013/page_72.pdf-1",
+    "predicted_program": "add(71267, subtract(add(-3705, -671), add(908, -3468)))",
+    "predicted_answer": "9.78%"
+  },
+  {
+    "id": "GIS/2019/page_68.pdf-1",
+    "predicted_program": "add(multiply(subtract(divide(17057.4, 16772.9), 1), 1), 0)",
+    "predicted_answer": "0.0113"
+  },
+  {
+    "id": "CME/2017/page_89.pdf-3",
+    "predicted_program": "add(",
+    "predicted_answer": "2600000000"
+  },
+  {
+    "id": "AWK/2013/page_122.pdf-2",
+    "predicted_program": "add(177947, 7439)",
+    "predicted_answer": "11.25%"
+  },
+  {
+    "id": "V/2008/page_180.pdf-2",
+    "predicted_program": "add(4944, 3) # total - thereafter",
+    "predicted_answer": "0.23529411764705882"
+  },
+  {
+    "id": "AAL/2010/page_72.pdf-1",
+    "predicted_program": "Please provide your answer in the format specified above.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "ETR/2004/page_212.pdf-1",
+    "predicted_program": "Please generate the code and provide the final answer.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "MRO/2004/page_46.pdf-4",
+    "predicted_program": "add(add(multiply(6015, 40.51), multiply(5145, 38.94)), multiply(34526, 37.07)) / add(6015, 5145, 34526)",
+    "predicted_answer": "37.73"
+  },
+  {
+    "id": "AES/2001/page_33.pdf-4",
+    "predicted_program": "add(multiply(divide(subtract(add(high(2000, first quarter), low(2000, first quarter)), 60.15), 2.47), 3.43), 6.78)",
+    "predicted_answer": "40.27"
+  },
+  {
+    "id": "LMT/2014/page_50.pdf-2",
+    "predicted_program": "add(subtract(add(multiply(20500, -16), 18900), multiply(20500, 6)), multiply(20500, -1))",
+    "predicted_answer": "-3200"
+  },
+  {
+    "id": "AMAT/2013/page_37.pdf-1",
+    "predicted_program": "add(100000,",
+    "predicted_answer": ""
+  },
+  {
+    "id": "C/2009/page_63.pdf-3",
+    "predicted_program": "add(multiply(divide(add(subtract($83659, $47162), $59656), 100), 100), 100)",
+    "predicted_answer": "43.99%"
+  },
+  {
+    "id": "ADBE/2008/page_74.pdf-1",
+    "predicted_program": "add(1000000,",
+    "predicted_answer": ""
+  },
+  {
+    "id": "HIG/2011/page_53.pdf-3",
+    "predicted_program": "add(39, 290) # assume reinsurance account increase",
+    "predicted_answer": "273"
+  },
+  {
+    "id": "BLL/2010/page_37.pdf-3",
+    "predicted_program": "add(",
+    "predicted_answer": "45.41%"
+  },
+  {
+    "id": "JPM/2005/page_80.pdf-1",
+    "predicted_program": "add(172, 96)  # 172 + (200 - 100)",
+    "predicted_answer": "268"
+  },
+  {
+    "id": "CDNS/2015/page_30.pdf-3",
+    "predicted_program": "add(",
+    "predicted_answer": "14.51"
+  },
+  {
+    "id": "RSG/2013/page_123.pdf-1",
+    "predicted_program": "add(",
+    "predicted_answer": "3.51%"
+  },
+  {
+    "id": "ECL/2017/page_69.pdf-1",
+    "predicted_program": "add(",
+    "predicted_answer": ""
+  },
+  {
+    "id": "GS/2013/page_85.pdf-1",
+    "predicted_program": "add(multiply(divide(subtract(add(182650, 45826), 136824), 182650), 100))",
+    "predicted_answer": "25.07"
+  },
+  {
+    "id": "GS/2018/page_69.pdf-3",
+    "predicted_program": "add(",
+    "predicted_answer": "44.43"
+  },
+  {
+    "id": "JPM/2010/page_281.pdf-2",
+    "predicted_program": "add(450.1, 525.4)  # Total Assets Pledged",
+    "predicted_answer": "0.7343"
+  },
+  {
+    "id": "AMT/2006/page_113.pdf-1",
+    "predicted_program": "add(3689, 692) # 3689 + 692 = 4381",
+    "predicted_answer": "49"
+  },
+  {
+    "id": "ETR/2004/page_212.pdf-4",
+    "predicted_program": "subtract(973.7, 31.9) # 941.8",
+    "predicted_answer": "4.36"
+  },
+  {
+    "id": "ECL/2017/page_79.pdf-1",
+    "predicted_program": "add(473.6, 511.7) / add(798.3, 192.8)",
+    "predicted_answer": "0.7537"
+  },
+  {
+    "id": "CME/2010/page_69.pdf-1",
+    "predicted_program": "add(900.1, 2.9) # calculate the difference between debt reductions in 2008 and new debt issuances",
+    "predicted_answer": "3.19"
+  },
+  {
+    "id": "JPM/2015/page_137.pdf-1",
+    "predicted_program": "add(",
+    "predicted_answer": "43097"
+  },
+  {
+    "id": "AWK/2018/page_146.pdf-4",
+    "predicted_program": "add(0.6, 0.7) # 0.7",
+    "predicted_answer": "7,000,000"
+  },
+  {
+    "id": "GIS/2018/page_110.pdf-3",
+    "predicted_program": "add(multiply(subtract(559.3, 0.2), 100), 115.7)",
+    "predicted_answer": "20.6"
+  },
+  {
+    "id": "GPN/2013/page_87.pdf-1",
+    "predicted_program": "add(",
+    "predicted_answer": "16560000"
+  },
+  {
+    "id": "GPN/2013/page_92.pdf-2",
+    "predicted_program": "add(11057, 8985) # 2014 and 2015",
+    "predicted_answer": "-19.45%"
+  },
+  {
+    "id": "ETR/2017/page_143.pdf-2",
+    "predicted_program": "add(multiply(subtract(divide(exp(2019, 1), exp(2018, 1)), 1), 100), 0)",
+    "predicted_answer": "12.67%"
+  },
+  {
+    "id": "DISH/2011/page_122.pdf-3",
+    "predicted_program": "add(107061, 153258) # 260319",
+    "predicted_answer": "65.45"
+  },
+  {
+    "id": "HWM/2018/page_96.pdf-1",
+    "predicted_program": "add(",
+    "predicted_answer": "143,191,500.0"
+  },
+  {
+    "id": "CE/2009/page_65.pdf-2",
+    "predicted_program": "subtract(677, 372) # subtract euro maturities",
+    "predicted_answer": "3050000000"
+  },
+  {
+    "id": "FIS/2012/page_48.pdf-3",
+    "predicted_program": "add(multiply(subtract(divide(90.3, 90.0), 1), 100), -10)",
+    "predicted_answer": "1.03"
+  },
+  {
+    "id": "GS/2013/page_149.pdf-4",
+    "predicted_program": "add(27885, 22176) # net derivative liabilities under bilateral agreements",
+    "predicted_answer": "2500"
+  },
+  {
+    "id": "BLL/2006/page_67.pdf-2",
+    "predicted_program": "add(multiply(165.7, 100), multiply(73.8, 100))",
+    "predicted_answer": "81.71%"
+  },
+  {
+    "id": "FIS/2016/page_9.pdf-4",
+    "predicted_program": "add(multiply(divide(subtract(add(6596, 425), 4250), 2360), 3846), 3679)",
+    "predicted_answer": "57.7"
+  },
+  {
+    "id": "GS/2018/page_69.pdf-2",
+    "predicted_program": "add(multiply(3.77, 1000), 182)",
+    "predicted_answer": "2959"
+  },
+  {
+    "id": "DVN/2012/page_77.pdf-1",
+    "predicted_program": "add(multiply(750, 100), subtract(add(subtract(add(multiply(3189, 100), subtract(add(multiply(500, 100), subtract(add(multiply(2014, 100), subtract(add(multiply(500, 100), 6725))), 2017))), 2016))), 2015)))",
+    "predicted_answer": ""
+  },
+  {
+    "id": "ECL/2017/page_94.pdf-2",
+    "predicted_program": "add(subtract(multiply(35.0, 0.964), add(divide(9.1, 100), add(0.4, subtract(7.4, add(2.2, subtract(1.0, add(0.2, subtract(0.1, add(2.3)))))))))), multiply(35.0, 0.964))",
+    "predicted_answer": "24.4%"
+  },
+  {
+    "id": "SNA/2013/page_83.pdf-1",
+    "predicted_program": "add(",
+    "predicted_answer": "243.7"
+  },
+  {
+    "id": "FIS/2006/page_31.pdf-2",
+    "predicted_program": "add(",
+    "predicted_answer": "203"
+  },
+  {
+    "id": "AMT/2012/page_144.pdf-2",
+    "predicted_program": "add(",
+    "predicted_answer": ""
+  },
+  {
+    "id": "GPN/2013/page_92.pdf-3",
+    "predicted_program": "add(57096,",
+    "predicted_answer": "12345.67"
+  },
+  {
+    "id": "V/2014/page_126.pdf-1",
+    "predicted_program": "add(",
+    "predicted_answer": ""
+  },
+  {
+    "id": "SLG/2011/page_91.pdf-2",
+    "predicted_program": "add(",
+    "predicted_answer": "17365401"
+  },
+  {
+    "id": "ILMN/2008/page_86.pdf-4",
+    "predicted_program": "add(21376, 2402) - 23778",
+    "predicted_answer": "-2"
+  },
+  {
+    "id": "MAS/2012/page_26.pdf-1",
+    "predicted_program": "add(1,",
+    "predicted_answer": "0.4555555555555556"
+  },
+  {
+    "id": "UPS/2010/page_52.pdf-4",
+    "predicted_program": "add(",
+    "predicted_answer": "74.53%"
+  },
+  {
+    "id": "AMT/2012/page_118.pdf-1",
+    "predicted_program": "add(",
+    "predicted_answer": "488935"
+  },
+  {
+    "id": "AON/2007/page_188.pdf-1",
+    "predicted_program": "add(53, add(additions_based_on_tax_positions_related_to_the_current_year, add(additions_for_tax_positions_of_prior_years, subtract(reductions_for_tax_positions_of_prior_years, settlements))))",
+    "predicted_answer": "70"
+  },
+  {
+    "id": "CDW/2015/page_70.pdf-2",
+    "predicted_program": "add(subtract(multiply(61.1, 1), 61.1), subtract(multiply(16.6, 1), 16.6))",
+    "predicted_answer": "-45.5"
+  },
+  {
+    "id": "LMT/2014/page_77.pdf-2",
+    "predicted_program": "add(",
+    "predicted_answer": "322.4"
+  },
+  {
+    "id": "GPN/2008/page_78.pdf-1",
+    "predicted_program": "What is the average amortization expense related to customer-related intangible assets?",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AON/2007/page_171.pdf-2",
+    "predicted_program": "add(",
+    "predicted_answer": "156"
+  },
+  {
+    "id": "HOLX/2009/page_127.pdf-2",
+    "predicted_program": "add(6156900, 2094800) / 6156900",
+    "predicted_answer": "0.3396"
+  },
+  {
+    "id": "PNC/2015/page_93.pdf-2",
+    "predicted_program": "add(multiply(divide(add(subtract(7975, 369), 1121), 538), 734), 576) / add(multiply(divide(add(subtract(7975, 369), 1121), 538), 734), 576, 5758)",
+    "predicted_answer": "0.4444444444444444"
+  },
+  {
+    "id": "C/2008/page_65.pdf-1",
+    "predicted_program": "add(subtract(multiply(548.8, 100), multiply(516.4, 100)),",
+    "predicted_answer": "-13.33%"
+  },
+  {
+    "id": "AMT/2006/page_113.pdf-2",
+    "predicted_program": "add(3689, -692) # 3697",
+    "predicted_answer": "-823"
+  },
+  {
+    "id": "DVN/2018/page_35.pdf-2",
+    "predicted_program": "add(156, 15) # Total Expense 2018",
+    "predicted_answer": "933.33%"
+  },
+  {
+    "id": "AWK/2018/page_146.pdf-3",
+    "predicted_program": "add(45, 54) # $ 99",
+    "predicted_answer": "0.62"
+  },
+  {
+    "id": "HIG/2011/page_53.pdf-1",
+    "predicted_program": "add(367, -47)  # calculate total reserves minus ceded reserves",
+    "predicted_answer": "0.56"
+  },
+  {
+    "id": "NWS/2017/page_119.pdf-1",
+    "predicted_program": "add(1126, -234) # Total Assets Acquired minus Total Liabilities Assumed",
+    "predicted_answer": ""
+  },
+  {
+    "id": "MRO/2008/page_45.pdf-4",
+    "predicted_program": "add(2365, 2500) # 2008",
+    "predicted_answer": "783.33"
+  },
+  {
+    "id": "JPM/2014/page_122.pdf-1",
+    "predicted_program": "add(",
+    "predicted_answer": "14.45%"
+  },
+  {
+    "id": "MO/2016/page_19.pdf-2",
+    "predicted_program": "add(",
+    "predicted_answer": "0.45"
+  },
+  {
+    "id": "TFX/2015/page_89.pdf-2",
+    "predicted_program": "add(",
+    "predicted_answer": "7824"
+  },
+  {
+    "id": "AMT/2008/page_94.pdf-2",
+    "predicted_program": "add(4333146, subtract(multiply(1837, 101.125), 780))",
+    "predicted_answer": "4332366"
+  },
+  {
+    "id": "AMT/2006/page_104.pdf-3",
+    "predicted_program": "add(",
+    "predicted_answer": "-0.011764705882352941%"
+  },
+  {
+    "id": "RSG/2015/page_98.pdf-1",
+    "predicted_program": "add(38.9, 22.7) # 61.6",
+    "predicted_answer": "46.7"
+  },
+  {
+    "id": "MO/2014/page_62.pdf-2",
+    "predicted_program": "add(5070, (-12))  # 5058",
+    "predicted_answer": "256.4%"
+  },
+  {
+    "id": "NCLH/2018/page_64.pdf-2",
+    "predicted_program": "add(",
+    "predicted_answer": "1.96%"
+  },
+  {
+    "id": "STT/2006/page_95.pdf-1",
+    "predicted_program": "add(25.25, 17.90) # 43.15",
+    "predicted_answer": "41"
+  },
+  {
+    "id": "PNC/2012/page_174.pdf-3",
+    "predicted_program": "add(subtract(add(multiply(1589, 1000000), 366), 128.1), 288)",
+    "predicted_answer": "2827"
+  },
+  {
+    "id": "MAS/2017/page_27.pdf-3",
+    "predicted_program": "add(multiply(subtract(divide(add(227.08, 318.46), 227.08), 1), 0.01), 0)",
+    "predicted_answer": "11.44%"
+  },
+  {
+    "id": "HOLX/2009/page_127.pdf-1",
+    "predicted_program": "add(6156900,",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AOS/2010/page_18.pdf-1",
+    "predicted_program": "add(",
+    "predicted_answer": "44.9"
+  },
+  {
+    "id": "GPN/2013/page_87.pdf-2",
+    "predicted_program": "add(33350000,",
+    "predicted_answer": "16666666.67"
+  },
+  {
+    "id": "STT/2011/page_69.pdf-2",
+    "predicted_program": "add(5000, subtract(multiply(4000000, 0.05), multiply(290000000, 0)))",
+    "predicted_answer": "4900000.0"
+  },
+  {
+    "id": "HUM/2009/page_105.pdf-1",
+    "predicted_program": "add(multiply(subtract(divide(2009_weighted_average_fair_value_at_grant_date, 2008_weighted_average_fair_value_at_grant_date), 1), 100), 0)",
+    "predicted_answer": "-85.76%"
+  },
+  {
+    "id": "HIG/2004/page_140.pdf-3",
+    "predicted_program": "add(",
+    "predicted_answer": "-23"
+  },
+  {
+    "id": "GS/2018/page_69.pdf-1",
+    "predicted_program": "add(multiply(9450000, 1), multiply(subtract(32830000, 32920000), 1))",
+    "predicted_answer": "9.45"
+  },
+  {
+    "id": "EL/2008/page_59.pdf-1",
+    "predicted_program": "add(",
+    "predicted_answer": "7500000"
+  },
+  {
+    "id": "PNC/2012/page_100.pdf-2",
+    "predicted_program": "add(multiply(subtract(add(divide($74, 2), 1), 1), 1), 1)",
+    "predicted_answer": "85.0"
+  },
+  {
+    "id": "UAA/2016/page_42.pdf-3",
+    "predicted_program": "add(multiply(subtract(divide(add(inventories, 1000000), inventories), 1), 100), 0.01)",
+    "predicted_answer": "14.33%"
+  },
+  {
+    "id": "HII/2015/page_88.pdf-1",
+    "predicted_program": "add(multiply(3, 0), 0) # years 3",
+    "predicted_answer": "3"
+  },
+  {
+    "id": "MRO/2004/page_125.pdf-2",
+    "predicted_program": "add(subtract(multiply(711, -1), 556), 468)",
+    "predicted_answer": "-677"
+  },
+  {
+    "id": "GPN/2013/page_87.pdf-3",
+    "predicted_program": "add(",
+    "predicted_answer": "$ 14.4"
+  },
+  {
+    "id": "AWK/2013/page_122.pdf-1",
+    "predicted_program": "add(177947, 6241) # 183188",
+    "predicted_answer": "175691"
+  },
+  {
+    "id": "MRO/2017/page_96.pdf-2",
+    "predicted_program": "add(subtract(multiply(8.00, 100), 100), subtract(multiply(4.70, 100), 100))",
+    "predicted_answer": "3.30%"
+  },
+  {
+    "id": "AAL/2013/page_172.pdf-1",
+    "predicted_program": "add(5424,",
+    "predicted_answer": "3848.75"
+  },
+  {
+    "id": "HII/2015/page_121.pdf-2",
+    "predicted_program": "add(",
+    "predicted_answer": ""
+  },
+  {
+    "id": "DG/2010/page_136.pdf-2",
+    "predicted_program": "add(3, 7) # 10",
+    "predicted_answer": "0.5"
+  },
+  {
+    "id": "MRO/2007/page_136.pdf-1",
+    "predicted_program": "add(",
+    "predicted_answer": "92,000,000"
+  },
+  {
+    "id": "DXC/2018/page_56.pdf-3",
+    "predicted_program": "add(",
+    "predicted_answer": "73.0%"
+  },
+  {
+    "id": "GS/2015/page_188.pdf-4",
+    "predicted_program": "add(subtract(multiply(27.03, 100), 95000000), subtract(multiply(27.51, 100), 95000000))",
+    "predicted_answer": "25550.0"
+  },
+  {
+    "id": "AAL/2016/page_8.pdf-1",
+    "predicted_program": "add(122300, 0) # initialize total full-time employees",
+    "predicted_answer": "0.05555555555555556"
+  },
+  {
+    "id": "ETR/2013/page_21.pdf-4",
+    "predicted_program": "add(2045, subtract(multiply(194, -1), multiply(33, -1)))",
+    "predicted_answer": "247"
+  },
+  {
+    "id": "JPM/2018/page_90.pdf-6",
+    "predicted_program": "add(",
+    "predicted_answer": "34.000000000000006%"
+  },
+  {
+    "id": "UNP/2011/page_33.pdf-1",
+    "predicted_program": "add(multiply(subtract(divide(add(3292, 2780), 100), 4), 1),",
+    "predicted_answer": "17.6"
+  },
+  {
+    "id": "AMT/2012/page_118.pdf-4",
+    "predicted_program": "Please provide your answer in the format specified above.",
+    "predicted_answer": ""
+  },
+  {
+    "id": "JPM/2008/page_117.pdf-1",
+    "predicted_program": "add(multiply(38, 0.01), 32)",
+    "predicted_answer": "36.00"
+  },
+  {
+    "id": "C/2008/page_65.pdf-2",
+    "predicted_program": "add(",
+    "predicted_answer": "14.54%"
+  },
+  {
+    "id": "DG/2009/page_77.pdf-1",
+    "predicted_program": "add(20,",
+    "predicted_answer": "20.0"
+  },
+  {
+    "id": "DRE/2002/page_15.pdf-1",
+    "predicted_program": "add(multiply(subtract(divide(60692, 100), divide(45428, 100)), 1), multiply(subtract(divide(60692, 100), divide(5080, 100)), 1))",
+    "predicted_answer": "24.91%"
+  },
+  {
+    "id": "SNA/2007/page_69.pdf-1",
+    "predicted_program": "add(multiply(subtract(exp(1.7, -1), 1), 100), 0)",
+    "predicted_answer": "-67.00000000000001"
+  },
+  {
+    "id": "HOLX/2006/page_71.pdf-1",
+    "predicted_program": "add(",
+    "predicted_answer": "7211069.35"
+  },
+  {
+    "id": "ETR/2011/page_17.pdf-2",
+    "predicted_program": "add(",
+    "predicted_answer": "4827"
+  },
+  {
+    "id": "CDNS/2015/page_30.pdf-4",
+    "predicted_program": "add(",
+    "predicted_answer": "314.36"
+  },
+  {
+    "id": "GS/2017/page_132.pdf-1",
+    "predicted_program": "add(3802, 5190) # 3802 + 5190 = 8992",
+    "predicted_answer": "No"
+  },
+  {
+    "id": "MO/2014/page_39.pdf-1",
+    "predicted_program": "add(230000000, 247000000) # product liability defense costs for pm usa in 2013",
+    "predicted_answer": "1.0347"
+  },
+  {
+    "id": "UNP/2009/page_35.pdf-2",
+    "predicted_program": "add(",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AWK/2018/page_146.pdf-1",
+    "predicted_program": "add(12, 4) # 16",
+    "predicted_answer": "12500222"
+  },
+  {
+    "id": "HII/2015/page_121.pdf-1",
+    "predicted_program": "add(multiply(subtract(divide(add(1594, 1719), 2), 1717), 1927),",
+    "predicted_answer": "90"
+  },
+  {
+    "id": "GS/2018/page_78.pdf-2",
+    "predicted_program": "add(",
+    "predicted_answer": "1.31"
+  },
+  {
+    "id": "IP/2009/page_45.pdf-1",
+    "predicted_program": "add(",
+    "predicted_answer": ""
+  },
+  {
+    "id": "PNC/2012/page_247.pdf-4",
+    "predicted_program": "add(",
+    "predicted_answer": "43"
+  },
+  {
+    "id": "AMT/2016/page_49.pdf-2",
+    "predicted_program": "add(multiply(427195037, 108.11), 0)",
+    "predicted_answer": "4633114407.0"
+  },
+  {
+    "id": "RCL/2012/page_75.pdf-3",
+    "predicted_program": "add(",
+    "predicted_answer": "151"
+  },
+  {
+    "id": "GS/2017/page_132.pdf-4",
+    "predicted_program": "add(subtract(23280, 18035), multiply(15395, -1))",
+    "predicted_answer": "1216"
+  },
+  {
+    "id": "ZBH/2009/page_58.pdf-1",
+    "predicted_program": "add(",
+    "predicted_answer": ""
+  },
+  {
+    "id": "AMAT/2018/page_33.pdf-2",
+    "predicted_program": "add(",
+    "predicted_answer": "34.44"
+  },
+  {
+    "id": "BLK/2012/page_145.pdf-2",
+    "predicted_program": "add(5687, 6275) # subtract fair value from carrying value",
+    "predicted_answer": "79.44%"
+  },
+  {
+    "id": "SNA/2007/page_29.pdf-1",
+    "predicted_program": "add(multiply(subtract(divide(add(130.66, 18.31), 0.15), 22.76), 0.02), 67.39)",
+    "predicted_answer": "1.47"
+  },
+  {
+    "id": "MSI/2008/page_69.pdf-2",
+    "predicted_program": "add(subtract(multiply(12099, 100), multiply(18988, 100)), multiply(2199, -100))",
+    "predicted_answer": "-68.0%"
+  },
+  {
+    "id": "STT/2006/page_95.pdf-2",
+    "predicted_program": "add(multiply(197, 100), subtract(divide(subtract(add(multiply(-227, 100), add(multiply(-186, 100), add(multiply(-1, 100)))), 7), 100), 73))",
+    "predicted_answer": "24.00"
+  },
+  {
+    "id": "AMT/2007/page_29.pdf-1",
+    "predicted_program": "add(",
+    "predicted_answer": "163000"
+  },
+  {
+    "id": "BLL/2011/page_32.pdf-3",
+    "predicted_program": "add(8630.9, 0) # net sales in 2011",
+    "predicted_answer": "443.9"
+  },
+  {
+    "id": "MRO/2008/page_45.pdf-3",
+    "predicted_program": "add(2365, 2500) # total 2007",
+    "predicted_answer": "Yes"
+  },
+  {
+    "id": "MRK/2013/page_3.pdf-1",
+    "predicted_program": "add(44033, subtract(subtract(multiply(37437, add(4004, 2658)), multiply(2271, 1831)), multiply(1829, 1643)))",
+    "predicted_answer": "44033"
+  },
+  {
+    "id": "CE/2013/page_16.pdf-1",
+    "predicted_program": "add(92, 83) - add(78, 0) / divide(add(92, 83), 83) * 100",
+    "predicted_answer": "10.36"
+  },
+  {
+    "id": "ETR/2008/page_442.pdf-2",
+    "predicted_program": "add(8000, 8000) # 16000",
+    "predicted_answer": "12000"
+  },
+  {
+    "id": "CB/2008/page_229.pdf-2",
+    "predicted_program": "add(7001, 684)  # 2008",
+    "predicted_answer": "576.33"
+  },
+  {
+    "id": "AMT/2010/page_99.pdf-2",
+    "predicted_program": "add(5587388, 0)  # Total Long-Term Obligations",
+    "predicted_answer": "0.13333333333333333"
+  },
+  {
+    "id": "GS/2014/page_74.pdf-2",
+    "predicted_program": "add(45410, 179633)",
+    "predicted_answer": "24.8%"
+  },
+  {
+    "id": "AON/2018/page_87.pdf-4",
+    "predicted_program": "add(280, 18) # 298",
+    "predicted_answer": "-93"
+  },
+  {
+    "id": "GPN/2008/page_78.pdf-3",
+    "predicted_program": "add(19427, 0) # total assets acquired",
+    "predicted_answer": "0.0856"
+  },
+  {
+    "id": "GS/2012/page_142.pdf-4",
+    "predicted_program": "add(35066, subtract(27885, 24296))",
+    "predicted_answer": "1537"
+  },
+  {
+    "id": "GS/2013/page_149.pdf-3",
+    "predicted_program": "add(27885, 0)  # initialize variable a",
+    "predicted_answer": "27885"
+  }
+]

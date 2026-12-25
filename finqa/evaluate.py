@@ -71,6 +71,7 @@ def outcomes(
     gold: Sequence[Example],
     *,
     require_full: bool = True,
+    predicted_only: bool = False,
     legacy_character_spacing: bool = False,
 ) -> list[Outcome]:
     """Match predictions to gold examples by ID, then parse and execute each one."""
@@ -82,9 +83,13 @@ def outcomes(
     missing = references.keys() - indexed.keys()
     if extra:
         raise ValueError(f"{len(extra)} unknown prediction ID(s), including {min(extra)!r}")
-    if missing and require_full:
+    if missing and require_full and not predicted_only:
         raise ValueError(f"Missing predictions for {len(missing)} of {len(gold)} examples, including {min(missing)!r}")
 
+    if predicted_only:
+        gold = [example for example in gold if example.id in indexed]
+        if not gold:
+            raise ValueError("The prediction file is empty")
     results = []
     for example in gold:
         try:

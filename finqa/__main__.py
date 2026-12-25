@@ -31,7 +31,9 @@ def main(argv: list[str] | None = None) -> int:
         sub.add_argument("predictions", type=Path)
         sub.add_argument("--gold", type=Path, default=ROOT / "data" / "test.json")
         sub.add_argument("--output", type=Path, help="Save the result as JSON")
-        sub.add_argument("--allow-partial", action="store_true", help="Count missing predictions as incorrect")
+        coverage = sub.add_mutually_exclusive_group()
+        coverage.add_argument("--allow-partial", action="store_true", help="Count missing predictions as incorrect")
+        coverage.add_argument("--predicted-only", action="store_true", help="Score only the questions in the file")
         sub.add_argument("--legacy-character-spacing", action="store_true",
                          help="Decode legacy character-spaced programs")
 
@@ -61,6 +63,7 @@ def main(argv: list[str] | None = None) -> int:
         if args.command in ("evaluate", "analyze"):
             score = evaluate_files if args.command == "evaluate" else analyze_files
             scores = score(args.predictions, args.gold, require_full=not args.allow_partial,
+                           predicted_only=args.predicted_only,
                            legacy_character_spacing=args.legacy_character_spacing)
             if args.output:
                 if args.output.resolve() in (args.predictions.resolve(), args.gold.resolve()):

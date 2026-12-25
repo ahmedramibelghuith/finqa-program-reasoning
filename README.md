@@ -1,5 +1,7 @@
 # FinQA Program Reasoning
 
+[![Tests](https://github.com/ahmedramibelghuith/finqa-program-reasoning/actions/workflows/tests.yml/badge.svg)](https://github.com/ahmedramibelghuith/finqa-program-reasoning/actions/workflows/tests.yml)
+
 Author: **Ahmed Rami Belghuith**
 
 Answering a question about a financial report usually takes a calculation: a margin, a growth rate, an average over a table row. This project has a language model write that calculation as a short program, runs the program, and scores the result on the [FinQA](https://github.com/czyssrs/FinQA) question-answering dataset.
@@ -27,6 +29,15 @@ Fine-tuning made the biggest difference. On the same 500 test questions, LoRA re
 I re-scored them with this repository's evaluator, taking the first program in each output. The training and inference code here has not been benchmarked yet.
 
 The 0-, 3- and 5-shot rows share one prompt setup, the stronger of the two tried with Mistral. Many few-shot outputs were not valid programs, especially from Llama, where only 8% ran in the 5-shot test. Part of the gap therefore comes from output format, not only from reasoning.
+
+The prediction files are in [`results/`](results). To reproduce the table:
+
+```bash
+python -m finqa evaluate results/llama-3-8b-instruct/lora.json
+python -m finqa evaluate results/mistral-7b-instruct-v0.2/icl-5shot.json --predicted-only
+```
+
+The few-shot files cover 500 questions, so they need `--predicted-only`. Each entry holds the program and answer extracted from the model's output, not the full text.
 
 ### Running the program beats the model's own arithmetic
 

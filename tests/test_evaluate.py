@@ -38,6 +38,10 @@ class EvaluatorTest(unittest.TestCase):
         result = evaluate([{"id": "c", "predicted_program": "greater(7, 4)"}], self.gold, require_full=False)
         self.assertEqual(result["missing_predictions"], 2)
         self.assertAlmostEqual(result["execution_accuracy"], 1 / 3)
+        result = evaluate([{"id": "c", "predicted_program": "greater(7, 4)"}], self.gold, predicted_only=True)
+        self.assertEqual((result["examples"], result["missing_predictions"], result["execution_accuracy"]), (1, 0, 1))
+        with self.assertRaisesRegex(ValueError, "empty"):
+            evaluate([], self.gold, predicted_only=True)
 
     def test_nested_gold_uses_exe_ans_over_display_answer(self):
         with tempfile.TemporaryDirectory() as directory:
