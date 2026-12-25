@@ -26,7 +26,7 @@ Fine-tuning made the biggest difference. On the same 500 test questions, LoRA re
 
 I re-scored them with this repository's evaluator, taking the first program in each output. The training and inference code here has not been benchmarked yet.
 
-The few-shot rows use the better of two prompt setups. Many few-shot outputs were not valid programs, especially from Llama, where only 8% ran in the 5-shot test. Part of the gap therefore comes from output format, not only from reasoning.
+The 0-, 3- and 5-shot rows share one prompt setup, the stronger of the two tried with Mistral. Many few-shot outputs were not valid programs, especially from Llama, where only 8% ran in the 5-shot test. Part of the gap therefore comes from output format, not only from reasoning.
 
 ## Setup
 
