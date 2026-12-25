@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title" font-family="'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif">
+<title id="title">FinQA Program Reasoning architecture: a report and question become a prompt, the language model writes a program, the executor runs it, and the evaluator scores the result. A separate training path supplies LoRA and QLoRA adapters to the model.</title>
+<defs>
+<marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#257de0"/></marker>
+<marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#d9581a"/></marker>
+</defs>
+<rect width="1600" height="900" fill="#ffffff"/>
+<text x="60" y="82" font-size="42" font-weight="600" fill="#191919">FinQA Program Reasoning</text>
+<text x="60" y="124" font-size="25" fill="#595959">The model writes the calculation. Code runs it and scores the result.</text>
+
+<!-- feedback loop -->
+<path d="M1108 290V214H492V286" fill="none" stroke="#d9581a" stroke-width="3" stroke-dasharray="9 7" marker-end="url(#o)"/>
+<text x="800" y="199" font-size="22" text-anchor="middle" fill="#b84610">Errors or step results return to the model (retry and tool-calling variants)</text>
+
+<!-- main path -->
+<g fill="#f3f8fe" stroke="#257de0" stroke-width="2">
+<rect x="60" y="290" width="248" height="250" rx="14"/>
+<rect x="368" y="290" width="248" height="250" rx="14"/>
+<rect x="676" y="290" width="248" height="250" rx="14"/>
+<rect x="984" y="290" width="248" height="250" rx="14"/>
+<rect x="1292" y="290" width="248" height="250" rx="14"/>
+</g>
+<g stroke="#257de0" stroke-width="3" marker-end="url(#b)">
+<path d="M310 415H364"/><path d="M618 415H672"/><path d="M926 415H980"/><path d="M1234 415H1288"/>
+</g>
+<g font-size="26" font-weight="600" fill="#191919">
+<text x="82" y="334">1. Report</text><text x="390" y="334">2. Prompt</text><text x="698" y="334">3. Model</text><text x="1006" y="334">4. Executor</text><text x="1314" y="334">5. Evaluator</text>
+</g>
+<g font-size="21" fill="#404040">
+<text x="82" y="376">Text, table and</text><text x="82" y="404">question from the</text><text x="82" y="432">FinQA dataset</text>
+<text x="390" y="376">Fits the report into</text><text x="390" y="404">the context limit and</text><text x="390" y="432">adds 0, 3 or 5</text><text x="390" y="460">worked examples</text>
+<text x="698" y="376">Llama 3 8B or</text><text x="698" y="404">Mistral 7B writes</text><text x="698" y="432">a short program</text>
+<text x="1006" y="376">Runs a fixed set of</text><text x="1006" y="404">arithmetic and table</text><text x="1006" y="432">operations, no eval</text>
+<text x="1314" y="376">Compares the result</text><text x="1314" y="404">and the formula with</text><text x="1314" y="432">the gold answer</text>
+</g>
+<g font-size="20" font-family="Consolas, 'Cascadia Mono', monospace" fill="#1a5fb0">
+<text x="82" y="514">% of space leased?</text><text x="698" y="514">divide(8.1, 56.0)</text><text x="1006" y="514">0.14464</text><text x="1314" y="514">correct</text>
+</g>
+
+<!-- training path -->
+<text x="60" y="636" font-size="26" font-weight="600" fill="#191919">Training path</text>
+<g fill="#fff6f1" stroke="#d9581a" stroke-width="2">
+<rect x="60" y="662" width="248" height="140" rx="14"/><rect x="368" y="662" width="248" height="140" rx="14"/><rect x="676" y="662" width="248" height="140" rx="14"/>
+</g>
+<g fill="none" stroke="#d9581a" stroke-width="3" marker-end="url(#o)">
+<path d="M310 732H364"/><path d="M618 732H672"/><path d="M800 660V544"/>
+</g>
+<text x="818" y="610" font-size="21" fill="#b84610">Adapter</text>
+<g font-size="24" font-weight="600" fill="#191919">
+<text x="82" y="704">Training split</text><text x="390" y="704">Data check</text><text x="698" y="704">Fine-tuning</text>
+</g>
+<g font-size="21" fill="#404040">
+<text x="82" y="742">Reports with gold</text><text x="82" y="770">programs</text>
+<text x="390" y="742">Keeps programs that</text><text x="390" y="770">give the gold answer</text>
+<text x="698" y="742">LoRA, or QLoRA on</text><text x="698" y="770">a 4-bit base model</text>
+</g>
+<text x="60" y="862" font-size="20" fill="#595959">Ahmed Rami Belghuith · github.com/ahmedramibelghuith/finqa-program-reasoning</text>
+</svg>

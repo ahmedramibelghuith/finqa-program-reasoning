@@ -1,5 +1,7 @@
 # FinQA Program Reasoning
 
+**English** · [Français](README.fr.md)
+
 [![Tests](https://github.com/ahmedramibelghuith/finqa-program-reasoning/actions/workflows/tests.yml/badge.svg)](https://github.com/ahmedramibelghuith/finqa-program-reasoning/actions/workflows/tests.yml)
 
 Author: **Ahmed Rami Belghuith** · **[Live demo](https://ahmedramibelghuith.github.io/finqa-program-reasoning/)**
