@@ -9,3 +9,6 @@ venv/
 # Downloaded dataset and experiment outputs
 /data/
 /runs/
+/legacy/data/
+/legacy/results/
+/legacy/results_test/

@@ -43,7 +43,7 @@ Fine-tuning made the biggest difference. On the same 500 test questions, LoRA re
 | **LoRA** | **43.4%** | **44.2%** |
 | **LoRA, all 1,147 test questions** | **45.3%** | **45.3%** |
 
-The model outputs come from earlier experiments that used different training code. I re-scored them with this repository's evaluator, taking the first program in each output. The training and inference code here has not been benchmarked yet.
+The model outputs come from earlier experiments, whose scripts are in [`legacy/`](legacy). I re-scored them with this repository's evaluator, taking the first program in each output. The training and inference code here has not been benchmarked yet.
 
 The 0-, 3- and 5-shot rows share one prompt setup, the stronger of the two tried with Mistral. Many few-shot outputs were not valid programs, especially from Llama, where only 8% ran in the 5-shot test. Part of the gap therefore comes from output format, not only from reasoning.
 
@@ -151,7 +151,7 @@ Models, training settings and variants are set in [`configs/experiments.yaml`](c
 - **Program equivalence:** the program computes the same formula as the gold program, so `add(a, b)` matches `add(b, a)`. The LoRA models score 42.3% (Llama) and 42.7% (Mistral).
 - **Program exact match:** the program has the same operations and operands in the same order as the gold program.
 
-`evaluate` runs each program against the official table and ignores any answer the model wrote itself. Missing or broken programs count as wrong. Programs can only use a fixed set of arithmetic and table operations, and model output is never passed to `eval`.
+`evaluate` runs each program against the official table and ignores any answer the model wrote itself. Missing or broken programs count as wrong. Programs can only use a fixed set of arithmetic and table operations, and the `finqa` package never passes model output to `eval`.
 
 ## Tests
 
@@ -163,4 +163,4 @@ python -m unittest discover -s tests
 
 The data comes from *FinQA: A Dataset of Numerical Reasoning over Financial Data* (Chen et al., EMNLP 2021): [paper](https://arxiv.org/abs/2109.00122), [repository](https://github.com/czyssrs/FinQA). The full dataset is not included here, but `docs/data/` contains the test questions and report text shown in the demo.
 
-The code is released under the [MIT License](LICENSE). The base models have their own licences.
+The author credit and the [MIT License](LICENSE) cover the code outside [`legacy/`](legacy). The earlier scripts in that folder are kept for reference and are covered by neither. The base models have their own licences.
